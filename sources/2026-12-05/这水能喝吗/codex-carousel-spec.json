@@ -1,0 +1,83 @@
+{
+  "title": "这水能喝吗，英文怎么说？",
+  "focus": "这水能喝吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "高频口头语",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 15,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "合集「我想喝口水」「能再加点水吗」讲想喝和续水；本篇是接水前确认能否直接饮用。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "这水能喝吗",
+      "kind": "cover",
+      "texts": [
+        "这水能喝吗",
+        "英文怎么说？",
+        "接水前先问清楚"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nPrint exactly three centered text blocks: large red Chinese focus; large black Chinese question; small blue Chinese scene hint.\nText to reproduce verbatim:\n这水能喝吗\n英文怎么说？\n接水前先问清楚\nNew scene: A black-headed guest holds an empty glass and points towards a simple kitchen faucet, asking an outlined host. Below the faucet is a tiny black-outline sink, and two orange question-like strokes without any punctuation."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "指着水直接问",
+      "kind": "lesson",
+      "texts": [
+        "指着水直接问",
+        "Can I drink this water?",
+        "这水能喝吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n指着水直接问\nCan I drink this water?\n这水能喝吗？\nNew scene: Beside a simple kitchen sink, the black-headed guest holds up a glass and asks the outlined host. A tiny orange gesture mark near the glass.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "明确问自来水",
+      "kind": "lesson",
+      "texts": [
+        "明确问自来水",
+        "Is the tap water safe to drink?",
+        "自来水能直接喝吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n明确问自来水\nIs the tap water safe to drink?\n自来水能直接喝吗？\nNew scene: The main black-headed guest points to a water droplet beneath a kitchen faucet while the host listens. Draw only simple kitchen props.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "不能喝就问哪儿接",
+      "kind": "lesson",
+      "texts": [
+        "不能喝就问哪儿接",
+        "Where can I get drinking water?",
+        "在哪儿能接到饮用水？"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n不能喝就问哪儿接\nWhere can I get drinking water?\n在哪儿能接到饮用水？\nNew scene: The host points toward a small drinking water dispenser, and the black-headed guest holds a tall empty reusable bottle.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "接水前这样问",
+      "kind": "dialogue",
+      "texts": [
+        "接水前这样问",
+        "A: Can I drink this water?\nB: I'd use the filter.\nA: Where is it?\nB: Next to the sink.\nA: Can I fill my bottle there?\nB: Of course.",
+        "先问能不能喝 → 再确认去哪接"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference dialogue layout: centered red heading, a left-aligned black conversation with exactly six short lines, one blue takeaway line, then the lower illustration. Keep each speaker turn on its own line.\nText to reproduce verbatim:\n接水前这样问\nA: Can I drink this water?\nB: I'd use the filter.\nA: Where is it?\nB: Next to the sink.\nA: Can I fill my bottle there?\nB: Of course.\n先问能不能喝 → 再确认去哪接\nNew scene: The outlined host points to a small water filter next to a sink while the black-headed guest fills a reusable bottle.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt.",
+      "revision_prompt": "Use case: precise-object-edit. Portrait 1086×1448. Change only the bottom drawing so it clearly depicts filling the bottle from the water dispenser, not from the faucet. Keep the same two characters. Put the countertop water filter immediately next to the black-headed guest, with a short visible spout facing the guest and the guest's bottle directly underneath. Show the guest pointing the bottle upright under the filter's own spout. Place the separate kitchen sink and faucet far to the right, dry, with no glass or bottle underneath it, or omit the faucet entirely to avoid confusion. Preserve the current white background and reproduce all typography, line order, colors, spelling, and punctuation verbatim. No other changes."
+    }
+  ]
+}

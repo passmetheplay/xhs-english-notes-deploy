@@ -1,0 +1,8 @@
+Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.
+Use the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.
+Text to reproduce verbatim:
+想让朋友分一口
+Can I have a bite?
+能分我一口吗？
+New scene: The outlined friend offers one dumpling on a side plate to the black-headed character. Show an orange gesture near the little plate.
+Image 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt.

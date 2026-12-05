@@ -1,0 +1,82 @@
+{
+  "title": "我去趟洗手间，英文怎么说？",
+  "focus": "我去趟洗手间",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "高频口头语",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 20,
+      "stakes": 5,
+      "audience": 20,
+      "need_to_speak": 15,
+      "hook": 20
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "合集「洗手间在哪儿」教向店员问路，「厕所没纸了」教隔间求助；本篇教饭桌起身前告诉同伴自己暂时离席，复习词汇相邻但沟通目的不同。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "我去趟洗手间",
+      "kind": "cover",
+      "texts": [
+        "我去趟洗手间",
+        "英文怎么说？",
+        "离席前打声招呼"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nPrint exactly three centered text blocks: large red Chinese focus; large black Chinese question; small blue Chinese scene hint.\nText to reproduce verbatim:\n我去趟洗手间\n英文怎么说？\n离席前打声招呼\nNew scene: The black-headed character rises from a chair beside a cafe table and gestures towards a distant plain door, while a seated outlined friend turns to listen. Small orange gesture marks and a motion line."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "起身前说一声",
+      "kind": "lesson",
+      "texts": [
+        "起身前说一声",
+        "I'm just going to the restroom.",
+        "我去趟洗手间。"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n起身前说一声\nI'm just going to the restroom.\n我去趟洗手间。\nNew scene: The black-headed character stands up from a small restaurant table and speaks to an outlined seated friend.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "顺带说马上回来",
+      "kind": "lesson",
+      "texts": [
+        "顺带说马上回来",
+        "I'll be right back.",
+        "我马上回来。"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n顺带说马上回来\nI'll be right back.\n我马上回来。\nNew scene: The black-headed character walks away from the table while looking back to the outlined friend and briefly waving, with two orange motion strokes.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "想说得更含蓄",
+      "kind": "lesson",
+      "texts": [
+        "想说得更含蓄",
+        "Excuse me for a minute.",
+        "我先失陪一下。"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n想说得更含蓄\nExcuse me for a minute.\n我先失陪一下。\nNew scene: At the table, the black-headed character gives a restrained small nod as they quietly excuse themselves; their outlined companion stays seated.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "离席时这样说",
+      "kind": "dialogue",
+      "texts": [
+        "离席时这样说",
+        "A: I'm going to the restroom.\nB: Should I wait here?\nA: Yeah, I'll be right back.\nB: Want me to watch your bag?\nA: Yes, please.\nB: Sure.",
+        "打个招呼 → 说马上回来"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference dialogue layout: centered red heading, a left-aligned black conversation with exactly six short lines, one blue takeaway line, then the lower illustration. Keep each speaker turn on its own line.\nText to reproduce verbatim:\n离席时这样说\nA: I'm going to the restroom.\nB: Should I wait here?\nA: Yeah, I'll be right back.\nB: Want me to watch your bag?\nA: Yes, please.\nB: Sure.\n打个招呼 → 说马上回来\nNew scene: The main black-headed character stands away from the table; an outlined seated friend gestures toward the bag on the adjacent chair.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    }
+  ]
+}

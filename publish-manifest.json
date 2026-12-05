@@ -2,16 +2,15 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "2fb4b7960ed13cea80ebba8c5d98d20a8c2515890b6044d1aa8588bd5b576de7",
-    "publish-history.jsonl": "ade5eeea8a3008433695dae31407539f0f18d05d064774ef2ad3b1031b6fc65c",
-    "publish-report.md": "0dba3ca5be19ba27698561c2b7d6e925b36508f6a5053dfe781a025f61a167d2"
+    "index.html": "c00cd330ed21910a85a1f4edcaa6f11a1fd723e5bd3bb6b44b0739414c5ca727",
+    "publish-history.jsonl": "fca6d843bbf79f92bcf12e860aa6ae809387a9d3cd4df085d083b6398beb67ae",
+    "publish-report.md": "2d8f3b0e7316d9ffb471ee3abdacdcdc94f8661136ebf74ddbeac1b64d30f609"
   },
   "changes": {
     "added": [
-      "27-别放香菜",
-      "28-能再加点水吗",
-      "29-洗手间在哪儿",
-      "30-厕所没纸了"
+      "31-能尝一口吗",
+      "32-这水能喝吗",
+      "33-我去趟洗手间"
     ],
     "changed": [],
     "removed": [],
@@ -41,10 +40,14 @@
       "23-文件打不开",
       "24-扣了两次款",
       "25-我在这儿下车",
-      "26-能晚点交吗"
+      "26-能晚点交吗",
+      "27-别放香菜",
+      "28-能再加点水吗",
+      "29-洗手间在哪儿",
+      "30-厕所没纸了"
     ]
   },
-  "generated_at": "2026-11-06T04:27:50Z",
+  "generated_at": "2026-12-05T15:28:43Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -349,6 +352,36 @@
     "notes/30-厕所没纸了/web/3_page2.webp",
     "notes/30-厕所没纸了/web/4_page3.webp",
     "notes/30-厕所没纸了/web/5_page4.webp",
+    "notes/31-能尝一口吗/original/1_cover.png",
+    "notes/31-能尝一口吗/original/2_page1.png",
+    "notes/31-能尝一口吗/original/3_page2.png",
+    "notes/31-能尝一口吗/original/4_page3.png",
+    "notes/31-能尝一口吗/original/5_page4.png",
+    "notes/31-能尝一口吗/web/1_cover.webp",
+    "notes/31-能尝一口吗/web/2_page1.webp",
+    "notes/31-能尝一口吗/web/3_page2.webp",
+    "notes/31-能尝一口吗/web/4_page3.webp",
+    "notes/31-能尝一口吗/web/5_page4.webp",
+    "notes/32-这水能喝吗/original/1_cover.png",
+    "notes/32-这水能喝吗/original/2_page1.png",
+    "notes/32-这水能喝吗/original/3_page2.png",
+    "notes/32-这水能喝吗/original/4_page3.png",
+    "notes/32-这水能喝吗/original/5_page4.png",
+    "notes/32-这水能喝吗/web/1_cover.webp",
+    "notes/32-这水能喝吗/web/2_page1.webp",
+    "notes/32-这水能喝吗/web/3_page2.webp",
+    "notes/32-这水能喝吗/web/4_page3.webp",
+    "notes/32-这水能喝吗/web/5_page4.webp",
+    "notes/33-我去趟洗手间/original/1_cover.png",
+    "notes/33-我去趟洗手间/original/2_page1.png",
+    "notes/33-我去趟洗手间/original/3_page2.png",
+    "notes/33-我去趟洗手间/original/4_page3.png",
+    "notes/33-我去趟洗手间/original/5_page4.png",
+    "notes/33-我去趟洗手间/web/1_cover.webp",
+    "notes/33-我去趟洗手间/web/2_page1.webp",
+    "notes/33-我去趟洗手间/web/3_page2.webp",
+    "notes/33-我去趟洗手间/web/4_page3.webp",
+    "notes/33-我去趟洗手间/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -3745,9 +3778,348 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "厕所没纸了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "f1afac62679c9c5c1fcf07084a34372871eff4d2ce4cb4814efd561218ab5e83",
+      "id": "31-能尝一口吗",
+      "images": [
+        {
+          "alt": "能尝一口吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/31-能尝一口吗/original/1_cover.png",
+            "sha256": "d62d5c8e627e11791e83cef3eb542e21f014d72dae8c063e7e7af6c77866c87e",
+            "size": 1347375
+          },
+          "source": "sources/2026-12-05/能尝一口吗/1_cover.png",
+          "source_sha256": "d62d5c8e627e11791e83cef3eb542e21f014d72dae8c063e7e7af6c77866c87e",
+          "web": {
+            "format": "webp",
+            "path": "notes/31-能尝一口吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "68076366d3f0857e2e0833432360f71bb5157b5c25a2dcc5377a33b4602acc0f",
+            "size": 87592
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问能不能尝",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/31-能尝一口吗/original/2_page1.png",
+            "sha256": "471a1014136a0068ddc60d59c3643f7102464695256c41b681210f9c24ea575d",
+            "size": 1311419
+          },
+          "source": "sources/2026-12-05/能尝一口吗/2_page1.png",
+          "source_sha256": "471a1014136a0068ddc60d59c3643f7102464695256c41b681210f9c24ea575d",
+          "web": {
+            "format": "webp",
+            "path": "notes/31-能尝一口吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "cd32a75ddca0182287312a9fb59f051c110103d36bfce05c0dc1990913311b2a",
+            "size": 83422
+          },
+          "width": 1086
+        },
+        {
+          "alt": "想让朋友分一口",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/31-能尝一口吗/original/3_page2.png",
+            "sha256": "e9584cc800b84039d0b31a73a1b1e510cce78fb4d2875ea78970e5c46c3020de",
+            "size": 1310400
+          },
+          "source": "sources/2026-12-05/能尝一口吗/3_page2.png",
+          "source_sha256": "e9584cc800b84039d0b31a73a1b1e510cce78fb4d2875ea78970e5c46c3020de",
+          "web": {
+            "format": "webp",
+            "path": "notes/31-能尝一口吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "d092ba87a6688a0ddef750cfe97511142cef4e1f1de3bd4a8a7d3e305f5dba05",
+            "size": 82744
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说明只尝一点",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/31-能尝一口吗/original/4_page3.png",
+            "sha256": "39e77cf72ebbfc2725d357d6726a02af731b4863d2e53167fcb31c40f56e0159",
+            "size": 1607915
+          },
+          "source": "sources/2026-12-05/能尝一口吗/4_page3.png",
+          "source_sha256": "39e77cf72ebbfc2725d357d6726a02af731b4863d2e53167fcb31c40f56e0159",
+          "web": {
+            "format": "webp",
+            "path": "notes/31-能尝一口吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "a05633112a555a1ea40894841d14f937cf8181802e0b00dea4632d7cfc9090ed",
+            "size": 71650
+          },
+          "width": 1086
+        },
+        {
+          "alt": "同桌吃饭这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/31-能尝一口吗/original/5_page4.png",
+            "sha256": "6a8572761d9b3bb4b2090037d4d914febef9d2be01da5bf946166ebf7bf33fc6",
+            "size": 1404699
+          },
+          "source": "sources/2026-12-05/能尝一口吗/5_page4.png",
+          "source_sha256": "6a8572761d9b3bb4b2090037d4d914febef9d2be01da5bf946166ebf7bf33fc6",
+          "web": {
+            "format": "webp",
+            "path": "notes/31-能尝一口吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "0a0ecec930192019b324ccdbe92866ea8d24b1a8461ca13baa4262789168cefe",
+            "size": 97132
+          },
+          "width": 1086
+        }
+      ],
+      "order": 31,
+      "source_note": "sources/2026-12-05/能尝一口吗/能尝一口吗_xhs.md",
+      "source_note_sha256": "68994987a63792995ffd64394c86e55197b94110317fd1fa16d19cdf04becfdf",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "能尝一口吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "6492e5292b7bb864e2bda39438490eaf138e25a5ed27f4fd086b11eef8bf22bb",
+      "id": "32-这水能喝吗",
+      "images": [
+        {
+          "alt": "这水能喝吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/32-这水能喝吗/original/1_cover.png",
+            "sha256": "fac87d65834fd131d436c2cf8f573748147e9e2455364cfeed18a6f1dc27be49",
+            "size": 1300547
+          },
+          "source": "sources/2026-12-05/这水能喝吗/1_cover.png",
+          "source_sha256": "fac87d65834fd131d436c2cf8f573748147e9e2455364cfeed18a6f1dc27be49",
+          "web": {
+            "format": "webp",
+            "path": "notes/32-这水能喝吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "42d08efdfe863d1eb74dc0f12cf642d001615ff5e8d93e95f520a0ac0697eca9",
+            "size": 82022
+          },
+          "width": 1086
+        },
+        {
+          "alt": "指着水直接问",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/32-这水能喝吗/original/2_page1.png",
+            "sha256": "139d17ab67f661196a623704263d52a762eb392ac686887b6ba50a5519bc0137",
+            "size": 1270762
+          },
+          "source": "sources/2026-12-05/这水能喝吗/2_page1.png",
+          "source_sha256": "139d17ab67f661196a623704263d52a762eb392ac686887b6ba50a5519bc0137",
+          "web": {
+            "format": "webp",
+            "path": "notes/32-这水能喝吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "2df83856f5898ad0377645494c37adc525996c9c2ce6a8f82b694f8fbfe604a3",
+            "size": 79184
+          },
+          "width": 1086
+        },
+        {
+          "alt": "明确问自来水",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/32-这水能喝吗/original/3_page2.png",
+            "sha256": "48e177e54bda31bb128bbe47eb7fbcdb60e7d44a809c644731152131312b9a10",
+            "size": 1303028
+          },
+          "source": "sources/2026-12-05/这水能喝吗/3_page2.png",
+          "source_sha256": "48e177e54bda31bb128bbe47eb7fbcdb60e7d44a809c644731152131312b9a10",
+          "web": {
+            "format": "webp",
+            "path": "notes/32-这水能喝吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "8a6f300f633b1c040839ead247d737abe4f4b815a2706765e00883c8292aa553",
+            "size": 84154
+          },
+          "width": 1086
+        },
+        {
+          "alt": "不能喝就问哪儿接",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/32-这水能喝吗/original/4_page3.png",
+            "sha256": "ab56421f99dc26974041987c16c7dedff467cdd919544a060cc4c7dfd05a8fae",
+            "size": 1327850
+          },
+          "source": "sources/2026-12-05/这水能喝吗/4_page3.png",
+          "source_sha256": "ab56421f99dc26974041987c16c7dedff467cdd919544a060cc4c7dfd05a8fae",
+          "web": {
+            "format": "webp",
+            "path": "notes/32-这水能喝吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "4d4741bfbafa269d8dbb9b78e9c9f0552c302fc95ec509ad0e05f8c62214991e",
+            "size": 90272
+          },
+          "width": 1086
+        },
+        {
+          "alt": "接水前这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/32-这水能喝吗/original/5_page4.png",
+            "sha256": "a1dd32cc0af242f9f800d78afdf7e4c4b9cc0bd825de4776a8208502f4191b24",
+            "size": 1392503
+          },
+          "source": "sources/2026-12-05/这水能喝吗/5_page4.png",
+          "source_sha256": "a1dd32cc0af242f9f800d78afdf7e4c4b9cc0bd825de4776a8208502f4191b24",
+          "web": {
+            "format": "webp",
+            "path": "notes/32-这水能喝吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "af4d24183e885d444590dae3786a7dd922b8bbeec78b6775ef1c64ea4f740519",
+            "size": 99914
+          },
+          "width": 1086
+        }
+      ],
+      "order": 32,
+      "source_note": "sources/2026-12-05/这水能喝吗/这水能喝吗_xhs.md",
+      "source_note_sha256": "a4a31fb0c4fa61e70431a74b806e2ec2778368a5df75a675a93831c40b6816c8",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "这水能喝吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "af66184fc53bb95bdbec56cd5191ec7d0393981e7684a9e1444867a36daaed9a",
+      "id": "33-我去趟洗手间",
+      "images": [
+        {
+          "alt": "我去趟洗手间",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/33-我去趟洗手间/original/1_cover.png",
+            "sha256": "3c2d5192abd072cd1c9cce235e319ad9c6c78fe6691c102a32d777c199c01828",
+            "size": 1362733
+          },
+          "source": "sources/2026-12-05/我去趟洗手间/1_cover.png",
+          "source_sha256": "3c2d5192abd072cd1c9cce235e319ad9c6c78fe6691c102a32d777c199c01828",
+          "web": {
+            "format": "webp",
+            "path": "notes/33-我去趟洗手间/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "c7b0d32b4d09160b0be15a4e728a00f907420d07a62663f28abb3ddf4d9f9268",
+            "size": 93578
+          },
+          "width": 1086
+        },
+        {
+          "alt": "起身前说一声",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/33-我去趟洗手间/original/2_page1.png",
+            "sha256": "0ef4c531bbf0419a06ce95b3634e19711a8b0d7d1af26e1b93fed35ad90b3619",
+            "size": 1406813
+          },
+          "source": "sources/2026-12-05/我去趟洗手间/2_page1.png",
+          "source_sha256": "0ef4c531bbf0419a06ce95b3634e19711a8b0d7d1af26e1b93fed35ad90b3619",
+          "web": {
+            "format": "webp",
+            "path": "notes/33-我去趟洗手间/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "a3801e75e89550989104e08662257f7e5817e1a9ec8a26447a7772eabd7c475d",
+            "size": 98140
+          },
+          "width": 1086
+        },
+        {
+          "alt": "顺带说马上回来",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/33-我去趟洗手间/original/3_page2.png",
+            "sha256": "5e800ab438e1f63cff987a3c2d5f5c2c190a0f1d4793d058e9beb259ed77d79e",
+            "size": 1304803
+          },
+          "source": "sources/2026-12-05/我去趟洗手间/3_page2.png",
+          "source_sha256": "5e800ab438e1f63cff987a3c2d5f5c2c190a0f1d4793d058e9beb259ed77d79e",
+          "web": {
+            "format": "webp",
+            "path": "notes/33-我去趟洗手间/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "9fee01a5142f4bcb326b2045660d9fdca8ff53f08b69f2c8b3ad4d0efec2a8a7",
+            "size": 77020
+          },
+          "width": 1086
+        },
+        {
+          "alt": "想说得更含蓄",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/33-我去趟洗手间/original/4_page3.png",
+            "sha256": "fb990e5e49038426c0a23ddaa7886b8e9b4903358904b6f297aa35eb09eaba1c",
+            "size": 1324091
+          },
+          "source": "sources/2026-12-05/我去趟洗手间/4_page3.png",
+          "source_sha256": "fb990e5e49038426c0a23ddaa7886b8e9b4903358904b6f297aa35eb09eaba1c",
+          "web": {
+            "format": "webp",
+            "path": "notes/33-我去趟洗手间/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "1c8d8ddb3ed91e5a88c753a1f7890e77d745fc1f949992db145d7e282ab28fbf",
+            "size": 86984
+          },
+          "width": 1086
+        },
+        {
+          "alt": "离席时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/33-我去趟洗手间/original/5_page4.png",
+            "sha256": "65c67228d8979558a7a7a5c699ad1dc51338017a7968109a76501b8776cc0860",
+            "size": 1451221
+          },
+          "source": "sources/2026-12-05/我去趟洗手间/5_page4.png",
+          "source_sha256": "65c67228d8979558a7a7a5c699ad1dc51338017a7968109a76501b8776cc0860",
+          "web": {
+            "format": "webp",
+            "path": "notes/33-我去趟洗手间/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "c45f4b3c9cc612ebe790348b61829e1a71dd7e9446ab7bc1c057d86820b6da7a",
+            "size": 106744
+          },
+          "width": 1086
+        }
+      ],
+      "order": 33,
+      "source_note": "sources/2026-12-05/我去趟洗手间/我去趟洗手间_xhs.md",
+      "source_note_sha256": "de58a5f0882208f5e598d79e4203061d4accdb740df7376bae97424b2b6d4db5",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "我去趟洗手间，英文怎么说？"
     }
   ],
-  "output_digest": "867e0bca268bfdf301e2d3fbc95976c29c99c097ff08e5586c0d9169555873d0",
+  "output_digest": "b26abc5c0f675e451538c988945a62caa2c07a14a7a1ad372366431ea6ab47fe",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -3757,15 +4129,15 @@
     "access_gate": true,
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
-    "subtitle": "小黑人场景英语 · 新增4篇 · 2026-11-06",
-    "title": "小红书英语口语｜30篇"
+    "subtitle": "小黑人场景英语 · 新增3篇 · 2026-12-05",
+    "title": "小红书英语口语｜33篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 150,
-    "notes": 30,
-    "original_bytes": 189328908,
-    "savings_percent": 93.92239245366586,
-    "webp_bytes": 11506668
+    "images": 165,
+    "notes": 33,
+    "original_bytes": 209755067,
+    "savings_percent": 93.88466739637809,
+    "webp_bytes": 12827220
   }
 }

@@ -1,0 +1,83 @@
+{
+  "title": "能尝一口吗，英文怎么说？",
+  "focus": "能尝一口吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "高频口头语",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 20,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 15,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "与合集「你先吃吧」「我吃不下了」及候选「要不要再来一点」按动作区分：本篇是向同桌请求第一次试吃。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "能尝一口吗",
+      "kind": "cover",
+      "texts": [
+        "能尝一口吗",
+        "英文怎么说？",
+        "想试试朋友点的菜"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nPrint exactly three centered text blocks: large red Chinese focus; large black Chinese question; small blue Chinese scene hint.\nText to reproduce verbatim:\n能尝一口吗\n英文怎么说？\n想试试朋友点的菜\nNew scene: At a simple table, the black-headed character points at a friend's plate of dumplings with a hopeful look. The outlined friend holds a fork. Two short orange marks at the pointing hand."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问能不能尝",
+      "kind": "lesson",
+      "texts": [
+        "先问能不能尝",
+        "Can I try a bite?",
+        "能尝一口吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n先问能不能尝\nCan I try a bite?\n能尝一口吗？\nNew scene: At the table, the black-headed character points at a friend's plate of dumplings and asks permission. The friend looks up.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "想让朋友分一口",
+      "kind": "lesson",
+      "texts": [
+        "想让朋友分一口",
+        "Can I have a bite?",
+        "能分我一口吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n想让朋友分一口\nCan I have a bite?\n能分我一口吗？\nNew scene: The outlined friend offers one dumpling on a side plate to the black-headed character. Show an orange gesture near the little plate.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "说明只尝一点",
+      "kind": "lesson",
+      "texts": [
+        "说明只尝一点",
+        "Just a small bite.",
+        "就尝一小口。"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference three-block layout: large red page heading at top, left-aligned large black English, blue Chinese meaning directly below. Use natural line wrapping.\nText to reproduce verbatim:\n说明只尝一点\nJust a small bite.\n就尝一小口。\nNew scene: The black-headed character uses a thumb and finger to signal a very small amount while the friend holds the side plate.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt.",
+      "revision_prompt": "Use case: precise-object-edit. Portrait 1086×1448. Change only the food on the little side plate: remove the triangular cake slice and show one visibly crescent-shaped pleated Chinese dumpling with a crimped edge, matching the dumplings on the cover. Maintain all existing red, black and blue typography verbatim, its exact placement, and the same two characters, poses, white background and orange gesture strokes. No other changes."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "同桌吃饭这样说",
+      "kind": "dialogue",
+      "texts": [
+        "同桌吃饭这样说",
+        "A: Can I try a bite?\nB: Sure. Want a whole one?\nA: Just a small bite.\nB: Here you go.\nA: Thanks!\nB: How is it?",
+        "先问 → 再说尝多少"
+      ],
+      "prompt": "Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.\nUse the reference dialogue layout: centered red heading, a left-aligned black conversation with exactly six short lines, one blue takeaway line, then the lower illustration. Keep each speaker turn on its own line.\nText to reproduce verbatim:\n同桌吃饭这样说\nA: Can I try a bite?\nB: Sure. Want a whole one?\nA: Just a small bite.\nB: Here you go.\nA: Thanks!\nB: How is it?\n先问 → 再说尝多少\nNew scene: Two friends at a plain table, the outlined friend slides a small plate with half a dumpling toward the black-headed character. The characters and plate fit in the lower area.\nImage 1 is the layout and lettering reference. Image 2 is this new note's cover, use it to keep the same two characters and exact visual identity. Keep the current page scene from this prompt."
+    }
+  ]
+}

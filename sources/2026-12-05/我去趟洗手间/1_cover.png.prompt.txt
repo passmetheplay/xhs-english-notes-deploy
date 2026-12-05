@@ -1,0 +1,7 @@
+Use case: scientific-educational. Create one finished independent 3:4 portrait Chinese-English learning carousel page, target 1086×1448. Match the supplied published reference for composition, lettering, page geometry, and the exact recurring character design only. Use a pure white paper background, red hand-lettered heading, boldly legible black English, vivid blue Chinese translation or note, and tiny orange gesture marks only. Keep the solid round black head, two oval white eyes with pupils, simple thin black limbs and black oval feet. One optional white-outline companion. Reserve generous safe margins, no panels or decoration. Never duplicate the reference’s topic, text or scene. Draw the new scene below the text. No lettering on props, watermarks, extra text or page numbers.
+Print exactly three centered text blocks: large red Chinese focus; large black Chinese question; small blue Chinese scene hint.
+Text to reproduce verbatim:
+我去趟洗手间
+英文怎么说？
+离席前打声招呼
+New scene: The black-headed character rises from a chair beside a cafe table and gestures towards a distant plain door, while a seated outlined friend turns to listen. Small orange gesture marks and a motion line.
