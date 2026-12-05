@@ -1,0 +1,82 @@
+{
+  "title": "先别收，英文怎么说？",
+  "focus": "先别收",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "高频口头语",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 20,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "合集「我吃不下了」表达饱了，「菜快凉了」提醒开吃；本篇向店员说明尚未吃完，请暂缓收餐盘。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "先别收",
+      "kind": "cover",
+      "texts": [
+        "先别收",
+        "英文怎么说？",
+        "饭还没吃完时说"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nThree centered blocks exactly: focus in large red, question in large black, short subtitle in blue; lower scene.\nVerbatim text from top to bottom:\n先别收\n英文怎么说？\n饭还没吃完时说\nDrawing: At a small restaurant table, the seated black-headed guest lifts one hand to politely stop an outlined apron-wearing server from taking a plate that still has a few bites of food. Tiny orange gesture strokes. No text on props."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说还在吃",
+      "kind": "lesson",
+      "texts": [
+        "先说还在吃",
+        "I'm still eating.",
+        "我还在吃呢。"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n先说还在吃\nI'm still eating.\n我还在吃呢。\nDrawing: The black-headed guest holds a fork above the plate and speaks while the outlined server pauses beside the table."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "礼貌地请他先别收",
+      "kind": "lesson",
+      "texts": [
+        "礼貌地请他先别收",
+        "Could you leave that for now?",
+        "能先别收这个吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n礼貌地请他先别收\nCould you leave that for now?\n能先别收这个吗？\nDrawing: The black-headed guest gestures at the plate that should stay on the table. The outlined server takes their hands away from the plate."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "吃完再招呼店员",
+      "kind": "lesson",
+      "texts": [
+        "吃完再招呼店员",
+        "I'll let you know when I'm done.",
+        "我吃完了再叫你。"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n吃完再招呼店员\nI'll let you know when I'm done.\n我吃完了再叫你。\nDrawing: The outlined server takes a step away while the black-headed guest nods at them beside the table, leaving the plate and fork in place."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "店员要收盘时这样说",
+      "kind": "dialogue",
+      "texts": [
+        "店员要收盘时这样说",
+        "B: Are you done with this?\nA: I'm still eating.\nB: Oh, sorry about that.\nA: Could you leave that for now?\nB: Of course.\nA: Thanks. I'll let you know.",
+        "说还在吃 → 请对方暂时别收"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large centered red heading, then exactly six left-aligned black dialogue lines, then the one blue takeaway line, then the drawing. Do not change line order or speaker labels.\nVerbatim text from top to bottom:\n店员要收盘时这样说\nB: Are you done with this?\nA: I'm still eating.\nB: Oh, sorry about that.\nA: Could you leave that for now?\nB: Of course.\nA: Thanks. I'll let you know.\n说还在吃 → 请对方暂时别收\nDrawing: The outlined server steps back with empty hands. The black-headed guest relaxedly resumes eating from the plate left on the table."
+    }
+  ]
+}

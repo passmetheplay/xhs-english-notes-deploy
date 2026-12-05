@@ -1,0 +1,7 @@
+Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.
+Three centered blocks exactly: focus in large red, question in large black, short subtitle in blue; lower scene.
+Verbatim text from top to bottom:
+给我留一点
+英文怎么说？
+晚点回来也想吃
+Drawing: At a simple kitchen table, the black-headed character is beside an open pizza box, holding up one finger to ask the outlined friend to save a slice. Draw thick black lines but no shading, logos, labels or ingredients outside the box.

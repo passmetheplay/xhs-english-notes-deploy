@@ -1,0 +1,82 @@
+{
+  "title": "杯子漏了，英文怎么说？",
+  "focus": "杯子漏了",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "高频口头语",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "合集已有口渴、续水、确认可饮用；本篇是向店员说明杯底漏并请求换杯，未与现有成稿重题。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "杯子漏了",
+      "kind": "cover",
+      "texts": [
+        "杯子漏了",
+        "英文怎么说？",
+        "拿去柜台换一个"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nThree centered blocks exactly: focus in large red, question in large black, short subtitle in blue; lower scene.\nVerbatim text from top to bottom:\n杯子漏了\n英文怎么说？\n拿去柜台换一个\nDrawing: At a plain coffee counter, the black-headed guest holds a takeaway paper cup above the counter. Draw a couple drops falling straight down from the bottom of the cup, and an outlined apron-wearing worker looking at the cup. Few orange emphasis strokes."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说杯子在漏",
+      "kind": "lesson",
+      "texts": [
+        "先说杯子在漏",
+        "This cup is leaking.",
+        "这个杯子漏了。"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n先说杯子在漏\nThis cup is leaking.\n这个杯子漏了。\nDrawing: The black-headed guest holds the leaky paper cup over a napkin at the counter and shows its dripping base to the outlined worker."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "说清从哪里漏",
+      "kind": "lesson",
+      "texts": [
+        "说清从哪里漏",
+        "It's leaking from the bottom.",
+        "是从杯底漏的。"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n说清从哪里漏\nIt's leaking from the bottom.\n是从杯底漏的。\nDrawing: The black-headed guest points at a droplet clearly falling from the bottom seam of an upright takeaway cup, while the outlined worker examines the lid from across the counter."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "直接请店员换杯",
+      "kind": "lesson",
+      "texts": [
+        "直接请店员换杯",
+        "Could I get a new cup?",
+        "能帮我换个杯子吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n直接请店员换杯\nCould I get a new cup?\n能帮我换个杯子吗？\nDrawing: The outlined coffee worker picks up a fresh, dry, plain takeaway cup while the leaky cup sits on a small napkin in front of the guest."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "回到柜台这样说",
+      "kind": "dialogue",
+      "texts": [
+        "回到柜台这样说",
+        "A: This cup is leaking.\nB: Is it coming from the lid?\nA: No, it's leaking from the bottom.\nB: Oh, I see.\nA: Could I get a new cup?\nB: Of course.",
+        "说明哪儿漏 → 请求换杯"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large centered red heading, then exactly six left-aligned black dialogue lines, then the one blue takeaway line, then the drawing. Do not change line order or speaker labels.\nVerbatim text from top to bottom:\n回到柜台这样说\nA: This cup is leaking.\nB: Is it coming from the lid?\nA: No, it's leaking from the bottom.\nB: Oh, I see.\nA: Could I get a new cup?\nB: Of course.\n说明哪儿漏 → 请求换杯\nDrawing: The outlined coffee worker sets down a clean dry replacement cup, away from the leaking cup on a napkin. The black-headed guest points toward the replacement."
+    }
+  ]
+}

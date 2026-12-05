@@ -2,15 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "c00cd330ed21910a85a1f4edcaa6f11a1fd723e5bd3bb6b44b0739414c5ca727",
-    "publish-history.jsonl": "fca6d843bbf79f92bcf12e860aa6ae809387a9d3cd4df085d083b6398beb67ae",
-    "publish-report.md": "2d8f3b0e7316d9ffb471ee3abdacdcdc94f8661136ebf74ddbeac1b64d30f609"
+    "index.html": "0a4ce6f26fea2da375bab6a0530e9eb72919bb455508bc38632e271e1e73e19a",
+    "publish-history.jsonl": "3642b3ca7ac6fc5e8d6225f6f15957bb2839c367414a07cb1077e0e008069a08",
+    "publish-report.md": "79ea6db098664428a8b4f12e45daf968cca78e730d3c0dd142d991397fd814eb"
   },
   "changes": {
     "added": [
-      "31-能尝一口吗",
-      "32-这水能喝吗",
-      "33-我去趟洗手间"
+      "34-给我留一点",
+      "35-杯子漏了",
+      "36-里面有人吗",
+      "37-先别收"
     ],
     "changed": [],
     "removed": [],
@@ -44,10 +45,13 @@
       "27-别放香菜",
       "28-能再加点水吗",
       "29-洗手间在哪儿",
-      "30-厕所没纸了"
+      "30-厕所没纸了",
+      "31-能尝一口吗",
+      "32-这水能喝吗",
+      "33-我去趟洗手间"
     ]
   },
-  "generated_at": "2026-12-05T15:28:43Z",
+  "generated_at": "2026-12-05T15:42:43Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -382,6 +386,46 @@
     "notes/33-我去趟洗手间/web/3_page2.webp",
     "notes/33-我去趟洗手间/web/4_page3.webp",
     "notes/33-我去趟洗手间/web/5_page4.webp",
+    "notes/34-给我留一点/original/1_cover.png",
+    "notes/34-给我留一点/original/2_page1.png",
+    "notes/34-给我留一点/original/3_page2.png",
+    "notes/34-给我留一点/original/4_page3.png",
+    "notes/34-给我留一点/original/5_page4.png",
+    "notes/34-给我留一点/web/1_cover.webp",
+    "notes/34-给我留一点/web/2_page1.webp",
+    "notes/34-给我留一点/web/3_page2.webp",
+    "notes/34-给我留一点/web/4_page3.webp",
+    "notes/34-给我留一点/web/5_page4.webp",
+    "notes/35-杯子漏了/original/1_cover.png",
+    "notes/35-杯子漏了/original/2_page1.png",
+    "notes/35-杯子漏了/original/3_page2.png",
+    "notes/35-杯子漏了/original/4_page3.png",
+    "notes/35-杯子漏了/original/5_page4.png",
+    "notes/35-杯子漏了/web/1_cover.webp",
+    "notes/35-杯子漏了/web/2_page1.webp",
+    "notes/35-杯子漏了/web/3_page2.webp",
+    "notes/35-杯子漏了/web/4_page3.webp",
+    "notes/35-杯子漏了/web/5_page4.webp",
+    "notes/36-里面有人吗/original/1_cover.png",
+    "notes/36-里面有人吗/original/2_page1.png",
+    "notes/36-里面有人吗/original/3_page2.png",
+    "notes/36-里面有人吗/original/4_page3.png",
+    "notes/36-里面有人吗/original/5_page4.png",
+    "notes/36-里面有人吗/web/1_cover.webp",
+    "notes/36-里面有人吗/web/2_page1.webp",
+    "notes/36-里面有人吗/web/3_page2.webp",
+    "notes/36-里面有人吗/web/4_page3.webp",
+    "notes/36-里面有人吗/web/5_page4.webp",
+    "notes/37-先别收/original/1_cover.png",
+    "notes/37-先别收/original/2_page1.png",
+    "notes/37-先别收/original/3_page2.png",
+    "notes/37-先别收/original/4_page3.png",
+    "notes/37-先别收/original/5_page4.png",
+    "notes/37-先别收/web/1_cover.webp",
+    "notes/37-先别收/web/2_page1.webp",
+    "notes/37-先别收/web/3_page2.webp",
+    "notes/37-先别收/web/4_page3.webp",
+    "notes/37-先别收/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -4117,9 +4161,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "我去趟洗手间，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "7770f5df34ea7eb1526432fecafd6b5a8efd10e8ae63187ec9fb2a65fd45acce",
+      "id": "34-给我留一点",
+      "images": [
+        {
+          "alt": "给我留一点",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/34-给我留一点/original/1_cover.png",
+            "sha256": "4e8b3bfd9487848003a4f5d637ef95c489e84b0df918558e858e4d4cb6e30977",
+            "size": 1409175
+          },
+          "source": "sources/2026-12-05/给我留一点/1_cover.png",
+          "source_sha256": "4e8b3bfd9487848003a4f5d637ef95c489e84b0df918558e858e4d4cb6e30977",
+          "web": {
+            "format": "webp",
+            "path": "notes/34-给我留一点/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "907de5360ef5ffaf430a420f9b404fd7abd303c87f7e0aeb853f88f44aa7a5dc",
+            "size": 91840
+          },
+          "width": 1086
+        },
+        {
+          "alt": "开口请对方留点",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/34-给我留一点/original/2_page1.png",
+            "sha256": "7374810d25d7735a70095929a3121dc8aaa469c1d4738ebe2ca85ba2e5de0669",
+            "size": 1409316
+          },
+          "source": "sources/2026-12-05/给我留一点/2_page1.png",
+          "source_sha256": "7374810d25d7735a70095929a3121dc8aaa469c1d4738ebe2ca85ba2e5de0669",
+          "web": {
+            "format": "webp",
+            "path": "notes/34-给我留一点/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "123605e94708d652bfb2562992aad38d3167c0b23de2e5b4e502219079e531d8",
+            "size": 96948
+          },
+          "width": 1086
+        },
+        {
+          "alt": "只要一片就说",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/34-给我留一点/original/3_page2.png",
+            "sha256": "12dcc013bcfdc1cc60c840d281af699987978fdd10b018561c88bee8075e0f97",
+            "size": 1392430
+          },
+          "source": "sources/2026-12-05/给我留一点/3_page2.png",
+          "source_sha256": "12dcc013bcfdc1cc60c840d281af699987978fdd10b018561c88bee8075e0f97",
+          "web": {
+            "format": "webp",
+            "path": "notes/34-给我留一点/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "05a4908d2343c563f1077fe9d61b812e15de7924bd97248d0b59a1ec37287614",
+            "size": 97238
+          },
+          "width": 1086
+        },
+        {
+          "alt": "告诉对方晚点吃",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/34-给我留一点/original/4_page3.png",
+            "sha256": "5eb723633ef50423dd7f876072cfed1572510d4a1814a13f20841cfc8233f7c0",
+            "size": 1323505
+          },
+          "source": "sources/2026-12-05/给我留一点/4_page3.png",
+          "source_sha256": "5eb723633ef50423dd7f876072cfed1572510d4a1814a13f20841cfc8233f7c0",
+          "web": {
+            "format": "webp",
+            "path": "notes/34-给我留一点/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "b4e2bac22879b1f94c0075439afb4c42a70a50aef0404fc54737d33b488f31c6",
+            "size": 86342
+          },
+          "width": 1086
+        },
+        {
+          "alt": "分披萨时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/34-给我留一点/original/5_page4.png",
+            "sha256": "4d596cf326b441c98b95efd0347ff0402ab294e687835efdf3d7a962cbb41161",
+            "size": 1548498
+          },
+          "source": "sources/2026-12-05/给我留一点/5_page4.png",
+          "source_sha256": "4d596cf326b441c98b95efd0347ff0402ab294e687835efdf3d7a962cbb41161",
+          "web": {
+            "format": "webp",
+            "path": "notes/34-给我留一点/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "c9387d70eb050fc888b2701ee0641161b0c14d19aa08becb2a332fd2cf7322eb",
+            "size": 125592
+          },
+          "width": 1086
+        }
+      ],
+      "order": 34,
+      "source_note": "sources/2026-12-05/给我留一点/给我留一点_xhs.md",
+      "source_note_sha256": "d85779e2d2d6678779b76c285eb106d906dc97aabbeee5feab69536f9457d20e",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "给我留一点，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "4bd9534ffff6b15cc1b0004eb32e7907a0bafc7d5431d051a3833c992bc56b66",
+      "id": "35-杯子漏了",
+      "images": [
+        {
+          "alt": "杯子漏了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/35-杯子漏了/original/1_cover.png",
+            "sha256": "5fa29ddb5aa264a97139a82c1210d73e7f83f378379e5044b96d3e9bc785df7c",
+            "size": 1238849
+          },
+          "source": "sources/2026-12-05/杯子漏了/1_cover.png",
+          "source_sha256": "5fa29ddb5aa264a97139a82c1210d73e7f83f378379e5044b96d3e9bc785df7c",
+          "web": {
+            "format": "webp",
+            "path": "notes/35-杯子漏了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "33a3aa76c3838bfc7eb0ca5df130f0997d0e38746973ec12c9aa064d74d395fe",
+            "size": 70126
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说杯子在漏",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/35-杯子漏了/original/2_page1.png",
+            "sha256": "1a8b8861108630b57ecaf4b54c370dca68fdc41a8ef1748f1bee2b5c21636057",
+            "size": 1273037
+          },
+          "source": "sources/2026-12-05/杯子漏了/2_page1.png",
+          "source_sha256": "1a8b8861108630b57ecaf4b54c370dca68fdc41a8ef1748f1bee2b5c21636057",
+          "web": {
+            "format": "webp",
+            "path": "notes/35-杯子漏了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "af29f82651000d81af305cbb84d9e6a5afd777be42db3abc975d8fcb01eb3a79",
+            "size": 77778
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说清从哪里漏",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/35-杯子漏了/original/3_page2.png",
+            "sha256": "93f2cbe53eb4b44969d7e461f79def59005167f53c03d144023281fddca4a16f",
+            "size": 1330292
+          },
+          "source": "sources/2026-12-05/杯子漏了/3_page2.png",
+          "source_sha256": "93f2cbe53eb4b44969d7e461f79def59005167f53c03d144023281fddca4a16f",
+          "web": {
+            "format": "webp",
+            "path": "notes/35-杯子漏了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "0ce3c95ef0e09d447bfe50e7f7be001e24d1bb9e2aa68fbfccf79212c59cf7d1",
+            "size": 88634
+          },
+          "width": 1086
+        },
+        {
+          "alt": "直接请店员换杯",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/35-杯子漏了/original/4_page3.png",
+            "sha256": "059bdefb5d7b44647480effd2760633fbdbdce85e1dcf94fafb0d9252e73d14a",
+            "size": 1330177
+          },
+          "source": "sources/2026-12-05/杯子漏了/4_page3.png",
+          "source_sha256": "059bdefb5d7b44647480effd2760633fbdbdce85e1dcf94fafb0d9252e73d14a",
+          "web": {
+            "format": "webp",
+            "path": "notes/35-杯子漏了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "80e0de460cf6c908f60be73252b3de4cd02a1441fb92ce7de248e2a0d754344d",
+            "size": 87644
+          },
+          "width": 1086
+        },
+        {
+          "alt": "回到柜台这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/35-杯子漏了/original/5_page4.png",
+            "sha256": "ef9ddad385daff3b9f31a17594789d3029415b29b8eee8bd3661c67d62d8dc39",
+            "size": 1381274
+          },
+          "source": "sources/2026-12-05/杯子漏了/5_page4.png",
+          "source_sha256": "ef9ddad385daff3b9f31a17594789d3029415b29b8eee8bd3661c67d62d8dc39",
+          "web": {
+            "format": "webp",
+            "path": "notes/35-杯子漏了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "6addc1b6428dd340b923af6e363f4688ff82240e392985dcc4d3097160b37502",
+            "size": 101690
+          },
+          "width": 1086
+        }
+      ],
+      "order": 35,
+      "source_note": "sources/2026-12-05/杯子漏了/杯子漏了_xhs.md",
+      "source_note_sha256": "e5281369644c466e35aa4da204be125b199a1abde57e33842ebb2fb36f83de69",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "杯子漏了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "23aafeb89fed651f9f289abbe91dad4330f7a93a0dc144b01b04530dcb6cfb7c",
+      "id": "36-里面有人吗",
+      "images": [
+        {
+          "alt": "里面有人吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/36-里面有人吗/original/1_cover.png",
+            "sha256": "c502f5b06e7c4cfb5213cfe07e0a1d62418b3e92a8c7ea83f0fd19384c1e734c",
+            "size": 1249788
+          },
+          "source": "sources/2026-12-05/里面有人吗/1_cover.png",
+          "source_sha256": "c502f5b06e7c4cfb5213cfe07e0a1d62418b3e92a8c7ea83f0fd19384c1e734c",
+          "web": {
+            "format": "webp",
+            "path": "notes/36-里面有人吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "7f94d2f46fc9a5de55aad910657a5773fe56d283d5e207503a631ec5396a687c",
+            "size": 73270
+          },
+          "width": 1086
+        },
+        {
+          "alt": "门关着先问一句",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/36-里面有人吗/original/2_page1.png",
+            "sha256": "0f5c9ca8b3d91739434a319c3c59ae6f7c6bcac3b690d95e4bf6f6f355304034",
+            "size": 1246755
+          },
+          "source": "sources/2026-12-05/里面有人吗/2_page1.png",
+          "source_sha256": "0f5c9ca8b3d91739434a319c3c59ae6f7c6bcac3b690d95e4bf6f6f355304034",
+          "web": {
+            "format": "webp",
+            "path": "notes/36-里面有人吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "1e82bb8fd2ebc23f3dcec961bb898dc4b0fb9ff0ab56c50fca258b36f967d6c7",
+            "size": 72582
+          },
+          "width": 1086
+        },
+        {
+          "alt": "里面的人可能会说",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/36-里面有人吗/original/3_page2.png",
+            "sha256": "2af31c0159909a62c9ec92e1a7a8340fe1d3d1f8e16f3c2cfe19ecd7da355ba7",
+            "size": 1213839
+          },
+          "source": "sources/2026-12-05/里面有人吗/3_page2.png",
+          "source_sha256": "2af31c0159909a62c9ec92e1a7a8340fe1d3d1f8e16f3c2cfe19ecd7da355ba7",
+          "web": {
+            "format": "webp",
+            "path": "notes/36-里面有人吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "7ef1f98683036e0418cf0dc6abc1853e4e2363aec7c253a9b9a2185183468ae5",
+            "size": 68718
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说明自己在外面等",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/36-里面有人吗/original/4_page3.png",
+            "sha256": "94e6a6e1d82313dd49406d962fe4b6502669ed97f73db12e0242b6181defb0ef",
+            "size": 1234526
+          },
+          "source": "sources/2026-12-05/里面有人吗/4_page3.png",
+          "source_sha256": "94e6a6e1d82313dd49406d962fe4b6502669ed97f73db12e0242b6181defb0ef",
+          "web": {
+            "format": "webp",
+            "path": "notes/36-里面有人吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "56e89f3ba21ce63f417b94aed7fba3d428b9365d4ccc8850bfb5cc59df324230",
+            "size": 73774
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在隔间门外这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/36-里面有人吗/original/5_page4.png",
+            "sha256": "625a430ddd0db6a9e70b1e71bc49e334c09cfd7538d6a1407558f54327f04425",
+            "size": 1382451
+          },
+          "source": "sources/2026-12-05/里面有人吗/5_page4.png",
+          "source_sha256": "625a430ddd0db6a9e70b1e71bc49e334c09cfd7538d6a1407558f54327f04425",
+          "web": {
+            "format": "webp",
+            "path": "notes/36-里面有人吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "4fcd96b6bfc9842511c2ccaab697ce4a9ddc7187c1638dc8222865452e669ffa",
+            "size": 99832
+          },
+          "width": 1086
+        }
+      ],
+      "order": 36,
+      "source_note": "sources/2026-12-05/里面有人吗/里面有人吗_xhs.md",
+      "source_note_sha256": "b57b136f9e8967e6eaf768cce6dd9c035d4c4c3b040da68724d39e3c54cbd38f",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "里面有人吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "482027728a7ae15cfc1287faac983a9b37a349224b85fe2c158652cb2ec29b1d",
+      "id": "37-先别收",
+      "images": [
+        {
+          "alt": "先别收",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/37-先别收/original/1_cover.png",
+            "sha256": "3247e53cc1bc4b125695b7d7c622f9de0323deb6d9a7a647544adb8472f5e4cf",
+            "size": 1340237
+          },
+          "source": "sources/2026-12-05/先别收/1_cover.png",
+          "source_sha256": "3247e53cc1bc4b125695b7d7c622f9de0323deb6d9a7a647544adb8472f5e4cf",
+          "web": {
+            "format": "webp",
+            "path": "notes/37-先别收/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "6ba64f991abd69e32c2175c1767fab8124c7e8ced080e27a38428af598f51b70",
+            "size": 84576
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说还在吃",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/37-先别收/original/2_page1.png",
+            "sha256": "dcf37b5576f82a1c7bda536b898a26218f48ea487a632df07e57ed253263fcfa",
+            "size": 1321662
+          },
+          "source": "sources/2026-12-05/先别收/2_page1.png",
+          "source_sha256": "dcf37b5576f82a1c7bda536b898a26218f48ea487a632df07e57ed253263fcfa",
+          "web": {
+            "format": "webp",
+            "path": "notes/37-先别收/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "b77d9a94e03363a0c106476097ce77d3d0e0270a3669aaa562eedb155cfc126d",
+            "size": 81344
+          },
+          "width": 1086
+        },
+        {
+          "alt": "礼貌地请他先别收",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/37-先别收/original/3_page2.png",
+            "sha256": "354d98c67e191d5449f2b03f7f28d17dd2f41131fa48d00a364708e71fb62655",
+            "size": 1382263
+          },
+          "source": "sources/2026-12-05/先别收/3_page2.png",
+          "source_sha256": "354d98c67e191d5449f2b03f7f28d17dd2f41131fa48d00a364708e71fb62655",
+          "web": {
+            "format": "webp",
+            "path": "notes/37-先别收/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "0e3843ea346832ebb312a26221f91eb716604063dfe250258dcc11f9a30932ad",
+            "size": 98934
+          },
+          "width": 1086
+        },
+        {
+          "alt": "吃完再招呼店员",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/37-先别收/original/4_page3.png",
+            "sha256": "22a9d296d203a1310742ca1683f5ef12a14cd8eeef865c044019b80288ff62db",
+            "size": 1345628
+          },
+          "source": "sources/2026-12-05/先别收/4_page3.png",
+          "source_sha256": "22a9d296d203a1310742ca1683f5ef12a14cd8eeef865c044019b80288ff62db",
+          "web": {
+            "format": "webp",
+            "path": "notes/37-先别收/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "268634d681a509f710bec742e4db6450bcd2e7ecc111da23224fa50d3075bbc0",
+            "size": 88006
+          },
+          "width": 1086
+        },
+        {
+          "alt": "店员要收盘时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/37-先别收/original/5_page4.png",
+            "sha256": "d322f31f6cf393c025738f1bb314f7377dc363bc8b4524c44addbd16e888739a",
+            "size": 1455796
+          },
+          "source": "sources/2026-12-05/先别收/5_page4.png",
+          "source_sha256": "d322f31f6cf393c025738f1bb314f7377dc363bc8b4524c44addbd16e888739a",
+          "web": {
+            "format": "webp",
+            "path": "notes/37-先别收/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "11e4023d4af0aef460b0e6608ae7df91a01a936f363a5a6c93657c791a1fdc01",
+            "size": 111600
+          },
+          "width": 1086
+        }
+      ],
+      "order": 37,
+      "source_note": "sources/2026-12-05/先别收/先别收_xhs.md",
+      "source_note_sha256": "b7edaa486086e16d91481e4ff9710eee3028d25b1dca7cbc4dbef11de901243d",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "先别收，英文怎么说？"
     }
   ],
-  "output_digest": "b26abc5c0f675e451538c988945a62caa2c07a14a7a1ad372366431ea6ab47fe",
+  "output_digest": "b1cbd807cc05aba1c50d5024e4927f7bd4faab0dc0458a2c38c6034bd4294001",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -4129,15 +4625,15 @@
     "access_gate": true,
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
-    "subtitle": "小黑人场景英语 · 新增3篇 · 2026-12-05",
-    "title": "小红书英语口语｜33篇"
+    "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-05",
+    "title": "小红书英语口语｜37篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 165,
-    "notes": 33,
-    "original_bytes": 209755067,
-    "savings_percent": 93.88466739637809,
-    "webp_bytes": 12827220
+    "images": 185,
+    "notes": 37,
+    "original_bytes": 236564565,
+    "savings_percent": 93.82676437614398,
+    "webp_bytes": 14603688
   }
 }

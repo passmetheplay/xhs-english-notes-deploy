@@ -1,0 +1,82 @@
+{
+  "title": "里面有人吗，英文怎么说？",
+  "focus": "里面有人吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "高频口头语",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "「洗手间在哪儿」问方向，「厕所没纸了」借纸，「我去趟洗手间」告知离席；本篇是在门外确认隔间是否有人。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "里面有人吗",
+      "kind": "cover",
+      "texts": [
+        "里面有人吗",
+        "英文怎么说？",
+        "敲门后先问一声"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nThree centered blocks exactly: focus in large red, question in large black, short subtitle in blue; lower scene.\nVerbatim text from top to bottom:\n里面有人吗\n英文怎么说？\n敲门后先问一声\nDrawing: The black-headed character gently knocks on a closed restroom stall door with a plain latch. A few short orange knock strokes next to the hand. Show the character fully outside. Nothing is visible behind or under the door. No sign or text."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "门关着先问一句",
+      "kind": "lesson",
+      "texts": [
+        "门关着先问一句",
+        "Is anyone in there?",
+        "里面有人吗？"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n门关着先问一句\nIs anyone in there?\n里面有人吗？\nDrawing: The black-headed character lightly knocks once on the closed restroom stall door, with two orange knock marks. No other person is visible."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "里面的人可能会说",
+      "kind": "lesson",
+      "texts": [
+        "里面的人可能会说",
+        "Just a minute!",
+        "等一下！"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n里面的人可能会说\nJust a minute!\n等一下！\nDrawing: The black-headed character is clearly outside the closed door, listening. Small orange sound strokes come from the closed door to show the reply. No visible person inside."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "说明自己在外面等",
+      "kind": "lesson",
+      "texts": [
+        "说明自己在外面等",
+        "I'll wait out here.",
+        "我在外面等。"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large red heading, black English sentence, blue Chinese meaning; then one lower scene. Keep headers at the same size as the sample.\nVerbatim text from top to bottom:\n说明自己在外面等\nI'll wait out here.\n我在外面等。\nDrawing: The black-headed character steps back away from the closed door and waits, lowering their hand. Simple door outline and small orange footsteps implied by strokes."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "在隔间门外这样说",
+      "kind": "dialogue",
+      "texts": [
+        "在隔间门外这样说",
+        "A: Is anyone in there?\nB: Yeah, just a minute!\nA: Okay, I'll wait out here.\nB: Sorry about the wait.\nA: No worries.\nB: I'm almost done.",
+        "轻敲门 → 问有人吗 → 在外等"
+      ],
+      "prompt": "Use case: scientific-educational. Produce one finished 1086×1448 PNG, portrait 3:4, a small-black-character English learning carousel page. Match the reference's composition, hierarchy, thick hand-lettered style and character identity. Pure white background. Big red Chinese heading, bold legible matte black text, strong blue Chinese translation or takeaway, sparse small orange motion emphasis only. Solid circular black head, exactly two white oval eyes, thin black limbs, oval black feet. An outlined supporting person only if requested. Respect generous margins, no frames, watermarks, decorative type or page numbers. All illustrations below the text. Never reuse reference wording or reference scene. Do not invent more text, logos, signs, lettering or symbols on props. Simplified Chinese. Keep uppercase I and every apostrophe, punctuation mark, and letter distinct and legible.\nImage 1 gives layout and visual style, image 2 is the cover of this new note and defines the new series' scene and character. Follow the action below for this page. Large centered red heading, then exactly six left-aligned black dialogue lines, then the one blue takeaway line, then the drawing. Do not change line order or speaker labels.\nVerbatim text from top to bottom:\n在隔间门外这样说\nA: Is anyone in there?\nB: Yeah, just a minute!\nA: Okay, I'll wait out here.\nB: Sorry about the wait.\nA: No worries.\nB: I'm almost done.\n轻敲门 → 问有人吗 → 在外等\nDrawing: Show the main character waiting well to the side of the closed restroom stall door. A small pair of orange sound strokes beside the door suggests the voice from inside. Never show a person using the restroom."
+    }
+  ]
+}
