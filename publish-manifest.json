@@ -2,16 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "0a4ce6f26fea2da375bab6a0530e9eb72919bb455508bc38632e271e1e73e19a",
-    "publish-history.jsonl": "3642b3ca7ac6fc5e8d6225f6f15957bb2839c367414a07cb1077e0e008069a08",
-    "publish-report.md": "79ea6db098664428a8b4f12e45daf968cca78e730d3c0dd142d991397fd814eb"
+    "index.html": "88969d7e5460dd917a28e02c3824ad0cf78bcc6539036718c4b5eb0f9b550fab",
+    "publish-history.jsonl": "34ff7639084e9756f88ae1fb5ef98465beae7bd5d22cea552b4beb78cda8d7ad",
+    "publish-report.md": "284e8d491966100550cc248b482813eb7b0a65c942f41d4ba74f85480db1cd0f"
   },
   "changes": {
     "added": [
-      "34-给我留一点",
-      "35-杯子漏了",
-      "36-里面有人吗",
-      "37-先别收"
+      "38-再来碗饭",
+      "39-少放点糖",
+      "40-帮我看下门",
+      "41-我快憋不住了"
     ],
     "changed": [],
     "removed": [],
@@ -48,10 +48,14 @@
       "30-厕所没纸了",
       "31-能尝一口吗",
       "32-这水能喝吗",
-      "33-我去趟洗手间"
+      "33-我去趟洗手间",
+      "34-给我留一点",
+      "35-杯子漏了",
+      "36-里面有人吗",
+      "37-先别收"
     ]
   },
-  "generated_at": "2026-12-05T15:42:43Z",
+  "generated_at": "2026-12-23T15:05:18Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -426,6 +430,46 @@
     "notes/37-先别收/web/3_page2.webp",
     "notes/37-先别收/web/4_page3.webp",
     "notes/37-先别收/web/5_page4.webp",
+    "notes/38-再来碗饭/original/1_cover.png",
+    "notes/38-再来碗饭/original/2_page1.png",
+    "notes/38-再来碗饭/original/3_page2.png",
+    "notes/38-再来碗饭/original/4_page3.png",
+    "notes/38-再来碗饭/original/5_page4.png",
+    "notes/38-再来碗饭/web/1_cover.webp",
+    "notes/38-再来碗饭/web/2_page1.webp",
+    "notes/38-再来碗饭/web/3_page2.webp",
+    "notes/38-再来碗饭/web/4_page3.webp",
+    "notes/38-再来碗饭/web/5_page4.webp",
+    "notes/39-少放点糖/original/1_cover.png",
+    "notes/39-少放点糖/original/2_page1.png",
+    "notes/39-少放点糖/original/3_page2.png",
+    "notes/39-少放点糖/original/4_page3.png",
+    "notes/39-少放点糖/original/5_page4.png",
+    "notes/39-少放点糖/web/1_cover.webp",
+    "notes/39-少放点糖/web/2_page1.webp",
+    "notes/39-少放点糖/web/3_page2.webp",
+    "notes/39-少放点糖/web/4_page3.webp",
+    "notes/39-少放点糖/web/5_page4.webp",
+    "notes/40-帮我看下门/original/1_cover.png",
+    "notes/40-帮我看下门/original/2_page1.png",
+    "notes/40-帮我看下门/original/3_page2.png",
+    "notes/40-帮我看下门/original/4_page3.png",
+    "notes/40-帮我看下门/original/5_page4.png",
+    "notes/40-帮我看下门/web/1_cover.webp",
+    "notes/40-帮我看下门/web/2_page1.webp",
+    "notes/40-帮我看下门/web/3_page2.webp",
+    "notes/40-帮我看下门/web/4_page3.webp",
+    "notes/40-帮我看下门/web/5_page4.webp",
+    "notes/41-我快憋不住了/original/1_cover.png",
+    "notes/41-我快憋不住了/original/2_page1.png",
+    "notes/41-我快憋不住了/original/3_page2.png",
+    "notes/41-我快憋不住了/original/4_page3.png",
+    "notes/41-我快憋不住了/original/5_page4.png",
+    "notes/41-我快憋不住了/web/1_cover.webp",
+    "notes/41-我快憋不住了/web/2_page1.webp",
+    "notes/41-我快憋不住了/web/3_page2.webp",
+    "notes/41-我快憋不住了/web/4_page3.webp",
+    "notes/41-我快憋不住了/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -4613,9 +4657,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "先别收，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "4bc3fb44648f54b1db5851a3781b71ca6c3ca1ab03192347473d0efcf58f2f2f",
+      "id": "38-再来碗饭",
+      "images": [
+        {
+          "alt": "再来碗饭",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/38-再来碗饭/original/1_cover.png",
+            "sha256": "ab367c45f4e31a5a4741401150202b688dc8a1b004ea433327d52146a68b37c2",
+            "size": 1090627
+          },
+          "source": "sources/2026-12-23/再来碗饭/1_cover.png",
+          "source_sha256": "ab367c45f4e31a5a4741401150202b688dc8a1b004ea433327d52146a68b37c2",
+          "web": {
+            "format": "webp",
+            "path": "notes/38-再来碗饭/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "fe9375990f0a7cfd17975ad75d13df92aa7172c7d4bf1f3eb328a8be4559b36c",
+            "size": 90700
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说想加饭",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/38-再来碗饭/original/2_page1.png",
+            "sha256": "99225a7bd0771d96b203a24a20e9efdd4e18e6a768514bcd182aeaa6ede316e9",
+            "size": 1159651
+          },
+          "source": "sources/2026-12-23/再来碗饭/2_page1.png",
+          "source_sha256": "99225a7bd0771d96b203a24a20e9efdd4e18e6a768514bcd182aeaa6ede316e9",
+          "web": {
+            "format": "webp",
+            "path": "notes/38-再来碗饭/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "c2de9c30f81764fffff6c02b668a4fe66f499e20464174c3df9d21a4b4a3aaf9",
+            "size": 97060
+          },
+          "width": 1086
+        },
+        {
+          "alt": "问加饭收不收费",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/38-再来碗饭/original/3_page2.png",
+            "sha256": "de67a102fb89f38d25e5f7c49349c7082e5bb0c7361ded373196b1a85d0a69b7",
+            "size": 1160797
+          },
+          "source": "sources/2026-12-23/再来碗饭/3_page2.png",
+          "source_sha256": "de67a102fb89f38d25e5f7c49349c7082e5bb0c7361ded373196b1a85d0a69b7",
+          "web": {
+            "format": "webp",
+            "path": "notes/38-再来碗饭/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "8b139b903933f10efc2bf628ebad234b5621f2d679c1676d93eb9e0fa978506f",
+            "size": 98292
+          },
+          "width": 1086
+        },
+        {
+          "alt": "确认只要一碗",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/38-再来碗饭/original/4_page3.png",
+            "sha256": "4da2134d1b2e4e1e78649c475bdcf5d9ee0186f608bc8aeaa94c825344bf8fb0",
+            "size": 1141859
+          },
+          "source": "sources/2026-12-23/再来碗饭/4_page3.png",
+          "source_sha256": "4da2134d1b2e4e1e78649c475bdcf5d9ee0186f608bc8aeaa94c825344bf8fb0",
+          "web": {
+            "format": "webp",
+            "path": "notes/38-再来碗饭/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "a767f1ec268a5ea3a36f2f9c16abfb37cacd4aea0c43fd3d64932bc514f7d5ee",
+            "size": 92002
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在餐厅这样加饭",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/38-再来碗饭/original/5_page4.png",
+            "sha256": "86563a1ce221afe3699673d81d757a276bbfe5ad05c0f4c89766f0a071901acb",
+            "size": 1525942
+          },
+          "source": "sources/2026-12-23/再来碗饭/5_page4.png",
+          "source_sha256": "86563a1ce221afe3699673d81d757a276bbfe5ad05c0f4c89766f0a071901acb",
+          "web": {
+            "format": "webp",
+            "path": "notes/38-再来碗饭/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "05bb6e7951f1e9ad020250aedcb2965e752ae7babe0cd1d3949e739ccf8b38e3",
+            "size": 116400
+          },
+          "width": 1086
+        }
+      ],
+      "order": 38,
+      "source_note": "sources/2026-12-23/再来碗饭/再来碗饭_xhs.md",
+      "source_note_sha256": "6a9c60f559809d0e7eeece4e2ea5727928336400cb312916451c3f7287d90841",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "再来碗饭，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "34f8c74809143bb7c8f6c746fbd5d71077b892f80c90ffe81135553d8e70df07",
+      "id": "39-少放点糖",
+      "images": [
+        {
+          "alt": "少放点糖",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/39-少放点糖/original/1_cover.png",
+            "sha256": "9f692ca4a5f9156d68cc905cc5325f3c456c8e4feb8b33eb58302766b7574ea9",
+            "size": 1049513
+          },
+          "source": "sources/2026-12-23/少放点糖/1_cover.png",
+          "source_sha256": "9f692ca4a5f9156d68cc905cc5325f3c456c8e4feb8b33eb58302766b7574ea9",
+          "web": {
+            "format": "webp",
+            "path": "notes/39-少放点糖/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "49afa787054c1a4f64f83dbc501a95d72fa6380221a0afe886097bdef9203358",
+            "size": 83634
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说想要少糖",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/39-少放点糖/original/2_page1.png",
+            "sha256": "8f6cbe3bfeac84ecf1dad7c60257ee6fd04f3d8ecaf8a62a755f036b2a031f85",
+            "size": 1073976
+          },
+          "source": "sources/2026-12-23/少放点糖/2_page1.png",
+          "source_sha256": "8f6cbe3bfeac84ecf1dad7c60257ee6fd04f3d8ecaf8a62a755f036b2a031f85",
+          "web": {
+            "format": "webp",
+            "path": "notes/39-少放点糖/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "70225908800d53e68f7022e31587fb7fb8fe2569e4bad6ba5c27a326be510f43",
+            "size": 85636
+          },
+          "width": 1086
+        },
+        {
+          "alt": "想要一半的糖",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/39-少放点糖/original/3_page2.png",
+            "sha256": "f7adf1524c5fbb5d7a2bdb37850f6f9c2c95d009c81ae3c5483edceff1fc5be2",
+            "size": 1125703
+          },
+          "source": "sources/2026-12-23/少放点糖/3_page2.png",
+          "source_sha256": "f7adf1524c5fbb5d7a2bdb37850f6f9c2c95d009c81ae3c5483edceff1fc5be2",
+          "web": {
+            "format": "webp",
+            "path": "notes/39-少放点糖/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "150a8963fefe529a6c2db9763519731c2bb33f7475f3cb1137e2fc11e4b6ac10",
+            "size": 89472
+          },
+          "width": 1086
+        },
+        {
+          "alt": "如果糖量是固定的",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/39-少放点糖/original/4_page3.png",
+            "sha256": "b33c04b6fa62688437a7f2e22664a30fddc380b6bdae510284217f5e53284f03",
+            "size": 1176927
+          },
+          "source": "sources/2026-12-23/少放点糖/4_page3.png",
+          "source_sha256": "b33c04b6fa62688437a7f2e22664a30fddc380b6bdae510284217f5e53284f03",
+          "web": {
+            "format": "webp",
+            "path": "notes/39-少放点糖/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "936df3d3b625d96963a3e240ffeb34b755a7ea5d066b539e9a733371e41ab34b",
+            "size": 99592
+          },
+          "width": 1086
+        },
+        {
+          "alt": "点奶茶时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/39-少放点糖/original/5_page4.png",
+            "sha256": "e56c98a2a9e786fbc553d40975736370649de3f5bdcd546f61843fedee669b76",
+            "size": 1415695
+          },
+          "source": "sources/2026-12-23/少放点糖/5_page4.png",
+          "source_sha256": "e56c98a2a9e786fbc553d40975736370649de3f5bdcd546f61843fedee669b76",
+          "web": {
+            "format": "webp",
+            "path": "notes/39-少放点糖/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "cba04258f4fb2dde59c621cc3f24a07a0a91fe366dafc9f7ebaa0480538c0cbc",
+            "size": 106350
+          },
+          "width": 1086
+        }
+      ],
+      "order": 39,
+      "source_note": "sources/2026-12-23/少放点糖/少放点糖_xhs.md",
+      "source_note_sha256": "1a2ca09c3af5be63d0ae40abfcb2856e365ee555111fc1ece8a459bdba3c01fd",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "少放点糖，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "39fe5873d2c6757dbde6c1388afa7947a3febd8403c45ccf73520b90d01b6506",
+      "id": "40-帮我看下门",
+      "images": [
+        {
+          "alt": "帮我看下门",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/40-帮我看下门/original/1_cover.png",
+            "sha256": "76edb1a9a0e079dd04dcaf58fb6e1b887d41a347660c14d519fda59252b4a45f",
+            "size": 1033185
+          },
+          "source": "sources/2026-12-23/帮我看下门/1_cover.png",
+          "source_sha256": "76edb1a9a0e079dd04dcaf58fb6e1b887d41a347660c14d519fda59252b4a45f",
+          "web": {
+            "format": "webp",
+            "path": "notes/40-帮我看下门/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "1f4c7143b2b359509807dc4f409d308028c22b294c7658dd812ecfb397a70775",
+            "size": 73792
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说门锁不上",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/40-帮我看下门/original/2_page1.png",
+            "sha256": "1a6aaf9a26cd56c8f73fceb2a94ff9718baa135449e39eb68af56a2d443916b9",
+            "size": 1039348
+          },
+          "source": "sources/2026-12-23/帮我看下门/2_page1.png",
+          "source_sha256": "1a6aaf9a26cd56c8f73fceb2a94ff9718baa135449e39eb68af56a2d443916b9",
+          "web": {
+            "format": "webp",
+            "path": "notes/40-帮我看下门/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "79f9e27b54d51e7925beb70e120345d15c161885bddb40fda044e5f0b763a9f2",
+            "size": 68460
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请朋友守一下",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/40-帮我看下门/original/3_page2.png",
+            "sha256": "d0795084c1c317ce696d582b379b3fcf9580cd77485b61a7e169d64d3a20cf36",
+            "size": 1080488
+          },
+          "source": "sources/2026-12-23/帮我看下门/3_page2.png",
+          "source_sha256": "d0795084c1c317ce696d582b379b3fcf9580cd77485b61a7e169d64d3a20cf36",
+          "web": {
+            "format": "webp",
+            "path": "notes/40-帮我看下门/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "71786ae9351e99e916024544318f657cc6b5961348493723e271f8bc38bcf59f",
+            "size": 79368
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请朋友把门抵住",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/40-帮我看下门/original/4_page3.png",
+            "sha256": "18d06b06b65f87a2d50eeac1b500324cf9c55e7f6342fe90a1d6a675a2d5302d",
+            "size": 1044389
+          },
+          "source": "sources/2026-12-23/帮我看下门/4_page3.png",
+          "source_sha256": "18d06b06b65f87a2d50eeac1b500324cf9c55e7f6342fe90a1d6a675a2d5302d",
+          "web": {
+            "format": "webp",
+            "path": "notes/40-帮我看下门/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "c29694d0d968ecf4ef8fc6476d663560fba68fab863b42ad12ba86398c2c33ba",
+            "size": 78014
+          },
+          "width": 1086
+        },
+        {
+          "alt": "门锁坏了这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/40-帮我看下门/original/5_page4.png",
+            "sha256": "460439e701c49f0c0092b84a85a971d06e42a5402e4d3cfd3f5dd8052dba5f4b",
+            "size": 1344675
+          },
+          "source": "sources/2026-12-23/帮我看下门/5_page4.png",
+          "source_sha256": "460439e701c49f0c0092b84a85a971d06e42a5402e4d3cfd3f5dd8052dba5f4b",
+          "web": {
+            "format": "webp",
+            "path": "notes/40-帮我看下门/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "17376f47308363d3bfe89c856a40c2a0cef7570ceda8a5b3ff54136c4b6ea28a",
+            "size": 90896
+          },
+          "width": 1086
+        }
+      ],
+      "order": 40,
+      "source_note": "sources/2026-12-23/帮我看下门/帮我看下门_xhs.md",
+      "source_note_sha256": "d50d10b9df6f3a6f296ba737aa5ea3f3f3b39fefb10e210754903172dfa714a9",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "帮我看下门，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "2ea0cb22c5be5ac91af1c5e2c3c0f512a51bbff9b8d24845d75d67feb943e4ef",
+      "id": "41-我快憋不住了",
+      "images": [
+        {
+          "alt": "我快憋不住了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/41-我快憋不住了/original/1_cover.png",
+            "sha256": "9a07b36d760189eb13854f7397d4c3e80949151750530cbb0945557340930068",
+            "size": 1009165
+          },
+          "source": "sources/2026-12-23/我快憋不住了/1_cover.png",
+          "source_sha256": "9a07b36d760189eb13854f7397d4c3e80949151750530cbb0945557340930068",
+          "web": {
+            "format": "webp",
+            "path": "notes/41-我快憋不住了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "c9282fef9a5f06649db225cf7c0e6cf7b881350f27d262a2b8cc43bb2ef93c9d",
+            "size": 73924
+          },
+          "width": 1086
+        },
+        {
+          "alt": "跟朋友说有多急",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/41-我快憋不住了/original/2_page1.png",
+            "sha256": "029f4006b9478865b7d9881db492b3dec78cbb7d995d3d8780bb51ccdd379a97",
+            "size": 1078332
+          },
+          "source": "sources/2026-12-23/我快憋不住了/2_page1.png",
+          "source_sha256": "029f4006b9478865b7d9881db492b3dec78cbb7d995d3d8780bb51ccdd379a97",
+          "web": {
+            "format": "webp",
+            "path": "notes/41-我快憋不住了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "1c5e75cbc54e63c195fb5731693cba4fbfa45c10254883aba1b2916677b6b5d1",
+            "size": 82492
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先跟对方打招呼",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/41-我快憋不住了/original/3_page2.png",
+            "sha256": "d58f9a1fab02d38e77c40f7649e88909f31cb8f98d603a84491793a2dedef654",
+            "size": 1040026
+          },
+          "source": "sources/2026-12-23/我快憋不住了/3_page2.png",
+          "source_sha256": "d58f9a1fab02d38e77c40f7649e88909f31cb8f98d603a84491793a2dedef654",
+          "web": {
+            "format": "webp",
+            "path": "notes/41-我快憋不住了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "a5b483850a9523c33bc74d267e7301056d7c42828f04a2635b899419a77f204f",
+            "size": 83334
+          },
+          "width": 1086
+        },
+        {
+          "alt": "问能不能先上",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/41-我快憋不住了/original/4_page3.png",
+            "sha256": "fad24a783c55fdb32f57c8b0275f27bfee2231d84ec33cf9cae4981e7177e68e",
+            "size": 986081
+          },
+          "source": "sources/2026-12-23/我快憋不住了/4_page3.png",
+          "source_sha256": "fad24a783c55fdb32f57c8b0275f27bfee2231d84ec33cf9cae4981e7177e68e",
+          "web": {
+            "format": "webp",
+            "path": "notes/41-我快憋不住了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "b1236135c08c7085472538c518bc44808078b61e17b2211d8b670aeb81de4190",
+            "size": 69086
+          },
+          "width": 1086
+        },
+        {
+          "alt": "排队时这样商量",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/41-我快憋不住了/original/5_page4.png",
+            "sha256": "2639c5ec791ff21f92396e04c78f99feab7726de50481b3466a23ba7871cda67",
+            "size": 1351734
+          },
+          "source": "sources/2026-12-23/我快憋不住了/5_page4.png",
+          "source_sha256": "2639c5ec791ff21f92396e04c78f99feab7726de50481b3466a23ba7871cda67",
+          "web": {
+            "format": "webp",
+            "path": "notes/41-我快憋不住了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "1235b6e9818d0ac61f17780df135897faf47623006f4434b022df3277e545836",
+            "size": 95342
+          },
+          "width": 1086
+        }
+      ],
+      "order": 41,
+      "source_note": "sources/2026-12-23/我快憋不住了/我快憋不住了_xhs.md",
+      "source_note_sha256": "6de6e7d3452beffc7d23bb23cdb2a441f0a9b651de793b2e3350b6b4a55c0407",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "我快憋不住了，英文怎么说？"
     }
   ],
-  "output_digest": "b1cbd807cc05aba1c50d5024e4927f7bd4faab0dc0458a2c38c6034bd4294001",
+  "output_digest": "f5db554b6369567a05541311a34fd6e1e2619cbdb0c218e0310c6f49fbaf5b1e",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -4625,15 +5121,15 @@
     "access_gate": true,
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
-    "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-05",
-    "title": "小红书英语口语｜37篇"
+    "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-23",
+    "title": "小红书英语口语｜41篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 185,
-    "notes": 37,
-    "original_bytes": 236564565,
-    "savings_percent": 93.82676437614398,
-    "webp_bytes": 14603688
+    "images": 205,
+    "notes": 41,
+    "original_bytes": 259492678,
+    "savings_percent": 93.696340827004,
+    "webp_bytes": 16357534
   }
 }

@@ -1,0 +1,87 @@
+{
+  "title": "再来碗饭，英文怎么说？",
+  "focus": "再来碗饭",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "与「我吃不下了」「先别收」不同，这次是米饭吃完了，想再添一碗。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "再来碗饭",
+      "kind": "cover",
+      "texts": [
+        "再来碗饭",
+        "英文怎么说？",
+        "加饭前先问价"
+      ],
+      "prompt": "Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, an oversized black Chinese question, then a smaller, vivid blue Chinese hint. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n再来碗饭\n英文怎么说？\n加饭前先问价\nNew illustration below all text: A black-headed diner at a restaurant table with a plate of vegetables and chopsticks, a white-outline apron-wearing server and a small plain rice bowl. The diner holds up an empty rice bowl, angled to show it is empty. Above the server's open palm is a fresh bowl heaped with steaming white rice. The diner looks eagerly at the rice."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说想加饭",
+      "kind": "lesson",
+      "texts": [
+        "先说想加饭",
+        "Could I get another bowl of rice?",
+        "能再来碗米饭吗？"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n先说想加饭\nCould I get another bowl of rice?\n能再来碗米饭吗？\nNew illustration below all text: A black-headed diner at a restaurant table with a plate of vegetables and chopsticks, a white-outline apron-wearing server and a small plain rice bowl. The diner points into the empty bowl while looking up at the attentive server, chopsticks on the table."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "问加饭收不收费",
+      "kind": "lesson",
+      "texts": [
+        "问加饭收不收费",
+        "Is there an extra charge?",
+        "加饭要另收费吗？"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n问加饭收不收费\nIs there an extra charge?\n加饭要另收费吗？\nNew illustration below all text: A black-headed diner at a restaurant table with a plate of vegetables and chopsticks, a white-outline apron-wearing server and a small plain rice bowl. The diner gestures with a coin as the server shows a small blank receipt. Empty bowl on the table."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "确认只要一碗",
+      "kind": "lesson",
+      "texts": [
+        "确认只要一碗",
+        "Just one more, please.",
+        "再来一碗就好。"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n确认只要一碗\nJust one more, please.\n再来一碗就好。\nNew illustration below all text: A black-headed diner at a restaurant table with a plate of vegetables and chopsticks, a white-outline apron-wearing server and a small plain rice bowl. The diner raises one index finger to indicate one. The server holds a fresh full rice bowl."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "在餐厅这样加饭",
+      "kind": "dialogue",
+      "texts": [
+        "在餐厅这样加饭",
+        "A: Could I get more rice?",
+        "B: Sure. How many bowls?",
+        "A: Is there an extra charge?",
+        "B: It's a dollar a bowl.",
+        "A: Just one more, please.",
+        "B: Coming right up!",
+        "开口加饭 → 问价 → 确认数量"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, six black left-aligned dialogue lines, keeping every speaker label and apostrophe. Then one centered blue Chinese summary with arrows. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n在餐厅这样加饭\nA: Could I get more rice?\nB: Sure. How many bowls?\nA: Is there an extra charge?\nB: It's a dollar a bowl.\nA: Just one more, please.\nB: Coming right up!\n开口加饭 → 问价 → 确认数量\nNew illustration below all text: A black-headed diner at a restaurant table with a plate of vegetables and chopsticks, a white-outline apron-wearing server and a small plain rice bowl. The server places one heaped bowl of white rice in front of the delighted diner who is holding chopsticks."
+    }
+  ]
+}

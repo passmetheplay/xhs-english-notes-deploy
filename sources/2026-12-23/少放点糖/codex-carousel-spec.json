@@ -1,0 +1,87 @@
+{
+  "title": "少放点糖，英文怎么说？",
+  "focus": "少放点糖",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "点单时调整糖量，区别于不加冰、加水和询问饮用水。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "少放点糖",
+      "kind": "cover",
+      "texts": [
+        "少放点糖",
+        "英文怎么说？",
+        "点奶茶时这样说"
+      ],
+      "prompt": "Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, an oversized black Chinese question, then a smaller, vivid blue Chinese hint. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n少放点糖\n英文怎么说？\n点奶茶时这样说\nNew illustration below all text: A black-headed customer at a tiny bubble tea counter with a white-outline apron-wearing barista, a clear outlined cup with a wide straw and a few black tapioca pearls, and a small sugar jar. The barista is about to tip a heaping spoon of sugar over the cup. The customer holds thumb and index finger a tiny distance apart to request less. One small orange motion accent at the gesture."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说想要少糖",
+      "kind": "lesson",
+      "texts": [
+        "先说想要少糖",
+        "Less sugar, please.",
+        "请少放点糖。"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n先说想要少糖\nLess sugar, please.\n请少放点糖。\nNew illustration below all text: A black-headed customer at a tiny bubble tea counter with a white-outline apron-wearing barista, a clear outlined cup with a wide straw and a few black tapioca pearls, and a small sugar jar. The customer raises a hand while the barista pauses with a small teaspoon above the sugar jar. A cup of bubble tea is between them."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "想要一半的糖",
+      "kind": "lesson",
+      "texts": [
+        "想要一半的糖",
+        "Half the usual amount, please.",
+        "放平时一半的糖就好。"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n想要一半的糖\nHalf the usual amount, please.\n放平时一半的糖就好。\nNew illustration below all text: A black-headed customer at a tiny bubble tea counter with a white-outline apron-wearing barista, a clear outlined cup with a wide straw and a few black tapioca pearls, and a small sugar jar. The customer points at a half-filled measuring scoop that the barista holds over the cup. No measuring marks or labels."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "如果糖量是固定的",
+      "kind": "lesson",
+      "texts": [
+        "如果糖量是固定的",
+        "Is it already sweetened?",
+        "这个已经加过糖了吗？"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n如果糖量是固定的\nIs it already sweetened?\n这个已经加过糖了吗？\nNew illustration below all text: A black-headed customer at a tiny bubble tea counter with a white-outline apron-wearing barista, a clear outlined cup with a wide straw and a few black tapioca pearls, and a small sugar jar. The barista indicates a plain jug of premixed milk tea as the customer points curiously at the jug. No labels."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "点奶茶时这样说",
+      "kind": "dialogue",
+      "texts": [
+        "点奶茶时这样说",
+        "A: Can I get a milk tea?",
+        "B: Sure. How sweet?",
+        "A: Less sugar, please.",
+        "B: Would half be okay?",
+        "A: Yes, that's perfect.",
+        "B: You got it!",
+        "点奶茶 → 说少糖 → 确认半糖"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, six black left-aligned dialogue lines, keeping every speaker label and apostrophe. Then one centered blue Chinese summary with arrows. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n点奶茶时这样说\nA: Can I get a milk tea?\nB: Sure. How sweet?\nA: Less sugar, please.\nB: Would half be okay?\nA: Yes, that's perfect.\nB: You got it!\n点奶茶 → 说少糖 → 确认半糖\nNew illustration below all text: A black-headed customer at a tiny bubble tea counter with a white-outline apron-wearing barista, a clear outlined cup with a wide straw and a few black tapioca pearls, and a small sugar jar. The barista hands a finished bubble tea with a wide straw to the customer, who reaches out for it. No menu."
+    }
+  ]
+}

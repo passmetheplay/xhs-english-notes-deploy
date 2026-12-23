@@ -1,0 +1,87 @@
+{
+  "title": "我快憋不住了，英文怎么说？",
+  "focus": "我快憋不住了",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "区别于问路、离席和提醒别人别插队，练习内急时向排在前面的人征求同意。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "我快憋不住了",
+      "kind": "cover",
+      "texts": [
+        "我快憋不住了",
+        "英文怎么说？",
+        "排队时怎么开口"
+      ],
+      "prompt": "Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, an oversized black Chinese question, then a smaller, vivid blue Chinese hint. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n我快憋不住了\n英文怎么说？\n排队时怎么开口\nNew illustration below all text: Outside a closed public restroom door with a small black male/female pictogram, a black-headed hero urgently crossing his legs stands behind one white-outline person who is waiting. No other people, letters or bodily functions. With knees tightly crossed and tiny orange stress marks by the knees, the hero raises a tentative hand to speak to the only person ahead in line, who turns to listen. Door on right."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "跟朋友说有多急",
+      "kind": "lesson",
+      "texts": [
+        "跟朋友说有多急",
+        "I can't hold it much longer.",
+        "我快憋不住了。"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n跟朋友说有多急\nI can't hold it much longer.\n我快憋不住了。\nNew illustration below all text: Outside a closed public restroom door with a small black male/female pictogram, a black-headed hero urgently crossing his legs stands behind one white-outline person who is waiting. No other people, letters or bodily functions. The hero shifts anxiously from one foot to the other, knees together, leaning forward to tell a friend holding a shopping bag. Little orange motion marks by knees."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "先跟对方打招呼",
+      "kind": "lesson",
+      "texts": [
+        "先跟对方打招呼",
+        "Excuse me. It's urgent.",
+        "不好意思，我有点急。"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n先跟对方打招呼\nExcuse me. It's urgent.\n不好意思，我有点急。\nNew illustration below all text: Outside a closed public restroom door with a small black male/female pictogram, a black-headed hero urgently crossing his legs stands behind one white-outline person who is waiting. No other people, letters or bodily functions. In the queue the hero discreetly raises one hand at shoulder height, the person closest to the restroom door turns around to listen."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "问能不能先上",
+      "kind": "lesson",
+      "texts": [
+        "问能不能先上",
+        "Could I go ahead of you?",
+        "能让我先上吗？"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n问能不能先上\nCould I go ahead of you?\n能让我先上吗？\nNew illustration below all text: Outside a closed public restroom door with a small black male/female pictogram, a black-headed hero urgently crossing his legs stands behind one white-outline person who is waiting. No other people, letters or bodily functions. The hero gestures politely toward the restroom door beyond the waiting person with an open hand, staying behind them."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "排队时这样商量",
+      "kind": "dialogue",
+      "texts": [
+        "排队时这样商量",
+        "A: Excuse me. It's urgent.",
+        "B: Oh, are you okay?",
+        "A: Could I go ahead of you?",
+        "B: Of course. Go ahead.",
+        "A: Thank you so much!",
+        "B: No problem.",
+        "说明情况 → 先问 → 等对方同意"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, six black left-aligned dialogue lines, keeping every speaker label and apostrophe. Then one centered blue Chinese summary with arrows. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n排队时这样商量\nA: Excuse me. It's urgent.\nB: Oh, are you okay?\nA: Could I go ahead of you?\nB: Of course. Go ahead.\nA: Thank you so much!\nB: No problem.\n说明情况 → 先问 → 等对方同意\nNew illustration below all text: Outside a closed public restroom door with a small black male/female pictogram, a black-headed hero urgently crossing his legs stands behind one white-outline person who is waiting. No other people, letters or bodily functions. The white-outline person steps aside and gestures courteously with an open palm, letting the black-headed hero hurry through the now open door. A few orange movement lines.\n\nRevision:\nEdit this specific 3:4 portrait 1086x1448 PNG. Preserve every existing text line exactly, full lettering, spacing, colors, and layout, without any change. Fix ONLY the lower scene. Remove the entire duplicate black-headed figure at the far left and the marks surrounding it, leaving plain pure white background there. Recenter the two remaining figures and door for balance. The new lower scene must show exactly TWO characters total: on the left ONE white outline person stepping aside and gesturing towards the open restroom door, and on the right ONE single black-headed hero with two white eyes running through the door. Only one instance of the black-headed hero in this whole image. Keep the restroom pictogram. No other people or new details. Retain the original verbatim text:\n排队时这样商量\nA: Excuse me. It's urgent.\nB: Oh, are you okay?\nA: Could I go ahead of you?\nB: Of course. Go ahead.\nA: Thank you so much!\nB: No problem.\n说明情况 → 先问 → 等对方同意"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "帮我看下门，英文怎么说？",
+  "focus": "帮我看下门",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "已有笔记是在门外确认有没有人。这次是门锁失灵，请同行朋友在外面守门，无需报修。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "帮我看下门",
+      "kind": "cover",
+      "texts": [
+        "帮我看下门",
+        "英文怎么说？",
+        "隔间门锁不上"
+      ],
+      "prompt": "Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, an oversized black Chinese question, then a smaller, vivid blue Chinese hint. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n帮我看下门\n英文怎么说？\n隔间门锁不上\nNew illustration below all text: A plain public restroom stall door with a simple visible sliding latch, black-headed hero and white-outline friend carrying a small shoulder bag. No lettering. Both characters standing, no toilet or bodily functions. The hero peeks out from behind a slightly ajar stall door, one hand indicating its misaligned latch while asking a friend outside to guard the door. Two orange marks by the latch."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说门锁不上",
+      "kind": "lesson",
+      "texts": [
+        "先说门锁不上",
+        "The door won't lock.",
+        "这门锁不上。"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n先说门锁不上\nThe door won't lock.\n这门锁不上。\nNew illustration below all text: A plain public restroom stall door with a simple visible sliding latch, black-headed hero and white-outline friend carrying a small shoulder bag. No lettering. Both characters standing, no toilet or bodily functions. Close side view of the hero sliding the bolt that misses the strike plate. Simple two orange stress strokes at the latch. No friend needed."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "请朋友守一下",
+      "kind": "lesson",
+      "texts": [
+        "请朋友守一下",
+        "Can you watch the door for me?",
+        "能帮我看下门吗？"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n请朋友守一下\nCan you watch the door for me?\n能帮我看下门吗？\nNew illustration below all text: A plain public restroom stall door with a simple visible sliding latch, black-headed hero and white-outline friend carrying a small shoulder bag. No lettering. Both characters standing, no toilet or bodily functions. The black head peeks out around the door, gesturing to the white-outline friend, who stands just outside and gives a thumbs-up."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "请朋友把门抵住",
+      "kind": "lesson",
+      "texts": [
+        "请朋友把门抵住",
+        "Could you hold it shut?",
+        "能帮我抵住门吗？"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, large black English, one or two lines with a natural line break if needed. Then one blue Chinese translation. Keep every apostrophe, capital and punctuation mark. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n请朋友把门抵住\nCould you hold it shut?\n能帮我抵住门吗？\nNew illustration below all text: A plain public restroom stall door with a simple visible sliding latch, black-headed hero and white-outline friend carrying a small shoulder bag. No lettering. Both characters standing, no toilet or bodily functions. The outlined friend outside braces a hand flat against the almost closed door, while the hero peeks out through a narrow gap. Emphasis strokes at the friend's hand."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "门锁坏了这样说",
+      "kind": "dialogue",
+      "texts": [
+        "门锁坏了这样说",
+        "A: The door won't lock.",
+        "B: Want me to stand here?",
+        "A: Yes, please.",
+        "B: I'll watch the door.",
+        "A: Could you hold it shut?",
+        "B: Sure. Take your time.",
+        "说明问题 → 请朋友守门"
+      ],
+      "prompt": "Reference 1 controls the page layout and lettering. Reference 2 is this lesson’s cover, use its characters and props for continuity. Adapt the reference page into a new finished 1086×1448 PNG, 3:4 portrait Simplified Chinese English-learning carousel page. Match the reference's bold handwritten lettering, visual hierarchy and the identical little hero with a solid black circular head, two white oval eyes with pupils, two tiny curved brows, single-line stick torso, thin black arms and legs and oval black feet. Pure white background, generous margins, no borders, watermarks, page numbers or extra words. Replace all old words and scene. Large red centered Chinese heading. Below, six black left-aligned dialogue lines, keeping every speaker label and apostrophe. Then one centered blue Chinese summary with arrows. Simple bold black line art in lower half with tiny orange emphasis marks only. No lettering on props. Print ONLY the following text, exactly:\n门锁坏了这样说\nA: The door won't lock.\nB: Want me to stand here?\nA: Yes, please.\nB: I'll watch the door.\nA: Could you hold it shut?\nB: Sure. Take your time.\n说明问题 → 请朋友守门\nNew illustration below all text: A plain public restroom stall door with a simple visible sliding latch, black-headed hero and white-outline friend carrying a small shoulder bag. No lettering. Both characters standing, no toilet or bodily functions. The friend with a shoulder bag holds the door closed from the outside. Show only the top of the black head with eyes just visible ABOVE the partition, separated from the friend by the door."
+    }
+  ]
+}
