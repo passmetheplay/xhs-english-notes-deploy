@@ -2,16 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "88969d7e5460dd917a28e02c3824ad0cf78bcc6539036718c4b5eb0f9b550fab",
-    "publish-history.jsonl": "34ff7639084e9756f88ae1fb5ef98465beae7bd5d22cea552b4beb78cda8d7ad",
-    "publish-report.md": "284e8d491966100550cc248b482813eb7b0a65c942f41d4ba74f85480db1cd0f"
+    "index.html": "2b09832bb680dd59316abf4a638a130b5df937014016df64cf4b1f9781b1ce27",
+    "publish-history.jsonl": "56193baeee0e6b7f71ddaa2c7c1546f5700f127d9ce5b3ea6295ee27611fa6b0",
+    "publish-report.md": "3542f463f1ffca0b40cee9f2b40282d8f28c1ad2e00a02209ec141680f3f75e3"
   },
   "changes": {
     "added": [
-      "38-再来碗饭",
-      "39-少放点糖",
-      "40-帮我看下门",
-      "41-我快憋不住了"
+      "42-筷子掉了",
+      "43-来杯常温水",
+      "44-借用洗手间",
+      "45-马桶冲不了"
     ],
     "changed": [],
     "removed": [],
@@ -52,10 +52,14 @@
       "34-给我留一点",
       "35-杯子漏了",
       "36-里面有人吗",
-      "37-先别收"
+      "37-先别收",
+      "38-再来碗饭",
+      "39-少放点糖",
+      "40-帮我看下门",
+      "41-我快憋不住了"
     ]
   },
-  "generated_at": "2026-12-23T15:05:18Z",
+  "generated_at": "2026-12-23T15:20:19Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -470,6 +474,46 @@
     "notes/41-我快憋不住了/web/3_page2.webp",
     "notes/41-我快憋不住了/web/4_page3.webp",
     "notes/41-我快憋不住了/web/5_page4.webp",
+    "notes/42-筷子掉了/original/1_cover.png",
+    "notes/42-筷子掉了/original/2_page1.png",
+    "notes/42-筷子掉了/original/3_page2.png",
+    "notes/42-筷子掉了/original/4_page3.png",
+    "notes/42-筷子掉了/original/5_page4.png",
+    "notes/42-筷子掉了/web/1_cover.webp",
+    "notes/42-筷子掉了/web/2_page1.webp",
+    "notes/42-筷子掉了/web/3_page2.webp",
+    "notes/42-筷子掉了/web/4_page3.webp",
+    "notes/42-筷子掉了/web/5_page4.webp",
+    "notes/43-来杯常温水/original/1_cover.png",
+    "notes/43-来杯常温水/original/2_page1.png",
+    "notes/43-来杯常温水/original/3_page2.png",
+    "notes/43-来杯常温水/original/4_page3.png",
+    "notes/43-来杯常温水/original/5_page4.png",
+    "notes/43-来杯常温水/web/1_cover.webp",
+    "notes/43-来杯常温水/web/2_page1.webp",
+    "notes/43-来杯常温水/web/3_page2.webp",
+    "notes/43-来杯常温水/web/4_page3.webp",
+    "notes/43-来杯常温水/web/5_page4.webp",
+    "notes/44-借用洗手间/original/1_cover.png",
+    "notes/44-借用洗手间/original/2_page1.png",
+    "notes/44-借用洗手间/original/3_page2.png",
+    "notes/44-借用洗手间/original/4_page3.png",
+    "notes/44-借用洗手间/original/5_page4.png",
+    "notes/44-借用洗手间/web/1_cover.webp",
+    "notes/44-借用洗手间/web/2_page1.webp",
+    "notes/44-借用洗手间/web/3_page2.webp",
+    "notes/44-借用洗手间/web/4_page3.webp",
+    "notes/44-借用洗手间/web/5_page4.webp",
+    "notes/45-马桶冲不了/original/1_cover.png",
+    "notes/45-马桶冲不了/original/2_page1.png",
+    "notes/45-马桶冲不了/original/3_page2.png",
+    "notes/45-马桶冲不了/original/4_page3.png",
+    "notes/45-马桶冲不了/original/5_page4.png",
+    "notes/45-马桶冲不了/web/1_cover.webp",
+    "notes/45-马桶冲不了/web/2_page1.webp",
+    "notes/45-马桶冲不了/web/3_page2.webp",
+    "notes/45-马桶冲不了/web/4_page3.webp",
+    "notes/45-马桶冲不了/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -5109,9 +5153,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "我快憋不住了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "bcb31f70c435b29449e8b2f317e389e261e17b1fab5953de696699123e8a2d4c",
+      "id": "42-筷子掉了",
+      "images": [
+        {
+          "alt": "筷子掉了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/42-筷子掉了/original/1_cover.png",
+            "sha256": "2550f6aba86a7fac6c2a2cd1d0f1e4f192690f9d796d1ecba6b17d1b526e334b",
+            "size": 1051192
+          },
+          "source": "sources/2026-12-23/筷子掉了/1_cover.png",
+          "source_sha256": "2550f6aba86a7fac6c2a2cd1d0f1e4f192690f9d796d1ecba6b17d1b526e334b",
+          "web": {
+            "format": "webp",
+            "path": "notes/42-筷子掉了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "9b3ebb6b4554fe382484ff91a0272f0f4a78543c9b58979d06bc7a4d1b54c7c5",
+            "size": 84178
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说筷子掉了",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/42-筷子掉了/original/2_page1.png",
+            "sha256": "c2e7e865c7d8d13aff6eb5a3a39bc7f656f002ec1b5553bd933854f1375cc22c",
+            "size": 1111894
+          },
+          "source": "sources/2026-12-23/筷子掉了/2_page1.png",
+          "source_sha256": "c2e7e865c7d8d13aff6eb5a3a39bc7f656f002ec1b5553bd933854f1375cc22c",
+          "web": {
+            "format": "webp",
+            "path": "notes/42-筷子掉了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "238909964070fdcbe2a1e7d0703c71a4d11bfe87865024f66c99a207077de3c4",
+            "size": 89798
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请店员换一双",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/42-筷子掉了/original/3_page2.png",
+            "sha256": "0091125c69bc24ed34daee25fb1ac7bf4af1aa82cf9a578ba151905170dd2731",
+            "size": 1128664
+          },
+          "source": "sources/2026-12-23/筷子掉了/3_page2.png",
+          "source_sha256": "0091125c69bc24ed34daee25fb1ac7bf4af1aa82cf9a578ba151905170dd2731",
+          "web": {
+            "format": "webp",
+            "path": "notes/42-筷子掉了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "a0d4405bbcc7be54e93950f43f1c84bd000216580d2ca50c6d17ca0f1b8a2c1c",
+            "size": 95010
+          },
+          "width": 1086
+        },
+        {
+          "alt": "听懂店员的回应",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/42-筷子掉了/original/4_page3.png",
+            "sha256": "94bf908fd35ccaf2756a31b5ea87be6d7c47fc1ddd846b0431959beff3b1bbac",
+            "size": 1116469
+          },
+          "source": "sources/2026-12-23/筷子掉了/4_page3.png",
+          "source_sha256": "94bf908fd35ccaf2756a31b5ea87be6d7c47fc1ddd846b0431959beff3b1bbac",
+          "web": {
+            "format": "webp",
+            "path": "notes/42-筷子掉了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "143ee2da828444fd53fb115058fd1fbd4e2e2c1df9db237acd138d838ad32b16",
+            "size": 96366
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在面馆这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/42-筷子掉了/original/5_page4.png",
+            "sha256": "ffe570398b8d714f2b79ad351cf458bf99aa1bb2ada7f71f791ecf2b1ac7b198",
+            "size": 1508641
+          },
+          "source": "sources/2026-12-23/筷子掉了/5_page4.png",
+          "source_sha256": "ffe570398b8d714f2b79ad351cf458bf99aa1bb2ada7f71f791ecf2b1ac7b198",
+          "web": {
+            "format": "webp",
+            "path": "notes/42-筷子掉了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "5236dbaed8bd8191250adeff0d0359fb3d7c569d173f5eb294cc2535501e2957",
+            "size": 110966
+          },
+          "width": 1086
+        }
+      ],
+      "order": 42,
+      "source_note": "sources/2026-12-23/筷子掉了/筷子掉了_xhs.md",
+      "source_note_sha256": "d9549dfa1e4e3766a0fc2cc1662b3a7a1e2639cc9d5b844be1429d1db69eb613",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "筷子掉了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "6aa7533122cb826e23fbff762e5fe3d6e593fc93cdfa76d53e671eba80b378f5",
+      "id": "43-来杯常温水",
+      "images": [
+        {
+          "alt": "来杯常温水",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/43-来杯常温水/original/1_cover.png",
+            "sha256": "0daa890c2f966dfcccff8fa6cb9c47694755451ad44098439e9f23704512b4f6",
+            "size": 1046280
+          },
+          "source": "sources/2026-12-23/来杯常温水/1_cover.png",
+          "source_sha256": "0daa890c2f966dfcccff8fa6cb9c47694755451ad44098439e9f23704512b4f6",
+          "web": {
+            "format": "webp",
+            "path": "notes/43-来杯常温水/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "307e4aa9e220e49f06147544bf945f37caa2f7ad402f6f02785b333833fc6fdd",
+            "size": 79946
+          },
+          "width": 1086
+        },
+        {
+          "alt": "直接说想喝常温水",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/43-来杯常温水/original/2_page1.png",
+            "sha256": "ed40642ce46bbc2a602ddf8e03257d56d8d12c91b156a3d211db0474bf169e5c",
+            "size": 1119963
+          },
+          "source": "sources/2026-12-23/来杯常温水/2_page1.png",
+          "source_sha256": "ed40642ce46bbc2a602ddf8e03257d56d8d12c91b156a3d211db0474bf169e5c",
+          "web": {
+            "format": "webp",
+            "path": "notes/43-来杯常温水/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "a3e5a54f1b3213d988165fb5c865c4d2a47d6ea78f03c481f4344b30a9a3d526",
+            "size": 88620
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问水是不是冰的",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/43-来杯常温水/original/3_page2.png",
+            "sha256": "2834451446f145e625a337cf412b9d9a24e64a3047b693c2806c0be4a8a5a682",
+            "size": 1394321
+          },
+          "source": "sources/2026-12-23/来杯常温水/3_page2.png",
+          "source_sha256": "2834451446f145e625a337cf412b9d9a24e64a3047b693c2806c0be4a8a5a682",
+          "web": {
+            "format": "webp",
+            "path": "notes/43-来杯常温水/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "c9f4064c60e391358957a7a93f49ae586bdbb06ad55c70e3269f72fa9629e26a",
+            "size": 96104
+          },
+          "width": 1086
+        },
+        {
+          "alt": "水太凉就请换一杯",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/43-来杯常温水/original/4_page3.png",
+            "sha256": "327d9616d77da031624b743d5148e9edcce7c05ea9e6cec1feb70c6af3c395db",
+            "size": 1120634
+          },
+          "source": "sources/2026-12-23/来杯常温水/4_page3.png",
+          "source_sha256": "327d9616d77da031624b743d5148e9edcce7c05ea9e6cec1feb70c6af3c395db",
+          "web": {
+            "format": "webp",
+            "path": "notes/43-来杯常温水/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "801632b69c62ec0489288ae2842648ae74d4deab2350c08ac25c97a9cd0cadf7",
+            "size": 91940
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在餐厅这样要水",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/43-来杯常温水/original/5_page4.png",
+            "sha256": "3e5452f243c53642df7b51f48e620329378b83037629d5f03bdeac8afd3f7fe6",
+            "size": 1425566
+          },
+          "source": "sources/2026-12-23/来杯常温水/5_page4.png",
+          "source_sha256": "3e5452f243c53642df7b51f48e620329378b83037629d5f03bdeac8afd3f7fe6",
+          "web": {
+            "format": "webp",
+            "path": "notes/43-来杯常温水/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "c276798c6d76a0e2ce2bd6bb960fe2f52b21b264eb1503042d672ff4532c1675",
+            "size": 103908
+          },
+          "width": 1086
+        }
+      ],
+      "order": 43,
+      "source_note": "sources/2026-12-23/来杯常温水/来杯常温水_xhs.md",
+      "source_note_sha256": "af462f3a9ff4c1839ad7a80fdfa6d3b17c4ab7221cc2ff74cd7285f8ddf7f1cc",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "来杯常温水，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "9b4f6918fe9540443e5e24b8c7f4637d54b9d9d19f21bd986e17594a41667ec5",
+      "id": "44-借用洗手间",
+      "images": [
+        {
+          "alt": "借用洗手间",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/44-借用洗手间/original/1_cover.png",
+            "sha256": "f6ffdf41ee6e680634ed700e2a8b7feaa008d6e347d1f631249ca9988c0417f6",
+            "size": 1049172
+          },
+          "source": "sources/2026-12-23/借用洗手间/1_cover.png",
+          "source_sha256": "f6ffdf41ee6e680634ed700e2a8b7feaa008d6e347d1f631249ca9988c0417f6",
+          "web": {
+            "format": "webp",
+            "path": "notes/44-借用洗手间/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "afe65faa624c7205cab078bb292b8cff34d208d12bf591f5e6c1782b0b41c38c",
+            "size": 82466
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问能不能用",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/44-借用洗手间/original/2_page1.png",
+            "sha256": "3d0a120ae4ef0f8bec6f2cbd5d029848c609655c9d8eb92fc1e8611c7af19761",
+            "size": 1063867
+          },
+          "source": "sources/2026-12-23/借用洗手间/2_page1.png",
+          "source_sha256": "3d0a120ae4ef0f8bec6f2cbd5d029848c609655c9d8eb92fc1e8611c7af19761",
+          "web": {
+            "format": "webp",
+            "path": "notes/44-借用洗手间/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "07c2dae4a4fc81f6f885d8880ea6c40863f59f45382b5ce31bd37571646e045d",
+            "size": 84566
+          },
+          "width": 1086
+        },
+        {
+          "alt": "听懂店员的答复",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/44-借用洗手间/original/3_page2.png",
+            "sha256": "4d2f79fbdfb0ed0dc058eec5c9d97587bda9065a7d42e2d6a003df0001700714",
+            "size": 1098254
+          },
+          "source": "sources/2026-12-23/借用洗手间/3_page2.png",
+          "source_sha256": "4d2f79fbdfb0ed0dc058eec5c9d97587bda9065a7d42e2d6a003df0001700714",
+          "web": {
+            "format": "webp",
+            "path": "notes/44-借用洗手间/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "ffb2dba9686cf8c9dfc747182643b312f82157043e4e8859092b489fe40ade91",
+            "size": 88448
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再问附近哪里有",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/44-借用洗手间/original/4_page3.png",
+            "sha256": "fc0bce07da831fcae2063ca1097487bfff7db9512078f673a4096c6625ed9cf8",
+            "size": 1394344
+          },
+          "source": "sources/2026-12-23/借用洗手间/4_page3.png",
+          "source_sha256": "fc0bce07da831fcae2063ca1097487bfff7db9512078f673a4096c6625ed9cf8",
+          "web": {
+            "format": "webp",
+            "path": "notes/44-借用洗手间/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "d79b42c38a413143c7952f99b6a8b3e4e52313cf72dbe53803739179c558d47b",
+            "size": 96906
+          },
+          "width": 1086
+        },
+        {
+          "alt": "借不到时这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/44-借用洗手间/original/5_page4.png",
+            "sha256": "f54fdd96a9a7dd467c055cf83bd51c1d12565c57ff0b4617fc5bbffb38806a1c",
+            "size": 1540211
+          },
+          "source": "sources/2026-12-23/借用洗手间/5_page4.png",
+          "source_sha256": "f54fdd96a9a7dd467c055cf83bd51c1d12565c57ff0b4617fc5bbffb38806a1c",
+          "web": {
+            "format": "webp",
+            "path": "notes/44-借用洗手间/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "8da8c8016b2e0e584a5d191734a26c667a897e72a34f93c9a38881debf3ddda5",
+            "size": 120896
+          },
+          "width": 1086
+        }
+      ],
+      "order": 44,
+      "source_note": "sources/2026-12-23/借用洗手间/借用洗手间_xhs.md",
+      "source_note_sha256": "43836c3abedb2fc29afddc9f6d8c39fd76203a4094bdfc554bdbe73cf9437a01",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "借用洗手间，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "ad3201fbb84c05315272045d1ab632e4d4268049045a9ae1d1d241bc4e85fcc7",
+      "id": "45-马桶冲不了",
+      "images": [
+        {
+          "alt": "马桶冲不了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/45-马桶冲不了/original/1_cover.png",
+            "sha256": "527faa94f5c38afaf8a27cc376ef7c87ec0289ea539807c3e3965b6bfc65c78d",
+            "size": 915819
+          },
+          "source": "sources/2026-12-23/马桶冲不了/1_cover.png",
+          "source_sha256": "527faa94f5c38afaf8a27cc376ef7c87ec0289ea539807c3e3965b6bfc65c78d",
+          "web": {
+            "format": "webp",
+            "path": "notes/45-马桶冲不了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "e30dd340a8f35ba7cabfb94e26cb7450bc63d3959d07572e4629fdf32ac97a6c",
+            "size": 67298
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说冲不了水",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/45-马桶冲不了/original/2_page1.png",
+            "sha256": "a4404b94a229505cd665ece1028119fbb144b8f1f58e6dff8016ad72763f00ad",
+            "size": 912194
+          },
+          "source": "sources/2026-12-23/马桶冲不了/2_page1.png",
+          "source_sha256": "a4404b94a229505cd665ece1028119fbb144b8f1f58e6dff8016ad72763f00ad",
+          "web": {
+            "format": "webp",
+            "path": "notes/45-马桶冲不了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "a858cb903593c73b5d9a223b3950f253a4c431b4d231db5e37ff77b4484b082d",
+            "size": 67254
+          },
+          "width": 1086
+        },
+        {
+          "alt": "补充按了没反应",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/45-马桶冲不了/original/3_page2.png",
+            "sha256": "3fbd355262a402b1be9270eb9fc2dba38284c094e84d8c53c6c681a0643278b7",
+            "size": 1012704
+          },
+          "source": "sources/2026-12-23/马桶冲不了/3_page2.png",
+          "source_sha256": "3fbd355262a402b1be9270eb9fc2dba38284c094e84d8c53c6c681a0643278b7",
+          "web": {
+            "format": "webp",
+            "path": "notes/45-马桶冲不了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "2ae1b1dc6cc10c015f4714c6e6211717c8de3a99bef304fb43398d5af840fbd3",
+            "size": 82526
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请前台派人来",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/45-马桶冲不了/original/4_page3.png",
+            "sha256": "4cb8ce6f5c61bc1f26d2d01daa6bd5de058a18dcd756ae7902167a320c086eeb",
+            "size": 1016682
+          },
+          "source": "sources/2026-12-23/马桶冲不了/4_page3.png",
+          "source_sha256": "4cb8ce6f5c61bc1f26d2d01daa6bd5de058a18dcd756ae7902167a320c086eeb",
+          "web": {
+            "format": "webp",
+            "path": "notes/45-马桶冲不了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "0a3f381c4b919b58d9277e6a3455d866e4bf96d29e88740e03107589eb7b956a",
+            "size": 77356
+          },
+          "width": 1086
+        },
+        {
+          "alt": "打给前台这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/45-马桶冲不了/original/5_page4.png",
+            "sha256": "b3c7f816c747cb7d3018bc1f37510998a16b10f02add62336e10b9568a6eea84",
+            "size": 1442163
+          },
+          "source": "sources/2026-12-23/马桶冲不了/5_page4.png",
+          "source_sha256": "b3c7f816c747cb7d3018bc1f37510998a16b10f02add62336e10b9568a6eea84",
+          "web": {
+            "format": "webp",
+            "path": "notes/45-马桶冲不了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "0a783cfd5d938e7327fefd00d7fd226ce2fa9d67c85b41aa52c61c269d471c6f",
+            "size": 105738
+          },
+          "width": 1086
+        }
+      ],
+      "order": 45,
+      "source_note": "sources/2026-12-23/马桶冲不了/马桶冲不了_xhs.md",
+      "source_note_sha256": "b2ff17d72f367551484f2f5b6b0fc0b87b97f791e28e3c15cf9fc18089596299",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "马桶冲不了，英文怎么说？"
     }
   ],
-  "output_digest": "f5db554b6369567a05541311a34fd6e1e2619cbdb0c218e0310c6f49fbaf5b1e",
+  "output_digest": "57cc7b1dafd574eaf7bced573892a94e50413725a66df5f36b5514a5c1a65bb8",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -5122,14 +5618,14 @@
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
     "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-23",
-    "title": "小红书英语口语｜41篇"
+    "title": "小红书英语口语｜45篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 205,
-    "notes": 41,
-    "original_bytes": 259492678,
-    "savings_percent": 93.696340827004,
-    "webp_bytes": 16357534
+    "images": 225,
+    "notes": 45,
+    "original_bytes": 282961712,
+    "savings_percent": 93.57940554162325,
+    "webp_bytes": 18167824
   }
 }

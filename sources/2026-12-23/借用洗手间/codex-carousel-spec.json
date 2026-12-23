@@ -1,0 +1,87 @@
+{
+  "title": "借用洗手间，英文怎么说？",
+  "focus": "借用洗手间",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "征求店员许可并在受限时找替代地点，区别于问路、询问门锁密码和排队礼让。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "借用洗手间",
+      "kind": "cover",
+      "texts": [
+        "借用洗手间",
+        "英文怎么说？",
+        "进店先问能不能用"
+      ],
+      "prompt": "Use the supplied reference for character and layout only. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then an oversized black Chinese question and a smaller vivid blue Chinese hint. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n借用洗手间\n英文怎么说？\n进店先问能不能用\nNew scene: A black-headed pedestrian with a small shoulder bag speaking to a white-outline cafe worker in an apron at a small coffee counter. A simple restroom door with a tiny black male/female pictogram in the background. No words on signs. The visitor hesitantly points towards the restroom door behind the counter while asking the barista. One small coffee cup on the counter. No tables or food."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问能不能用",
+      "kind": "lesson",
+      "texts": [
+        "先问能不能用",
+        "Could I use your restroom?",
+        "能借用一下洗手间吗？"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n先问能不能用\nCould I use your restroom?\n能借用一下洗手间吗？\nNew scene: A black-headed pedestrian with a small shoulder bag speaking to a white-outline cafe worker in an apron at a small coffee counter. A simple restroom door with a tiny black male/female pictogram in the background. No words on signs. The visitor raises an open palm politely to ask permission. The cafe worker at the counter listens. The tiny restroom pictogram remains visible."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "听懂店员的答复",
+      "kind": "lesson",
+      "texts": [
+        "听懂店员的答复",
+        "It's for customers only.",
+        "只限店内顾客使用。"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n听懂店员的答复\nIt's for customers only.\n只限店内顾客使用。\nNew scene: A black-headed pedestrian with a small shoulder bag speaking to a white-outline cafe worker in an apron at a small coffee counter. A simple restroom door with a tiny black male/female pictogram in the background. No words on signs. The barista politely raises one hand and indicates a cup of coffee next to the register. The visitor listens."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "再问附近哪里有",
+      "kind": "lesson",
+      "texts": [
+        "再问附近哪里有",
+        "Is there a public restroom nearby?",
+        "附近有公共洗手间吗？"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n再问附近哪里有\nIs there a public restroom nearby?\n附近有公共洗手间吗？\nNew scene: A black-headed pedestrian with a small shoulder bag speaking to a white-outline cafe worker in an apron at a small coffee counter. A simple restroom door with a tiny black male/female pictogram in the background. No words on signs. The visitor points outside through the cafe window to the street. The barista leans in to listen. No restroom door necessary."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "借不到时这样问",
+      "kind": "dialogue",
+      "texts": [
+        "借不到时这样问",
+        "A: Could I use your restroom?",
+        "B: Sorry, it's for customers only.",
+        "A: Is there one nearby?",
+        "B: Yes, at the library.",
+        "A: Across the street?",
+        "B: That's right.",
+        "先问能否借用 → 再问附近"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then exactly six black left-aligned dialogue lines, preserving speaker labels, punctuation and contractions. One centered blue Chinese summary with arrows underneath. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n借不到时这样问\nA: Could I use your restroom?\nB: Sorry, it's for customers only.\nA: Is there one nearby?\nB: Yes, at the library.\nA: Across the street?\nB: That's right.\n先问能否借用 → 再问附近\nNew scene: A black-headed pedestrian with a small shoulder bag speaking to a white-outline cafe worker in an apron at a small coffee counter. A simple restroom door with a tiny black male/female pictogram in the background. No words on signs. The barista points through the window at a simple library building across the street with a small open-book pictogram. The visitor looks in that direction. No writing."
+    }
+  ]
+}

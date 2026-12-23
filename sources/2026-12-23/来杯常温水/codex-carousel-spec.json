@@ -1,0 +1,87 @@
+{
+  "title": "来杯常温水，英文怎么说？",
+  "focus": "来杯常温水",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 20,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 15,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "强调饮用水温度，区别于不放冰块、续水和询问能否饮用。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "来杯常温水",
+      "kind": "cover",
+      "texts": [
+        "来杯常温水",
+        "英文怎么说？",
+        "不加冰也可能凉"
+      ],
+      "prompt": "Use the supplied reference for character and layout only. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then an oversized black Chinese question and a smaller vivid blue Chinese hint. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n来杯常温水\n英文怎么说？\n不加冰也可能凉\nNew scene: The black-headed customer and an outlined apron-wearing server at a cafe counter. Draw transparent glasses of water with just black outlines. Never put words, labels or numbers on props. The server holds a very cold water pitcher with condensation droplets. The customer points at a simple glass of water beside a small upright thermometer with no numbers or lettering. Tiny orange emphasis strokes near the glass. No steam."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "直接说想喝常温水",
+      "kind": "lesson",
+      "texts": [
+        "直接说想喝常温水",
+        "Room temperature, please.",
+        "常温的，谢谢。"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n直接说想喝常温水\nRoom temperature, please.\n常温的，谢谢。\nNew scene: The black-headed customer and an outlined apron-wearing server at a cafe counter. Draw transparent glasses of water with just black outlines. Never put words, labels or numbers on props. The customer points to an unchilled plain glass of water next to a tabletop water pitcher. Small plain thermometer at mid-level without numbers."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "先问水是不是冰的",
+      "kind": "lesson",
+      "texts": [
+        "先问水是不是冰的",
+        "Is the water chilled?",
+        "这水是冰镇的吗？"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n先问水是不是冰的\nIs the water chilled?\n这水是冰镇的吗？\nNew scene: The black-headed customer and an outlined apron-wearing server at a cafe counter. Draw transparent glasses of water with just black outlines. Never put words, labels or numbers on props. The server takes a water bottle from a small open refrigerator and the customer looks at the cold drops of condensation on it."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "水太凉就请换一杯",
+      "kind": "lesson",
+      "texts": [
+        "水太凉就请换一杯",
+        "Could I get one that's not cold?",
+        "能换杯不冰的吗？"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n水太凉就请换一杯\nCould I get one that's not cold?\n能换杯不冰的吗？\nNew scene: The black-headed customer and an outlined apron-wearing server at a cafe counter. Draw transparent glasses of water with just black outlines. Never put words, labels or numbers on props. The customer offers back a glass covered with cold condensation, while the server reaches for a fresh glass."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "在餐厅这样要水",
+      "kind": "dialogue",
+      "texts": [
+        "在餐厅这样要水",
+        "A: Could I get some water?",
+        "B: Sure. With ice?",
+        "A: No, thanks. Is it chilled?",
+        "B: Yes, it is.",
+        "A: Room temperature, please.",
+        "B: Of course.",
+        "问清水温 → 再说要常温"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then exactly six black left-aligned dialogue lines, preserving speaker labels, punctuation and contractions. One centered blue Chinese summary with arrows underneath. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n在餐厅这样要水\nA: Could I get some water?\nB: Sure. With ice?\nA: No, thanks. Is it chilled?\nB: Yes, it is.\nA: Room temperature, please.\nB: Of course.\n问清水温 → 再说要常温\nNew scene: The black-headed customer and an outlined apron-wearing server at a cafe counter. Draw transparent glasses of water with just black outlines. Never put words, labels or numbers on props. The server pours room-temperature water from a clear pitcher into the customer's glass. No ice, steam or thermometer."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "马桶冲不了，英文怎么说？",
+  "focus": "马桶冲不了",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 9,
+    "attraction": {
+      "frequency": 10,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "聚焦按冲水键无反应，不将故障断定为堵塞或持续漏水。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "马桶冲不了",
+      "kind": "cover",
+      "texts": [
+        "马桶冲不了",
+        "英文怎么说？",
+        "打给酒店前台"
+      ],
+      "prompt": "Use the supplied reference for character and layout only. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then an oversized black Chinese question and a smaller vivid blue Chinese hint. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n马桶冲不了\n英文怎么说？\n打给酒店前台\nNew scene: The black-headed hotel guest with a plain clean white toilet with lid closed and a rectangular tank. Simple tiny flush button on top of the tank. Keep everything clean and dry, no person sitting, no waste or mess. No food or restaurant props. The black-headed hero holds a mobile phone to his ear while pointing at the top button of the toilet tank. Two tiny orange emphasis lines at the button. Only one character."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说冲不了水",
+      "kind": "lesson",
+      "texts": [
+        "先说冲不了水",
+        "The toilet won't flush.",
+        "马桶冲不了水。"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n先说冲不了水\nThe toilet won't flush.\n马桶冲不了水。\nNew scene: The black-headed hotel guest with a plain clean white toilet with lid closed and a rectangular tank. Simple tiny flush button on top of the tank. Keep everything clean and dry, no person sitting, no waste or mess. No food or restaurant props. The hotel guest leans toward the tank and presses its flush button once with a finger while looking at the toilet. Orange stress strokes above button."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "补充按了没反应",
+      "kind": "lesson",
+      "texts": [
+        "补充按了没反应",
+        "Nothing happens when I press the button.",
+        "我按了按钮，没反应。"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n补充按了没反应\nNothing happens when I press the button.\n我按了按钮，没反应。\nNew scene: The black-headed hotel guest with a plain clean white toilet with lid closed and a rectangular tank. Simple tiny flush button on top of the tank. Keep everything clean and dry, no person sitting, no waste or mess. No food or restaurant props. Close-up of the standing hero's head and hand pressing down on the tank-top button with his index finger, attention on the button, with small orange motion strokes.\n\nRevision:\nEdit this vertical 1086x1448 teaching page. Keep all existing text unchanged, exactly in place, preserve white, red, blue and black handwriting. The complete text remains exactly:\n补充按了没反应\nNothing happens when I press the button.\n我按了按钮，没反应。\nReplace ONLY the lower illustration with a significantly different zoomed-in detail. Draw an extreme close-up looking down onto the rounded rectangular lid of a toilet cistern, filling the bottom width. A large circular push-button is in the center of that lid. The black hero's slender stick arm enters from the left with the black index finger clearly pressing directly down on the button. Two short orange pressure lines at the fingertip. Only the head with its big black circle and two white eyes with pupils peeks over the upper-left edge of the tank lid. No full body, legs, entire toilet bowl, speech bubbles, text on objects, repetition, or extra characters. White negative space surrounding the simple black-and-white hand drawing. No other change."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "请前台派人来",
+      "kind": "lesson",
+      "texts": [
+        "请前台派人来",
+        "Could you send someone up?",
+        "能派人上来看看吗？"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then large black English (use two balanced lines if needed) and one blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n请前台派人来\nCould you send someone up?\n能派人上来看看吗？\nNew scene: The black-headed hotel guest with a plain clean white toilet with lid closed and a rectangular tank. Simple tiny flush button on top of the tank. Keep everything clean and dry, no person sitting, no waste or mess. No food or restaurant props. The hotel guest talks on a mobile phone by the bathroom door, gesturing toward the toilet inside. Just one character."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "打给前台这样说",
+      "kind": "dialogue",
+      "texts": [
+        "打给前台这样说",
+        "A: Hi, this is room 305.",
+        "B: How can I help?",
+        "A: The toilet won't flush.",
+        "B: Is now a good time?",
+        "A: Yes, please send someone up.",
+        "B: Right away.",
+        "报房号 → 说故障 → 请人来"
+      ],
+      "prompt": "Image 1 is a layout and lettering template. Image 2 is this new lesson's cover: follow its characters and props. Create one new 1086×1448 PNG, portrait 3:4 Chinese English-learning carousel page. Same thick rounded hand lettering, hero is one solid black round head with two white oval eyes with pupils, two curved brows, thin single-line stick torso, limbs and black oval feet. Pure white background, generous margins, no borders, badges, watermarks, page numbers or extra lettering. Completely replace the example's words and scene. Large red centered Simplified Chinese heading. Then exactly six black left-aligned dialogue lines, preserving speaker labels, punctuation and contractions. One centered blue Chinese summary with arrows underneath. Simple bold black line drawing below all text with tiny orange action marks only. Print only this exact text, verbatim:\n打给前台这样说\nA: Hi, this is room 305.\nB: How can I help?\nA: The toilet won't flush.\nB: Is now a good time?\nA: Yes, please send someone up.\nB: Right away.\n报房号 → 说故障 → 请人来\nNew scene: The black-headed hotel guest with a plain clean white toilet with lid closed and a rectangular tank. Simple tiny flush button on top of the tank. Keep everything clean and dry, no person sitting, no waste or mess. No food or restaurant props. The guest opens a hotel room door to an outlined maintenance worker with a small toolbox who has arrived to help. No toilet in this scene, no writing or room numbers."
+    }
+  ]
+}
