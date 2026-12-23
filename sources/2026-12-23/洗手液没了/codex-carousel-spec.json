@@ -1,0 +1,87 @@
+{
+  "title": "洗手液没了，英文怎么说？",
+  "focus": "洗手液没了",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "场景是洗手台补充皂液，区别于隔间缺纸、门锁不上和冲水故障。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "洗手液没了",
+      "kind": "cover",
+      "texts": [
+        "洗手液没了",
+        "英文怎么说？",
+        "请工作人员补一下"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n洗手液没了\n英文怎么说？\n请工作人员补一下\nNew scene: At a clean public washbasin with a curved faucet and a wall-mounted rectangular liquid soap dispenser with a small push lever and outlet underneath. No counter service, no pitchers, no toilets, no food or glasses. A plain outline cleaning attendant only when requested. The hero presses a wall soap dispenser with one hand while holding the other open underneath. No soap emerges. Orange stress marks by the dry nozzle. A cleaner looks over from the side carrying a large refill bottle. No lettering on bottle."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "说洗手液用完了",
+      "kind": "lesson",
+      "texts": [
+        "说洗手液用完了",
+        "The soap dispenser is empty.",
+        "洗手液用完了。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n说洗手液用完了\nThe soap dispenser is empty.\n洗手液用完了。\nNew scene: At a clean public washbasin with a curved faucet and a wall-mounted rectangular liquid soap dispenser with a small push lever and outlet underneath. No counter service, no pitchers, no toilets, no food or glasses. A plain outline cleaning attendant only when requested. The hero points for a cleaning attendant to see the transparent, completely empty soap dispenser on the wall beside a basin."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "只说按了没出来",
+      "kind": "lesson",
+      "texts": [
+        "只说按了没出来",
+        "Nothing comes out.",
+        "什么都挤不出来。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n只说按了没出来\nNothing comes out.\n什么都挤不出来。\nNew scene: At a clean public washbasin with a curved faucet and a wall-mounted rectangular liquid soap dispenser with a small push lever and outlet underneath. No counter service, no pitchers, no toilets, no food or glasses. A plain outline cleaning attendant only when requested. Close up on the hero with large eyes peering under the dry nozzle of the wall soap dispenser. Palm open underneath. Two orange motion strokes by the lever, no liquid, no other people."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "请人补一下",
+      "kind": "lesson",
+      "texts": [
+        "请人补一下",
+        "Could you refill it, please?",
+        "能麻烦您补一下吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n请人补一下\nCould you refill it, please?\n能麻烦您补一下吗？\nNew scene: At a clean public washbasin with a curved faucet and a wall-mounted rectangular liquid soap dispenser with a small push lever and outlet underneath. No counter service, no pitchers, no toilets, no food or glasses. A plain outline cleaning attendant only when requested. The hero asks politely with one hand open. The cleaning attendant holds a large refill bottle and reaches for the dispenser lid."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "请人补洗手液",
+      "kind": "dialogue",
+      "texts": [
+        "请人补洗手液",
+        "A: Excuse me. There's no soap.",
+        "B: Which sink?",
+        "A: The one by the door.",
+        "B: I'll refill it now.",
+        "A: Thanks for your help!",
+        "B: You're welcome.",
+        "说明缺什么 → 指出位置"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n请人补洗手液\nA: Excuse me. There's no soap.\nB: Which sink?\nA: The one by the door.\nB: I'll refill it now.\nA: Thanks for your help!\nB: You're welcome.\n说明缺什么 → 指出位置\nNew scene: At a clean public washbasin with a curved faucet and a wall-mounted rectangular liquid soap dispenser with a small push lever and outlet underneath. No counter service, no pitchers, no toilets, no food or glasses. A plain outline cleaning attendant only when requested. A cleaning attendant pours liquid from a large refill jug into the open top of the wall-mounted soap dispenser beside the sink near the door while the hero gestures thanks."
+    }
+  ]
+}

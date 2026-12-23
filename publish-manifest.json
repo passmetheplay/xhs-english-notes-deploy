@@ -2,16 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "2b09832bb680dd59316abf4a638a130b5df937014016df64cf4b1f9781b1ce27",
-    "publish-history.jsonl": "56193baeee0e6b7f71ddaa2c7c1546f5700f127d9ce5b3ea6295ee27611fa6b0",
-    "publish-report.md": "3542f463f1ffca0b40cee9f2b40282d8f28c1ad2e00a02209ec141680f3f75e3"
+    "index.html": "93062ff4dde2144daf352e2e633ce07d10e7e54b6a52f6b46ce7aff155adc956",
+    "publish-history.jsonl": "a8f5160c8021813587b0d01b2c1df02921eac1a6696613ed8ff5acf384e19dc8",
+    "publish-report.md": "d94a5c33cc77e28a04dd4314364b6b9b2ee81b97c6c830e9890f9ef06af113d6"
   },
   "changes": {
     "added": [
-      "42-筷子掉了",
-      "43-来杯常温水",
-      "44-借用洗手间",
-      "45-马桶冲不了"
+      "46-酱汁分开放",
+      "47-换根粗吸管",
+      "48-你在排队吗",
+      "49-洗手液没了"
     ],
     "changed": [],
     "removed": [],
@@ -56,10 +56,14 @@
       "38-再来碗饭",
       "39-少放点糖",
       "40-帮我看下门",
-      "41-我快憋不住了"
+      "41-我快憋不住了",
+      "42-筷子掉了",
+      "43-来杯常温水",
+      "44-借用洗手间",
+      "45-马桶冲不了"
     ]
   },
-  "generated_at": "2026-12-23T15:20:19Z",
+  "generated_at": "2026-12-23T15:39:40Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -514,6 +518,46 @@
     "notes/45-马桶冲不了/web/3_page2.webp",
     "notes/45-马桶冲不了/web/4_page3.webp",
     "notes/45-马桶冲不了/web/5_page4.webp",
+    "notes/46-酱汁分开放/original/1_cover.png",
+    "notes/46-酱汁分开放/original/2_page1.png",
+    "notes/46-酱汁分开放/original/3_page2.png",
+    "notes/46-酱汁分开放/original/4_page3.png",
+    "notes/46-酱汁分开放/original/5_page4.png",
+    "notes/46-酱汁分开放/web/1_cover.webp",
+    "notes/46-酱汁分开放/web/2_page1.webp",
+    "notes/46-酱汁分开放/web/3_page2.webp",
+    "notes/46-酱汁分开放/web/4_page3.webp",
+    "notes/46-酱汁分开放/web/5_page4.webp",
+    "notes/47-换根粗吸管/original/1_cover.png",
+    "notes/47-换根粗吸管/original/2_page1.png",
+    "notes/47-换根粗吸管/original/3_page2.png",
+    "notes/47-换根粗吸管/original/4_page3.png",
+    "notes/47-换根粗吸管/original/5_page4.png",
+    "notes/47-换根粗吸管/web/1_cover.webp",
+    "notes/47-换根粗吸管/web/2_page1.webp",
+    "notes/47-换根粗吸管/web/3_page2.webp",
+    "notes/47-换根粗吸管/web/4_page3.webp",
+    "notes/47-换根粗吸管/web/5_page4.webp",
+    "notes/48-你在排队吗/original/1_cover.png",
+    "notes/48-你在排队吗/original/2_page1.png",
+    "notes/48-你在排队吗/original/3_page2.png",
+    "notes/48-你在排队吗/original/4_page3.png",
+    "notes/48-你在排队吗/original/5_page4.png",
+    "notes/48-你在排队吗/web/1_cover.webp",
+    "notes/48-你在排队吗/web/2_page1.webp",
+    "notes/48-你在排队吗/web/3_page2.webp",
+    "notes/48-你在排队吗/web/4_page3.webp",
+    "notes/48-你在排队吗/web/5_page4.webp",
+    "notes/49-洗手液没了/original/1_cover.png",
+    "notes/49-洗手液没了/original/2_page1.png",
+    "notes/49-洗手液没了/original/3_page2.png",
+    "notes/49-洗手液没了/original/4_page3.png",
+    "notes/49-洗手液没了/original/5_page4.png",
+    "notes/49-洗手液没了/web/1_cover.webp",
+    "notes/49-洗手液没了/web/2_page1.webp",
+    "notes/49-洗手液没了/web/3_page2.webp",
+    "notes/49-洗手液没了/web/4_page3.webp",
+    "notes/49-洗手液没了/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -5605,9 +5649,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "马桶冲不了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "b3a4187e1cc5d76a4c11321e6824f8696f4baf5679cfae2a3464ef52e918e0a2",
+      "id": "46-酱汁分开放",
+      "images": [
+        {
+          "alt": "酱汁分开放",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/46-酱汁分开放/original/1_cover.png",
+            "sha256": "18813ca406ddf081b31224410216b0524b0b30550647e26e7f1ab9767ae570b7",
+            "size": 1047021
+          },
+          "source": "sources/2026-12-23/酱汁分开放/1_cover.png",
+          "source_sha256": "18813ca406ddf081b31224410216b0524b0b30550647e26e7f1ab9767ae570b7",
+          "web": {
+            "format": "webp",
+            "path": "notes/46-酱汁分开放/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "474aa243a5c81a46ab865c193eac5a6a1e8df5907c3d796f0b222d23ca609841",
+            "size": 81788
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请把酱汁另放",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/46-酱汁分开放/original/2_page1.png",
+            "sha256": "ea79fdcf1803ebb79da91f5b1a8a3279cff84457a9b76aad09bdceeb263e2ca6",
+            "size": 1130097
+          },
+          "source": "sources/2026-12-23/酱汁分开放/2_page1.png",
+          "source_sha256": "ea79fdcf1803ebb79da91f5b1a8a3279cff84457a9b76aad09bdceeb263e2ca6",
+          "web": {
+            "format": "webp",
+            "path": "notes/46-酱汁分开放/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "51939fad9981b473e98fe15f8a819d95a71d6b14e261f6455b9c5aab945a3a28",
+            "size": 93596
+          },
+          "width": 1086
+        },
+        {
+          "alt": "店员以为你不要酱",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/46-酱汁分开放/original/3_page2.png",
+            "sha256": "a8ead22b11090bb99b0e375bd4be0c5c29c433581f76db20fa6e5d915d0277c7",
+            "size": 1082414
+          },
+          "source": "sources/2026-12-23/酱汁分开放/3_page2.png",
+          "source_sha256": "a8ead22b11090bb99b0e375bd4be0c5c29c433581f76db20fa6e5d915d0277c7",
+          "web": {
+            "format": "webp",
+            "path": "notes/46-酱汁分开放/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "ffa7693d4568f67afd333392a8f3c3950d8a4c647b2baf926f64c5e8423cb560",
+            "size": 91228
+          },
+          "width": 1086
+        },
+        {
+          "alt": "解释想蘸着吃",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/46-酱汁分开放/original/4_page3.png",
+            "sha256": "8e0701cbedfeed463ba4ca46630986463f044ad456dbd9c9323ae74d2ab44ce1",
+            "size": 949769
+          },
+          "source": "sources/2026-12-23/酱汁分开放/4_page3.png",
+          "source_sha256": "8e0701cbedfeed463ba4ca46630986463f044ad456dbd9c9323ae74d2ab44ce1",
+          "web": {
+            "format": "webp",
+            "path": "notes/46-酱汁分开放/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "5699410e3590bd6cd8e18b3da1c441cd1c96931e6ff2eeb751539439bd4831b6",
+            "size": 77720
+          },
+          "width": 1086
+        },
+        {
+          "alt": "点炸鸡时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/46-酱汁分开放/original/5_page4.png",
+            "sha256": "cfda7bcef5206297fce80625ad7afcc639f17f17183dc76ffc34a8ceff527194",
+            "size": 1438024
+          },
+          "source": "sources/2026-12-23/酱汁分开放/5_page4.png",
+          "source_sha256": "cfda7bcef5206297fce80625ad7afcc639f17f17183dc76ffc34a8ceff527194",
+          "web": {
+            "format": "webp",
+            "path": "notes/46-酱汁分开放/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "b759fc51880de32c0f01cabd06a1b9ec4343e4c9870421af60f475d8b798c7f1",
+            "size": 106954
+          },
+          "width": 1086
+        }
+      ],
+      "order": 46,
+      "source_note": "sources/2026-12-23/酱汁分开放/酱汁分开放_xhs.md",
+      "source_note_sha256": "eca8eb572f4041f853ec3f12561f0282e0a20f8d39139c8dd5d894197d1ab131",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "酱汁分开放，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "abff0c9700ed777e548d41ffd0e2de9f51784a266c654a642e2cfe8be50b2c4b",
+      "id": "47-换根粗吸管",
+      "images": [
+        {
+          "alt": "换根粗吸管",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/47-换根粗吸管/original/1_cover.png",
+            "sha256": "e8343cdd62a6ddbd9fdd23281ddc4159b96edb40113ce137d720dd66f823298f",
+            "size": 1083155
+          },
+          "source": "sources/2026-12-23/换根粗吸管/1_cover.png",
+          "source_sha256": "e8343cdd62a6ddbd9fdd23281ddc4159b96edb40113ce137d720dd66f823298f",
+          "web": {
+            "format": "webp",
+            "path": "notes/47-换根粗吸管/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "a3d375805ad84e11eb0f43651c20c2000c8f783748072f62a73a62107e6e74ad",
+            "size": 87296
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说吸管太细",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/47-换根粗吸管/original/2_page1.png",
+            "sha256": "94113eac2164c2ff907a4d184ec1f5d06effa6599775afb28003939d05f055ed",
+            "size": 1103545
+          },
+          "source": "sources/2026-12-23/换根粗吸管/2_page1.png",
+          "source_sha256": "94113eac2164c2ff907a4d184ec1f5d06effa6599775afb28003939d05f055ed",
+          "web": {
+            "format": "webp",
+            "path": "notes/47-换根粗吸管/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "ab69f6ceba921cf53d01ac7b6513de2e2c526b2796bde137b28728aaa0580426",
+            "size": 90122
+          },
+          "width": 1086
+        },
+        {
+          "alt": "解释珍珠过不去",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/47-换根粗吸管/original/3_page2.png",
+            "sha256": "53d9428f7c9fb443554cba880d017968390febb8dc19573ffbf4448dd7a152f0",
+            "size": 970012
+          },
+          "source": "sources/2026-12-23/换根粗吸管/3_page2.png",
+          "source_sha256": "53d9428f7c9fb443554cba880d017968390febb8dc19573ffbf4448dd7a152f0",
+          "web": {
+            "format": "webp",
+            "path": "notes/47-换根粗吸管/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "7bde9de953bf24b3d4d1dc205a98b2733e209f5623cff8a2cff3951234a8a4ff",
+            "size": 76254
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请换根粗吸管",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/47-换根粗吸管/original/4_page3.png",
+            "sha256": "69976fe1fca77f476a1c3914316bc404e8e3024f64556a495af009face49fac6",
+            "size": 1138523
+          },
+          "source": "sources/2026-12-23/换根粗吸管/4_page3.png",
+          "source_sha256": "69976fe1fca77f476a1c3914316bc404e8e3024f64556a495af009face49fac6",
+          "web": {
+            "format": "webp",
+            "path": "notes/47-换根粗吸管/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "65c474edecb11d9f5a45aadf23eef4d3fc2c8e23ac11be1fe236761b3ded3489",
+            "size": 97740
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在奶茶店这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/47-换根粗吸管/original/5_page4.png",
+            "sha256": "a484f1740c6594e2e01aaab7b6fb95829746b0cf89a05278b5e366ce89d3b026",
+            "size": 1486228
+          },
+          "source": "sources/2026-12-23/换根粗吸管/5_page4.png",
+          "source_sha256": "a484f1740c6594e2e01aaab7b6fb95829746b0cf89a05278b5e366ce89d3b026",
+          "web": {
+            "format": "webp",
+            "path": "notes/47-换根粗吸管/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "4606f288190349fd7128e2c14351d588c9b36b6e7799ad4f472b78eebcdba697",
+            "size": 110252
+          },
+          "width": 1086
+        }
+      ],
+      "order": 47,
+      "source_note": "sources/2026-12-23/换根粗吸管/换根粗吸管_xhs.md",
+      "source_note_sha256": "2faa369a6cf35bb6591ebdb8d704fbf3f45e3f3db10995a85c33987fc1920dca",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "换根粗吸管，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "13e653300bf51b216e54eb9603b177034e37adedee98d4a5b536fb1b8811aa72",
+      "id": "48-你在排队吗",
+      "images": [
+        {
+          "alt": "你在排队吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/48-你在排队吗/original/1_cover.png",
+            "sha256": "062fd32895400be78af84567e1b1a8cd943c44bf9bd636278db2105a11a651b1",
+            "size": 1049535
+          },
+          "source": "sources/2026-12-23/你在排队吗/1_cover.png",
+          "source_sha256": "062fd32895400be78af84567e1b1a8cd943c44bf9bd636278db2105a11a651b1",
+          "web": {
+            "format": "webp",
+            "path": "notes/48-你在排队吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "775d847ef8c30b391e95d888cceaa183f1d36fd1faa954f195e5527173577ac2",
+            "size": 77016
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问排没排队",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/48-你在排队吗/original/2_page1.png",
+            "sha256": "ba8f3b54c9d45fd81f6fa025ded8ae458c618dae4a71730225bcaed365712df2",
+            "size": 1057864
+          },
+          "source": "sources/2026-12-23/你在排队吗/2_page1.png",
+          "source_sha256": "ba8f3b54c9d45fd81f6fa025ded8ae458c618dae4a71730225bcaed365712df2",
+          "web": {
+            "format": "webp",
+            "path": "notes/48-你在排队吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "8e966a50cc14914ea1b73669caee362ce25bfd79f5c0fcbf22c200c44a577d22",
+            "size": 78526
+          },
+          "width": 1086
+        },
+        {
+          "alt": "对方只是在等人",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/48-你在排队吗/original/3_page2.png",
+            "sha256": "1479f772753098d032cd4a11527e86a326f2c88be88effa815863002b6bc2e30",
+            "size": 1097026
+          },
+          "source": "sources/2026-12-23/你在排队吗/3_page2.png",
+          "source_sha256": "1479f772753098d032cd4a11527e86a326f2c88be88effa815863002b6bc2e30",
+          "web": {
+            "format": "webp",
+            "path": "notes/48-你在排队吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "d63a0a14eddd3b4717b8434c3840da79ae708d1321d4699303c90002201cc54d",
+            "size": 79014
+          },
+          "width": 1086
+        },
+        {
+          "alt": "确认可以往前走",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/48-你在排队吗/original/4_page3.png",
+            "sha256": "145bf3d9b8849ec32ec44743a9c0ec493d81f71c20b9e1d61cb1f6405fa5a11d",
+            "size": 1084125
+          },
+          "source": "sources/2026-12-23/你在排队吗/4_page3.png",
+          "source_sha256": "145bf3d9b8849ec32ec44743a9c0ec493d81f71c20b9e1d61cb1f6405fa5a11d",
+          "web": {
+            "format": "webp",
+            "path": "notes/48-你在排队吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "3ebb1a8dd45960604bf0745e2cc8beba918f8f57e7e95be3028d19fab31432e2",
+            "size": 83714
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在门口这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/48-你在排队吗/original/5_page4.png",
+            "sha256": "b92eb62f6a852b2502bf69f11d74857ec76c18bb18f24ae6bbd832a0f6f7015a",
+            "size": 1388333
+          },
+          "source": "sources/2026-12-23/你在排队吗/5_page4.png",
+          "source_sha256": "b92eb62f6a852b2502bf69f11d74857ec76c18bb18f24ae6bbd832a0f6f7015a",
+          "web": {
+            "format": "webp",
+            "path": "notes/48-你在排队吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "cf486c5539b20536f21eff48bb6e30d31009b2d6bf7598e9335d8bd5b8fa3a69",
+            "size": 97022
+          },
+          "width": 1086
+        }
+      ],
+      "order": 48,
+      "source_note": "sources/2026-12-23/你在排队吗/你在排队吗_xhs.md",
+      "source_note_sha256": "0069b58dde64c16b26eaafb9982b9124c46e761a24d4051cb4172b6f611c2f82",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "你在排队吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "95169b8d4a890dce502b8fde23ef9ff6e28a3a8a36ed485d02ed69abc348e472",
+      "id": "49-洗手液没了",
+      "images": [
+        {
+          "alt": "洗手液没了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/49-洗手液没了/original/1_cover.png",
+            "sha256": "61ee03e9f6f34b4b759cbd5ee15e9e642f2aaf736361541cc3f9fa38ac5ab1a7",
+            "size": 1054598
+          },
+          "source": "sources/2026-12-23/洗手液没了/1_cover.png",
+          "source_sha256": "61ee03e9f6f34b4b759cbd5ee15e9e642f2aaf736361541cc3f9fa38ac5ab1a7",
+          "web": {
+            "format": "webp",
+            "path": "notes/49-洗手液没了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "0fafb27285470c0e156894f572faf8f3a34848de466fc8dcfd5d6c791aa8db2e",
+            "size": 81320
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说洗手液用完了",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/49-洗手液没了/original/2_page1.png",
+            "sha256": "3f8fc5f64dda791ba8bd407b16f9e20d9dd7da182153ef9076bd1bbb47abf096",
+            "size": 1135619
+          },
+          "source": "sources/2026-12-23/洗手液没了/2_page1.png",
+          "source_sha256": "3f8fc5f64dda791ba8bd407b16f9e20d9dd7da182153ef9076bd1bbb47abf096",
+          "web": {
+            "format": "webp",
+            "path": "notes/49-洗手液没了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "fbe619a8a64bf55292ff752ab1fddd1d1af79ecb5353a9299325decaaac84f96",
+            "size": 89254
+          },
+          "width": 1086
+        },
+        {
+          "alt": "只说按了没出来",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/49-洗手液没了/original/3_page2.png",
+            "sha256": "a8b046f1b22c9b5898973311c706516cace1d25e9194084697e4924792e891c4",
+            "size": 974099
+          },
+          "source": "sources/2026-12-23/洗手液没了/3_page2.png",
+          "source_sha256": "a8b046f1b22c9b5898973311c706516cace1d25e9194084697e4924792e891c4",
+          "web": {
+            "format": "webp",
+            "path": "notes/49-洗手液没了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "01acac9ad9d09fcf7519b5aec871a0e22517aee7c2a3ef0d618ea08c883c6833",
+            "size": 73012
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请人补一下",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/49-洗手液没了/original/4_page3.png",
+            "sha256": "abf3b186570f0a8cc35be54fc04ece104ca6604b1efcf1a34adba68320c43a16",
+            "size": 1101555
+          },
+          "source": "sources/2026-12-23/洗手液没了/4_page3.png",
+          "source_sha256": "abf3b186570f0a8cc35be54fc04ece104ca6604b1efcf1a34adba68320c43a16",
+          "web": {
+            "format": "webp",
+            "path": "notes/49-洗手液没了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "febee832ee0950ce7c735babbb42b3cddc35b5bdf8e18272628efef3a7f91ae6",
+            "size": 86434
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请人补洗手液",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/49-洗手液没了/original/5_page4.png",
+            "sha256": "e57bc738ba81daf7dc5afd9d2bb8041768f62d343be0abac770c3146da52d8cd",
+            "size": 1435299
+          },
+          "source": "sources/2026-12-23/洗手液没了/5_page4.png",
+          "source_sha256": "e57bc738ba81daf7dc5afd9d2bb8041768f62d343be0abac770c3146da52d8cd",
+          "web": {
+            "format": "webp",
+            "path": "notes/49-洗手液没了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "f9860f167b6f15eadc3b138f9bd3269a5f3a83f78b8ae2164a9643f03b601b36",
+            "size": 104922
+          },
+          "width": 1086
+        }
+      ],
+      "order": 49,
+      "source_note": "sources/2026-12-23/洗手液没了/洗手液没了_xhs.md",
+      "source_note_sha256": "298ad03cc6f06b9e9b6f4b982d2953b9a26d0cc1855bfe4b53871d416caf16d5",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "洗手液没了，英文怎么说？"
     }
   ],
-  "output_digest": "57cc7b1dafd574eaf7bced573892a94e50413725a66df5f36b5514a5c1a65bb8",
+  "output_digest": "c6c33af3fe10fd807fb1193674ade48a6bf095133378fbed295e18ed8b975794",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -5618,14 +6114,14 @@
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
     "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-23",
-    "title": "小红书英语口语｜45篇"
+    "title": "小红书英语口语｜49篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 225,
-    "notes": 45,
-    "original_bytes": 282961712,
-    "savings_percent": 93.57940554162325,
-    "webp_bytes": 18167824
+    "images": 245,
+    "notes": 49,
+    "original_bytes": 305768553,
+    "savings_percent": 93.48166846968073,
+    "webp_bytes": 19931008
   }
 }

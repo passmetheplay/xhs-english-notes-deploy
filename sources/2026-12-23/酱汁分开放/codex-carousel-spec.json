@@ -1,0 +1,87 @@
+{
+  "title": "酱汁分开放，英文怎么说？",
+  "focus": "酱汁分开放",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "采用候选题材 207，区别于不要香菜和先别收，明确保留酱汁并分装。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "酱汁分开放",
+      "kind": "cover",
+      "texts": [
+        "酱汁分开放",
+        "英文怎么说？",
+        "炸鸡蘸着吃"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n酱汁分开放\n英文怎么说？\n炸鸡蘸着吃\nNew scene: At a fried chicken counter with a white-outline apron-wearing server, two pieces of crispy fried chicken on a plate and a little round dipping dish. No water glasses, thermometer or pitchers. The hero raises one palm to stop a tilted sauce bottle before it pours on the chicken, pointing with his other hand to a small SEPARATE dish next to the chicken. Tiny orange marks near the dish."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "请把酱汁另放",
+      "kind": "lesson",
+      "texts": [
+        "请把酱汁另放",
+        "Could I get the sauce on the side?",
+        "酱汁能分开放吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n请把酱汁另放\nCould I get the sauce on the side?\n酱汁能分开放吗？\nNew scene: At a fried chicken counter with a white-outline apron-wearing server, two pieces of crispy fried chicken on a plate and a little round dipping dish. No water glasses, thermometer or pitchers. The hero points to the little dish beside a plate of crispy fried chicken. The server holds a sauce bottle upright, waiting to hear the request."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "店员以为你不要酱",
+      "kind": "lesson",
+      "texts": [
+        "店员以为你不要酱",
+        "So, no sauce?",
+        "所以，您不要酱汁了？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n店员以为你不要酱\nSo, no sauce?\n所以，您不要酱汁了？\nNew scene: At a fried chicken counter with a white-outline apron-wearing server, two pieces of crispy fried chicken on a plate and a little round dipping dish. No water glasses, thermometer or pitchers. The puzzled server starts to take the sauce bottle away while the hero raises a hand to clarify. No question marks in drawing.\n\nRevision:\nEdit this 1086x1448 3:4 portrait English-learning page. Keep all existing top text exactly including colors, punctuation, spelling and positions. Preserve this text verbatim:\n店员以为你不要酱\nSo, no sauce?\n所以，您不要酱汁了？\nChange ONLY the yellow fill of both chicken pieces to pure white. Preserve the black contour, tiny black crumbs, orange motion marks, hand gestures and all other colors. The two chicken pieces must be uncolored black line drawings on white like the rest of the figure. Do not add any other words or annotations. Keep all other elements unchanged."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "解释想蘸着吃",
+      "kind": "lesson",
+      "texts": [
+        "解释想蘸着吃",
+        "I want to dip it.",
+        "我想蘸着吃。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n解释想蘸着吃\nI want to dip it.\n我想蘸着吃。\nNew scene: At a fried chicken counter with a white-outline apron-wearing server, two pieces of crispy fried chicken on a plate and a little round dipping dish. No water glasses, thermometer or pitchers. Close view of hero carefully dipping the tip of a chicken strip into the little sauce dish. Orange marks on the dip. No server."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "点炸鸡时这样说",
+      "kind": "dialogue",
+      "texts": [
+        "点炸鸡时这样说",
+        "A: Can I get the fried chicken?",
+        "B: Sure. With sauce?",
+        "A: On the side, please.",
+        "B: In a separate cup?",
+        "A: Yes, I want to dip it.",
+        "B: No problem!",
+        "点炸鸡 → 酱汁另放 → 蘸着吃"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n点炸鸡时这样说\nA: Can I get the fried chicken?\nB: Sure. With sauce?\nA: On the side, please.\nB: In a separate cup?\nA: Yes, I want to dip it.\nB: No problem!\n点炸鸡 → 酱汁另放 → 蘸着吃\nNew scene: At a fried chicken counter with a white-outline apron-wearing server, two pieces of crispy fried chicken on a plate and a little round dipping dish. No water glasses, thermometer or pitchers. The server presents a plate of two crispy chicken pieces with a separate little cup of sauce beside it, as the hero gives a thumbs-up."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "换根粗吸管，英文怎么说？",
+  "focus": "换根粗吸管",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "奶茶取餐后更换粗吸管。区别于点单选甜度和杯子漏了。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "换根粗吸管",
+      "kind": "cover",
+      "texts": [
+        "换根粗吸管",
+        "英文怎么说？",
+        "珍珠吸不上来"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n换根粗吸管\n英文怎么说？\n珍珠吸不上来\nNew scene: A bubble tea counter, a clear takeaway cup of milk tea with a row of large black tapioca pearls near the bottom and a plain lid. A white-outline barista wearing a short apron. Straight drinking straws are hollow tubes with clearly visible oval openings. No pitchers, water glasses or thermometers. The hero holds up a comically skinny straw next to his bubble tea while the barista offers one much wider boba straw. Show the difference in width clearly, with orange emphasis near the wide straw."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说吸管太细",
+      "kind": "lesson",
+      "texts": [
+        "先说吸管太细",
+        "This straw is too narrow.",
+        "这根吸管太细了。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先说吸管太细\nThis straw is too narrow.\n这根吸管太细了。\nNew scene: A bubble tea counter, a clear takeaway cup of milk tea with a row of large black tapioca pearls near the bottom and a plain lid. A white-outline barista wearing a short apron. Straight drinking straws are hollow tubes with clearly visible oval openings. No pitchers, water glasses or thermometers. The hero holds a skinny straw upright, pointing at its narrow opening with a fingertip. Bubble tea on the counter, barista leaning in."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "解释珍珠过不去",
+      "kind": "lesson",
+      "texts": [
+        "解释珍珠过不去",
+        "The pearls won't fit.",
+        "珍珠过不去。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n解释珍珠过不去\nThe pearls won't fit.\n珍珠过不去。\nNew scene: A bubble tea counter, a clear takeaway cup of milk tea with a row of large black tapioca pearls near the bottom and a plain lid. A white-outline barista wearing a short apron. Straight drinking straws are hollow tubes with clearly visible oval openings. No pitchers, water glasses or thermometers. Close detail: the hero looks closely into the clear bubble tea cup where one large round black pearl is stuck at the bottom opening of the narrow straw. Orange marks around that pearl. No barista.\n\nRevision:\nEdit this 1086x1448 3:4 portrait English-learning page. Keep all existing top text exactly including colors, punctuation, spelling and positions. Preserve this text verbatim:\n解释珍珠过不去\nThe pearls won't fit.\n珍珠过不去。\nIn the lower illustration fix the physical problem. Make the vertical straw EXTREMELY SKINNY, two fine parallel black lines very close together. Make the black tapioca pearls much larger, each pearl must be at least FOUR TIMES the width of the straw. Draw a single giant round solid-black tapioca pearl immediately BELOW the lower tip of the straw, touching it on the OUTSIDE like a lollipop. The straw must have NO pearl INSIDE it. Clearly show that the pearl is far too big to enter the skinny straw. The little black hero inspects this with the magnifying glass. Keep the orange marks around the blocked tip. Do not add any other words or annotations. Keep all other elements unchanged."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "请换根粗吸管",
+      "kind": "lesson",
+      "texts": [
+        "请换根粗吸管",
+        "Could I get a wider straw?",
+        "能给我换根粗吸管吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n请换根粗吸管\nCould I get a wider straw?\n能给我换根粗吸管吗？\nNew scene: A bubble tea counter, a clear takeaway cup of milk tea with a row of large black tapioca pearls near the bottom and a plain lid. A white-outline barista wearing a short apron. Straight drinking straws are hollow tubes with clearly visible oval openings. No pitchers, water glasses or thermometers. The barista offers the hero an extra-wide new bubble tea straw, held horizontally and foreshortened with a clear hollow end, while the hero holds out a hand."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "在奶茶店这样说",
+      "kind": "dialogue",
+      "texts": [
+        "在奶茶店这样说",
+        "A: This straw is too narrow.",
+        "B: The pearls won't fit?",
+        "A: Right. Can I get a wider one?",
+        "B: How about this one?",
+        "A: That's perfect. Thanks!",
+        "B: You're welcome!",
+        "说吸管太细 → 换根粗的"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n在奶茶店这样说\nA: This straw is too narrow.\nB: The pearls won't fit?\nA: Right. Can I get a wider one?\nB: How about this one?\nA: That's perfect. Thanks!\nB: You're welcome!\n说吸管太细 → 换根粗的\nNew scene: A bubble tea counter, a clear takeaway cup of milk tea with a row of large black tapioca pearls near the bottom and a plain lid. A white-outline barista wearing a short apron. Straight drinking straws are hollow tubes with clearly visible oval openings. No pitchers, water glasses or thermometers. The hero sips happily from a single EXTRA-WIDE straw with one pearl visible INSIDE the tube, barista gives a thumbs-up."
+    }
+  ]
+}
