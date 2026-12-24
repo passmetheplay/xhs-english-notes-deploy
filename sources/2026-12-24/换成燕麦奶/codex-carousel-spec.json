@@ -1,0 +1,87 @@
+{
+  "title": "换成燕麦奶，英文怎么说？",
+  "focus": "换成燕麦奶",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 10,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "从选奶到确认差价，和少糖、常温水、粗吸管等需求不同。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "换成燕麦奶",
+      "kind": "cover",
+      "texts": [
+        "换成燕麦奶",
+        "英文怎么说？",
+        "先问要不要加钱"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n换成燕麦奶\n英文怎么说？\n先问要不要加钱\nNew scene: Coffee counter. A white outline barista wearing a short apron, a white ceramic latte cup with handle and saucer, and a milk carton marked only by a simple drawing of an oat stalk with grains. No words or digits on objects. Black line art with no color fill. Hero points to the oat carton held by the friendly barista beside the latte cup. Two small outlined coins lie together on the counter. No restroom door or phone. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "想换燕麦奶",
+      "kind": "lesson",
+      "texts": [
+        "想换燕麦奶",
+        "Could I get it with oat milk?",
+        "能换成燕麦奶吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n想换燕麦奶\nCould I get it with oat milk?\n能换成燕麦奶吗？\nNew scene: Coffee counter. A white outline barista wearing a short apron, a white ceramic latte cup with handle and saucer, and a milk carton marked only by a simple drawing of an oat stalk with grains. No words or digits on objects. Black line art with no color fill. Hero gestures to the oat carton as the barista is about to pour oat milk into the cup of coffee. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "先问要不要加钱",
+      "kind": "lesson",
+      "texts": [
+        "先问要不要加钱",
+        "Does that cost extra?",
+        "这样要加钱吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问要不要加钱\nDoes that cost extra?\n这样要加钱吗？\nNew scene: Coffee counter. A white outline barista wearing a short apron, a white ceramic latte cup with handle and saucer, and a milk carton marked only by a simple drawing of an oat stalk with grains. No words or digits on objects. Black line art with no color fill. Hero holds open a small coin purse, raising his eyebrows. The barista listens, with the oat carton and a latte cup on the counter. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "听懂要补多少钱",
+      "kind": "lesson",
+      "texts": [
+        "听懂要补多少钱",
+        "It's fifty cents extra.",
+        "要多付五十美分。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n听懂要补多少钱\nIt's fifty cents extra.\n要多付五十美分。\nNew scene: Coffee counter. A white outline barista wearing a short apron, a white ceramic latte cup with handle and saucer, and a milk carton marked only by a simple drawing of an oat stalk with grains. No words or digits on objects. Black line art with no color fill. Barista shows two small identical plain coins on an open palm beside the oat milk carton. The hero looks at the coins. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "点拿铁时这样说",
+      "kind": "dialogue",
+      "texts": [
+        "点拿铁时这样说",
+        "A: A latte, please.",
+        "B: What kind of milk?",
+        "A: Does oat milk cost extra?",
+        "B: Yes, fifty cents.",
+        "A: That's fine. Oat milk, please.",
+        "B: You got it!",
+        "选奶 → 问差价 → 确认"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n点拿铁时这样说\nA: A latte, please.\nB: What kind of milk?\nA: Does oat milk cost extra?\nB: Yes, fifty cents.\nA: That's fine. Oat milk, please.\nB: You got it!\n选奶 → 问差价 → 确认\nNew scene: Coffee counter. A white outline barista wearing a short apron, a white ceramic latte cup with handle and saucer, and a milk carton marked only by a simple drawing of an oat stalk with grains. No words or digits on objects. Black line art with no color fill. Barista serves a finished latte with a simple heart in the foam. Hero gives a thumbs up. Oat carton is beside the cup. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    }
+  ]
+}

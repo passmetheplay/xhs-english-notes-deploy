@@ -1,0 +1,87 @@
+{
+  "title": "洗手间密码，英文怎么说？",
+  "focus": "洗手间密码",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "候选 271 的小票追问场景，聚焦数字门锁，区别于借用、找路及排队。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "洗手间密码",
+      "kind": "cover",
+      "texts": [
+        "洗手间密码",
+        "英文怎么说？",
+        "别急着扔小票"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n洗手间密码\n英文怎么说？\n别急着扔小票\nNew scene: Coffee shop. Hero holds a narrow white paper receipt with a zigzag bottom edge and a few horizontal black strokes as printing, absolutely no legible writing or digits. White outline cafe worker in a short apron. In the background a closed restroom door with male/female pictogram and a tiny rectangular keypad with blank buttons. No phones. The hero holds up the paper receipt and points toward the keypad on the restroom door while asking the worker. Orange ticks highlight keypad. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问开门密码",
+      "kind": "lesson",
+      "texts": [
+        "先问开门密码",
+        "What's the restroom code?",
+        "洗手间密码是多少？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问开门密码\nWhat's the restroom code?\n洗手间密码是多少？\nNew scene: Coffee shop. Hero holds a narrow white paper receipt with a zigzag bottom edge and a few horizontal black strokes as printing, absolutely no legible writing or digits. White outline cafe worker in a short apron. In the background a closed restroom door with male/female pictogram and a tiny rectangular keypad with blank buttons. No phones. Hero points at the blank square buttons on the keypad next to the handle of the closed restroom door while looking toward the cafe worker. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "店员说在小票上",
+      "kind": "lesson",
+      "texts": [
+        "店员说在小票上",
+        "It's on your receipt.",
+        "在您的小票上。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n店员说在小票上\nIt's on your receipt.\n在您的小票上。\nNew scene: Coffee shop. Hero holds a narrow white paper receipt with a zigzag bottom edge and a few horizontal black strokes as printing, absolutely no legible writing or digits. White outline cafe worker in a short apron. In the background a closed restroom door with male/female pictogram and a tiny rectangular keypad with blank buttons. No phones. Worker points to the receipt that hero is holding with a puzzled look. Orange ticks by the receipt. No door needed. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "再问具体位置",
+      "kind": "lesson",
+      "texts": [
+        "再问具体位置",
+        "Where on the receipt?",
+        "在小票的什么位置？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n再问具体位置\nWhere on the receipt?\n在小票的什么位置？\nNew scene: Coffee shop. Hero holds a narrow white paper receipt with a zigzag bottom edge and a few horizontal black strokes as printing, absolutely no legible writing or digits. White outline cafe worker in a short apron. In the background a closed restroom door with male/female pictogram and a tiny rectangular keypad with blank buttons. No phones. Hero is closely examining a long receipt holding it up with both hands, puzzled. Worker leans in to help. No door needed. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "在柜台这样问",
+      "kind": "dialogue",
+      "texts": [
+        "在柜台这样问",
+        "A: What's the restroom code?",
+        "B: It's on your receipt.",
+        "A: Where on the receipt?",
+        "B: At the bottom.",
+        "A: Oh, I see it. Thanks!",
+        "B: You're welcome!",
+        "问密码 → 看小票底部"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n在柜台这样问\nA: What's the restroom code?\nB: It's on your receipt.\nA: Where on the receipt?\nB: At the bottom.\nA: Oh, I see it. Thanks!\nB: You're welcome!\n问密码 → 看小票底部\nNew scene: Coffee shop. Hero holds a narrow white paper receipt with a zigzag bottom edge and a few horizontal black strokes as printing, absolutely no legible writing or digits. White outline cafe worker in a short apron. In the background a closed restroom door with male/female pictogram and a tiny rectangular keypad with blank buttons. No phones. Hero smiles at the receipt as the cafe worker points to its very bottom edge. Tiny orange ticks emphasize the bottom of the paper. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    }
+  ]
+}

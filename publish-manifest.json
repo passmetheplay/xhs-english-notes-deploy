@@ -2,16 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "93062ff4dde2144daf352e2e633ce07d10e7e54b6a52f6b46ce7aff155adc956",
-    "publish-history.jsonl": "a8f5160c8021813587b0d01b2c1df02921eac1a6696613ed8ff5acf384e19dc8",
-    "publish-report.md": "d94a5c33cc77e28a04dd4314364b6b9b2ee81b97c6c830e9890f9ef06af113d6"
+    "index.html": "e8328bce027888a677dec6bfcca7c41232c685d86ca1be2a4114edacde477975",
+    "publish-history.jsonl": "b8c96ab4f2b1ec358565326df75a88263b8954be11a8ddbbb9b0980ed2381eb2",
+    "publish-report.md": "219cfc19a7d9c5e34b59783336548d571259de180613d1b82b2513d021571c0f"
   },
   "changes": {
     "added": [
-      "46-酱汁分开放",
-      "47-换根粗吸管",
-      "48-你在排队吗",
-      "49-洗手液没了"
+      "50-饺子什么馅",
+      "51-换成燕麦奶",
+      "52-我拉肚子了",
+      "53-洗手间密码"
     ],
     "changed": [],
     "removed": [],
@@ -60,10 +60,14 @@
       "42-筷子掉了",
       "43-来杯常温水",
       "44-借用洗手间",
-      "45-马桶冲不了"
+      "45-马桶冲不了",
+      "46-酱汁分开放",
+      "47-换根粗吸管",
+      "48-你在排队吗",
+      "49-洗手液没了"
     ]
   },
-  "generated_at": "2026-12-23T15:39:40Z",
+  "generated_at": "2026-12-24T00:03:50Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -558,6 +562,46 @@
     "notes/49-洗手液没了/web/3_page2.webp",
     "notes/49-洗手液没了/web/4_page3.webp",
     "notes/49-洗手液没了/web/5_page4.webp",
+    "notes/50-饺子什么馅/original/1_cover.png",
+    "notes/50-饺子什么馅/original/2_page1.png",
+    "notes/50-饺子什么馅/original/3_page2.png",
+    "notes/50-饺子什么馅/original/4_page3.png",
+    "notes/50-饺子什么馅/original/5_page4.png",
+    "notes/50-饺子什么馅/web/1_cover.webp",
+    "notes/50-饺子什么馅/web/2_page1.webp",
+    "notes/50-饺子什么馅/web/3_page2.webp",
+    "notes/50-饺子什么馅/web/4_page3.webp",
+    "notes/50-饺子什么馅/web/5_page4.webp",
+    "notes/51-换成燕麦奶/original/1_cover.png",
+    "notes/51-换成燕麦奶/original/2_page1.png",
+    "notes/51-换成燕麦奶/original/3_page2.png",
+    "notes/51-换成燕麦奶/original/4_page3.png",
+    "notes/51-换成燕麦奶/original/5_page4.png",
+    "notes/51-换成燕麦奶/web/1_cover.webp",
+    "notes/51-换成燕麦奶/web/2_page1.webp",
+    "notes/51-换成燕麦奶/web/3_page2.webp",
+    "notes/51-换成燕麦奶/web/4_page3.webp",
+    "notes/51-换成燕麦奶/web/5_page4.webp",
+    "notes/52-我拉肚子了/original/1_cover.png",
+    "notes/52-我拉肚子了/original/2_page1.png",
+    "notes/52-我拉肚子了/original/3_page2.png",
+    "notes/52-我拉肚子了/original/4_page3.png",
+    "notes/52-我拉肚子了/original/5_page4.png",
+    "notes/52-我拉肚子了/web/1_cover.webp",
+    "notes/52-我拉肚子了/web/2_page1.webp",
+    "notes/52-我拉肚子了/web/3_page2.webp",
+    "notes/52-我拉肚子了/web/4_page3.webp",
+    "notes/52-我拉肚子了/web/5_page4.webp",
+    "notes/53-洗手间密码/original/1_cover.png",
+    "notes/53-洗手间密码/original/2_page1.png",
+    "notes/53-洗手间密码/original/3_page2.png",
+    "notes/53-洗手间密码/original/4_page3.png",
+    "notes/53-洗手间密码/original/5_page4.png",
+    "notes/53-洗手间密码/web/1_cover.webp",
+    "notes/53-洗手间密码/web/2_page1.webp",
+    "notes/53-洗手间密码/web/3_page2.webp",
+    "notes/53-洗手间密码/web/4_page3.webp",
+    "notes/53-洗手间密码/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -6101,9 +6145,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "洗手液没了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "d3bd0bd72340be135481d198a64bbe92e953f09ad38ab4768d23b3a031feac11",
+      "id": "50-饺子什么馅",
+      "images": [
+        {
+          "alt": "饺子什么馅",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/50-饺子什么馅/original/1_cover.png",
+            "sha256": "0b674fa2cfc9370c9c342c641a30fc1f439ab3319b61640d51edea2880d6af27",
+            "size": 1093645
+          },
+          "source": "sources/2026-12-24/饺子什么馅/1_cover.png",
+          "source_sha256": "0b674fa2cfc9370c9c342c641a30fc1f439ab3319b61640d51edea2880d6af27",
+          "web": {
+            "format": "webp",
+            "path": "notes/50-饺子什么馅/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "ed750554e0481f702de3f1da3d86f1c9e68e3209116c3c12b1c58a304f0ccadc",
+            "size": 87852
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问什么馅",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/50-饺子什么馅/original/2_page1.png",
+            "sha256": "f9393c43d7541ca068d168a78db6b3c4def25ddfbfac91a9f157723c8d677d3b",
+            "size": 1154649
+          },
+          "source": "sources/2026-12-24/饺子什么馅/2_page1.png",
+          "source_sha256": "f9393c43d7541ca068d168a78db6b3c4def25ddfbfac91a9f157723c8d677d3b",
+          "web": {
+            "format": "webp",
+            "path": "notes/50-饺子什么馅/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "220c95693e478832d907aa05d764c6a9aba23f40b31c6c771e55ed7132d17e2d",
+            "size": 92278
+          },
+          "width": 1086
+        },
+        {
+          "alt": "听懂店员的回答",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/50-饺子什么馅/original/3_page2.png",
+            "sha256": "06f3fd2eb4884f9ff24309995fb33e78746243f54ed29886411cd30a03392438",
+            "size": 1504345
+          },
+          "source": "sources/2026-12-24/饺子什么馅/3_page2.png",
+          "source_sha256": "06f3fd2eb4884f9ff24309995fb33e78746243f54ed29886411cd30a03392438",
+          "web": {
+            "format": "webp",
+            "path": "notes/50-饺子什么馅/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "d4b1de3a398c3c21c26e3d3cd0d7ada2563c60a4d17d25b4998f8b6e264cb49c",
+            "size": 110882
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再问有没有素馅",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/50-饺子什么馅/original/4_page3.png",
+            "sha256": "ff58ba39c5e2e8dd573cf2158ca52900ba8219ada7cf0b6c4ff5445c06cd5ac4",
+            "size": 1181325
+          },
+          "source": "sources/2026-12-24/饺子什么馅/4_page3.png",
+          "source_sha256": "ff58ba39c5e2e8dd573cf2158ca52900ba8219ada7cf0b6c4ff5445c06cd5ac4",
+          "web": {
+            "format": "webp",
+            "path": "notes/50-饺子什么馅/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "c9b63ef60d59739827b40e0310bbc80fc64442e74d4fa7df047fc975cad00a4a",
+            "size": 99746
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在饺子馆这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/50-饺子什么馅/original/5_page4.png",
+            "sha256": "5963996fc983d23d5ebcb2aa0b19454650ea9d43d1d4f4548da6ecdc81629253",
+            "size": 1499885
+          },
+          "source": "sources/2026-12-24/饺子什么馅/5_page4.png",
+          "source_sha256": "5963996fc983d23d5ebcb2aa0b19454650ea9d43d1d4f4548da6ecdc81629253",
+          "web": {
+            "format": "webp",
+            "path": "notes/50-饺子什么馅/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "06ffc9dbcc2afaee7a845e6b99f25647bcfce256a349b03fa1ad8332a4e8a21b",
+            "size": 113372
+          },
+          "width": 1086
+        }
+      ],
+      "order": 50,
+      "source_note": "sources/2026-12-24/饺子什么馅/饺子什么馅_xhs.md",
+      "source_note_sha256": "fd83d065e34e61e52e7e274a2e4abaffa66025247a0bd612324d4242ad62fa22",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "饺子什么馅，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "fe810131def2e8169a119fe3db6b5a7e8e991262416810e4e943a530525d0c16",
+      "id": "51-换成燕麦奶",
+      "images": [
+        {
+          "alt": "换成燕麦奶",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/51-换成燕麦奶/original/1_cover.png",
+            "sha256": "f988bd97ee6e454d5110aafe62bda7bfae9607fd6126cf303a37b6cd1291dd24",
+            "size": 1127722
+          },
+          "source": "sources/2026-12-24/换成燕麦奶/1_cover.png",
+          "source_sha256": "f988bd97ee6e454d5110aafe62bda7bfae9607fd6126cf303a37b6cd1291dd24",
+          "web": {
+            "format": "webp",
+            "path": "notes/51-换成燕麦奶/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "83b6df8dd4c22155786b29f20abd29ebcda7c3d0c38bfb53bcc75acd035c118a",
+            "size": 95174
+          },
+          "width": 1086
+        },
+        {
+          "alt": "想换燕麦奶",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/51-换成燕麦奶/original/2_page1.png",
+            "sha256": "939e8b76cb655153652cea5d8529388b6cde7a33addeb681240a94b2c56bd60f",
+            "size": 1460842
+          },
+          "source": "sources/2026-12-24/换成燕麦奶/2_page1.png",
+          "source_sha256": "939e8b76cb655153652cea5d8529388b6cde7a33addeb681240a94b2c56bd60f",
+          "web": {
+            "format": "webp",
+            "path": "notes/51-换成燕麦奶/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "3f7039b15e8bdc28bda2c98f8fd606d097ddcf2a826476836fd4d19ca31615d7",
+            "size": 105814
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问要不要加钱",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/51-换成燕麦奶/original/3_page2.png",
+            "sha256": "b233487c21dd406eb0744551ffd4f5c95dc21b24d225000cb6c26bdf151794e9",
+            "size": 1148486
+          },
+          "source": "sources/2026-12-24/换成燕麦奶/3_page2.png",
+          "source_sha256": "b233487c21dd406eb0744551ffd4f5c95dc21b24d225000cb6c26bdf151794e9",
+          "web": {
+            "format": "webp",
+            "path": "notes/51-换成燕麦奶/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "9f2d66c84e670dc51f4fe058f557dfa6e18c238d1d2f926c8f56d6078f399ca4",
+            "size": 93008
+          },
+          "width": 1086
+        },
+        {
+          "alt": "听懂要补多少钱",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/51-换成燕麦奶/original/4_page3.png",
+            "sha256": "39a41c9c1df1888ce8adfa715a47c90bef29fb2246098d413c4dedc0f844d9cc",
+            "size": 1128783
+          },
+          "source": "sources/2026-12-24/换成燕麦奶/4_page3.png",
+          "source_sha256": "39a41c9c1df1888ce8adfa715a47c90bef29fb2246098d413c4dedc0f844d9cc",
+          "web": {
+            "format": "webp",
+            "path": "notes/51-换成燕麦奶/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "af8be29b6a3113b73a92f77e3f719845f1b501a99006c5f7c1de309014115b6d",
+            "size": 94822
+          },
+          "width": 1086
+        },
+        {
+          "alt": "点拿铁时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/51-换成燕麦奶/original/5_page4.png",
+            "sha256": "9dc0ae49de8c4a914bcc6bf7bd47cd2de5bc1634b4fdf6e6489df25dbca37706",
+            "size": 1441492
+          },
+          "source": "sources/2026-12-24/换成燕麦奶/5_page4.png",
+          "source_sha256": "9dc0ae49de8c4a914bcc6bf7bd47cd2de5bc1634b4fdf6e6489df25dbca37706",
+          "web": {
+            "format": "webp",
+            "path": "notes/51-换成燕麦奶/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "09cf1fc684458e823dc310700804d5d910fb15cfd82223c2553158a6d0e423cb",
+            "size": 105528
+          },
+          "width": 1086
+        }
+      ],
+      "order": 51,
+      "source_note": "sources/2026-12-24/换成燕麦奶/换成燕麦奶_xhs.md",
+      "source_note_sha256": "cdb8a74882a4fee8dcd2ab586629b1decc6b929fcb7485cf323c7607d7be1613",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "换成燕麦奶，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "54fdd9c33c51152f5fb936d51d799075d40e8056a7b35f65aaf91669c1addfd4",
+      "id": "52-我拉肚子了",
+      "images": [
+        {
+          "alt": "我拉肚子了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/52-我拉肚子了/original/1_cover.png",
+            "sha256": "cded886004335916d1da240316d8f226761006f2d23e6778e9b4df06b293dafc",
+            "size": 1111204
+          },
+          "source": "sources/2026-12-24/我拉肚子了/1_cover.png",
+          "source_sha256": "cded886004335916d1da240316d8f226761006f2d23e6778e9b4df06b293dafc",
+          "web": {
+            "format": "webp",
+            "path": "notes/52-我拉肚子了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "3f752d2b079bfb2bf2203d6bbfe4d4a66b9b46c5646ff9d9cb84e77c72959a37",
+            "size": 83518
+          },
+          "width": 1086
+        },
+        {
+          "alt": "跟朋友直接说",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/52-我拉肚子了/original/2_page1.png",
+            "sha256": "1f8fbf51c7079f3c6a803a2616e4c8c49aa0cce045acc17596fcd43829db2e39",
+            "size": 1141345
+          },
+          "source": "sources/2026-12-24/我拉肚子了/2_page1.png",
+          "source_sha256": "1f8fbf51c7079f3c6a803a2616e4c8c49aa0cce045acc17596fcd43829db2e39",
+          "web": {
+            "format": "webp",
+            "path": "notes/52-我拉肚子了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "dea424ad9f8455d0d1de466b2b2012769071da9b6067a855124cc60992b85712",
+            "size": 91238
+          },
+          "width": 1086
+        },
+        {
+          "alt": "不想说得太细",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/52-我拉肚子了/original/3_page2.png",
+            "sha256": "90ec0ed634ff9710f566948f7c9134601081c9dff9a711c1616b2b57060cc49f",
+            "size": 1072650
+          },
+          "source": "sources/2026-12-24/我拉肚子了/3_page2.png",
+          "source_sha256": "90ec0ed634ff9710f566948f7c9134601081c9dff9a711c1616b2b57060cc49f",
+          "web": {
+            "format": "webp",
+            "path": "notes/52-我拉肚子了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "eb36ec2e08420ff3e0aeef54cd6d3fbed67e183a4c3f6566a9635a1146a659aa",
+            "size": 82260
+          },
+          "width": 1086
+        },
+        {
+          "alt": "请朋友等一下",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/52-我拉肚子了/original/4_page3.png",
+            "sha256": "abb2a24ac4e27f060e2786f25835d018cb816adf21f0bb5b655f788406772b8b",
+            "size": 1135758
+          },
+          "source": "sources/2026-12-24/我拉肚子了/4_page3.png",
+          "source_sha256": "abb2a24ac4e27f060e2786f25835d018cb816adf21f0bb5b655f788406772b8b",
+          "web": {
+            "format": "webp",
+            "path": "notes/52-我拉肚子了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "40c01c6533f905c40f37ee531f94a20f4e4a7de759bd6631eca945805e91ae5a",
+            "size": 94262
+          },
+          "width": 1086
+        },
+        {
+          "alt": "逛街时这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/52-我拉肚子了/original/5_page4.png",
+            "sha256": "1f638f1248420fb8e6ad81c546142ad072555ac30b708398d10573e3a3f38173",
+            "size": 1482531
+          },
+          "source": "sources/2026-12-24/我拉肚子了/5_page4.png",
+          "source_sha256": "1f638f1248420fb8e6ad81c546142ad072555ac30b708398d10573e3a3f38173",
+          "web": {
+            "format": "webp",
+            "path": "notes/52-我拉肚子了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "8673dcedab75a61d9772b6dcc5d9ce3b4541febc371c5aa971eabbef535d17cb",
+            "size": 111366
+          },
+          "width": 1086
+        }
+      ],
+      "order": 52,
+      "source_note": "sources/2026-12-24/我拉肚子了/我拉肚子了_xhs.md",
+      "source_note_sha256": "4bd815f161a7d2658c1adc4fc30d8b0acd042dc76c90bcb9d20b260ef1fc7e9b",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "我拉肚子了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "8b7f03fedf8ed9d063af080ccf8ff5475c991c716e54d1c1667d37c23f5c2e2c",
+      "id": "53-洗手间密码",
+      "images": [
+        {
+          "alt": "洗手间密码",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/53-洗手间密码/original/1_cover.png",
+            "sha256": "86e8fbaed74338dfcd454db20033889647706c8600b3608d37b5d8d612d07fbd",
+            "size": 1133253
+          },
+          "source": "sources/2026-12-24/洗手间密码/1_cover.png",
+          "source_sha256": "86e8fbaed74338dfcd454db20033889647706c8600b3608d37b5d8d612d07fbd",
+          "web": {
+            "format": "webp",
+            "path": "notes/53-洗手间密码/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "0c7433825cd2d0903b70571afb3082b590d01622561b946be5aa9719342623ff",
+            "size": 90436
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问开门密码",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/53-洗手间密码/original/2_page1.png",
+            "sha256": "7fbc652c8a0fb09d638ab31f9de44a8f28b3ad2eb41f7775c4c531a5c5ad17dd",
+            "size": 1422545
+          },
+          "source": "sources/2026-12-24/洗手间密码/2_page1.png",
+          "source_sha256": "7fbc652c8a0fb09d638ab31f9de44a8f28b3ad2eb41f7775c4c531a5c5ad17dd",
+          "web": {
+            "format": "webp",
+            "path": "notes/53-洗手间密码/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "1ebdf8124984ce8db53c50a4ec4ee19697fa0189d4de1fb271e4faf3243b4c48",
+            "size": 101530
+          },
+          "width": 1086
+        },
+        {
+          "alt": "店员说在小票上",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/53-洗手间密码/original/3_page2.png",
+            "sha256": "e6b690de4d7bdc82d362eb777a66f69eef35b1357865e2d200adb72f8183cda2",
+            "size": 1097914
+          },
+          "source": "sources/2026-12-24/洗手间密码/3_page2.png",
+          "source_sha256": "e6b690de4d7bdc82d362eb777a66f69eef35b1357865e2d200adb72f8183cda2",
+          "web": {
+            "format": "webp",
+            "path": "notes/53-洗手间密码/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "2017b9b32125dae911f506d98fc130ae1be53b892cb90ee5ac66b7cb6ec6030b",
+            "size": 85502
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再问具体位置",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/53-洗手间密码/original/4_page3.png",
+            "sha256": "ce5f03260db81d9cb3a6b0388e43cee7e922370eeeaa5e3b795b33ed5a7477c2",
+            "size": 1374786
+          },
+          "source": "sources/2026-12-24/洗手间密码/4_page3.png",
+          "source_sha256": "ce5f03260db81d9cb3a6b0388e43cee7e922370eeeaa5e3b795b33ed5a7477c2",
+          "web": {
+            "format": "webp",
+            "path": "notes/53-洗手间密码/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "7b3e5b712984b8e1721722f7f7434e04346fb0f9896b7855cf31031f8f8d1770",
+            "size": 96808
+          },
+          "width": 1086
+        },
+        {
+          "alt": "在柜台这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/53-洗手间密码/original/5_page4.png",
+            "sha256": "8883a097c254c24c8bc957e1e77f4fd5f4d036e322d3d70fac9831a55b49d9ae",
+            "size": 1495593
+          },
+          "source": "sources/2026-12-24/洗手间密码/5_page4.png",
+          "source_sha256": "8883a097c254c24c8bc957e1e77f4fd5f4d036e322d3d70fac9831a55b49d9ae",
+          "web": {
+            "format": "webp",
+            "path": "notes/53-洗手间密码/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "bd8c5a027290717fdfb5b371ffff53c180a524059073ede1ac5d65746854d18f",
+            "size": 111454
+          },
+          "width": 1086
+        }
+      ],
+      "order": 53,
+      "source_note": "sources/2026-12-24/洗手间密码/洗手间密码_xhs.md",
+      "source_note_sha256": "8319f6fc3d55819266de3d4009004d7bd46c2b0f5fcdee93209c878895e92141",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "洗手间密码，英文怎么说？"
     }
   ],
-  "output_digest": "c6c33af3fe10fd807fb1193674ade48a6bf095133378fbed295e18ed8b975794",
+  "output_digest": "a4679ef14c0b06e1b6a1c7b1664f17cb744eebed6f16aa1f9ea52256def592c1",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -6113,15 +6609,15 @@
     "access_gate": true,
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
-    "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-23",
-    "title": "小红书英语口语｜49篇"
+    "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-24",
+    "title": "小红书英语口语｜53篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 245,
-    "notes": 49,
-    "original_bytes": 305768553,
-    "savings_percent": 93.48166846968073,
-    "webp_bytes": 19931008
+    "images": 265,
+    "notes": 53,
+    "original_bytes": 330977306,
+    "savings_percent": 93.38992202685945,
+    "webp_bytes": 21877858
   }
 }

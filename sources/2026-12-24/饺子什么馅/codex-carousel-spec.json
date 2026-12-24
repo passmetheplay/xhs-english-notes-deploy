@@ -1,0 +1,87 @@
+{
+  "title": "饺子什么馅，英文怎么说？",
+  "focus": "饺子什么馅",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "点餐前问清饺子馅料，区别于点餐时要求去掉某种配料。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "饺子什么馅",
+      "kind": "cover",
+      "texts": [
+        "饺子什么馅",
+        "英文怎么说？",
+        "点单前先问清"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n饺子什么馅\n英文怎么说？\n点单前先问清\nNew scene: Dumpling shop. Plain white-outline server in a short apron. Plump crescent shaped Chinese jiaozi dumplings with pleated edges on a shallow oval plate. Entire drawing is uncolored black ink on white with tiny orange motion lines only. The black-headed hero points inquisitively at a crescent dumpling cut in half with its finely chopped filling visible. Server holds the plate of dumplings. No phones, no doors, no signs. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问什么馅",
+      "kind": "lesson",
+      "texts": [
+        "先问什么馅",
+        "What's in these dumplings?",
+        "这些饺子是什么馅的？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问什么馅\nWhat's in these dumplings?\n这些饺子是什么馅的？\nNew scene: Dumpling shop. Plain white-outline server in a short apron. Plump crescent shaped Chinese jiaozi dumplings with pleated edges on a shallow oval plate. Entire drawing is uncolored black ink on white with tiny orange motion lines only. The hero points to one of three steamed dumplings on the plate, looking up at the server, who is listening. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "听懂店员的回答",
+      "kind": "lesson",
+      "texts": [
+        "听懂店员的回答",
+        "Pork and cabbage.",
+        "猪肉白菜馅的。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n听懂店员的回答\nPork and cabbage.\n猪肉白菜馅的。\nNew scene: Dumpling shop. Plain white-outline server in a short apron. Plump crescent shaped Chinese jiaozi dumplings with pleated edges on a shallow oval plate. Entire drawing is uncolored black ink on white with tiny orange motion lines only. The server shows a simple ingredient sketch of a piece of pork and a leafy head of Chinese cabbage above the plate. Hero looks at the ingredients with interest. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "再问有没有素馅",
+      "kind": "lesson",
+      "texts": [
+        "再问有没有素馅",
+        "Do you have any vegetarian ones?",
+        "有素馅的吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n再问有没有素馅\nDo you have any vegetarian ones?\n有素馅的吗？\nNew scene: Dumpling shop. Plain white-outline server in a short apron. Plump crescent shaped Chinese jiaozi dumplings with pleated edges on a shallow oval plate. Entire drawing is uncolored black ink on white with tiny orange motion lines only. Hero gestures toward a second plate of crescent dumplings with a mushroom and a block of tofu beside it. Server smiles. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "在饺子馆这样问",
+      "kind": "dialogue",
+      "texts": [
+        "在饺子馆这样问",
+        "A: What's in these dumplings?",
+        "B: Pork and cabbage.",
+        "A: Any vegetarian ones?",
+        "B: Yes, mushroom and tofu.",
+        "A: I'll have those, please.",
+        "B: Sure!",
+        "问馅料 → 选素馅 → 点单"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n在饺子馆这样问\nA: What's in these dumplings?\nB: Pork and cabbage.\nA: Any vegetarian ones?\nB: Yes, mushroom and tofu.\nA: I'll have those, please.\nB: Sure!\n问馅料 → 选素馅 → 点单\nNew scene: Dumpling shop. Plain white-outline server in a short apron. Plump crescent shaped Chinese jiaozi dumplings with pleated edges on a shallow oval plate. Entire drawing is uncolored black ink on white with tiny orange motion lines only. The hero chooses a plate of dumplings with a tiny mushroom and tofu block beside it. Server hands the plate over. Do not draw elements from the reference setting unless mentioned above. Keep all words entirely inside the image with comfortable margins."
+    }
+  ]
+}
