@@ -1,0 +1,87 @@
+{
+  "title": "押金什么时候退，英文怎么说？",
+  "focus": "押金什么时候退",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 10,
+      "stakes": 20,
+      "audience": 15,
+      "need_to_speak": 20,
+      "hook": 20
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "退租时确认退款日期、全额和到账方式，区别于入住询价及第 55 篇协商续租。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "押金什么时候退",
+      "kind": "cover",
+      "texts": [
+        "押金什么时候退",
+        "英文怎么说？",
+        "退租时问清日期"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n押金什么时候退\n英文怎么说？\n退租时问清日期\nNew scene: An empty apartment during move-out. A black stick hero tenant, one white outline older woman landlord with a neat bun and glasses, a cardboard moving box, an open front door. No signs, no letters or digits on props. The tenant hands over a key with one hand and gestures toward a small calendar held by the landlord. Open packing box by the door. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问退款时间",
+      "kind": "lesson",
+      "texts": [
+        "先问退款时间",
+        "When will I get my deposit back?",
+        "我什么时候能拿回押金？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问退款时间\nWhen will I get my deposit back?\n我什么时候能拿回押金？\nNew scene: An empty apartment during move-out. A black stick hero tenant, one white outline older woman landlord with a neat bun and glasses, a cardboard moving box, an open front door. No signs, no letters or digits on props. The tenant points at an unlabelled calendar with a grid of empty squares, asking the landlord which day. She holds the returned keys. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "确认能否全退",
+      "kind": "lesson",
+      "texts": [
+        "确认能否全退",
+        "Will I get it all back?",
+        "押金能全退吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n确认能否全退\nWill I get it all back?\n押金能全退吗？\nNew scene: An empty apartment during move-out. A black stick hero tenant, one white outline older woman landlord with a neat bun and glasses, a cardboard moving box, an open front door. No signs, no letters or digits on props. The hero points to the entire short stack of coins in the landlord’s hand. The landlord nods, holding the keys in her other hand. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "再问能否转账",
+      "kind": "lesson",
+      "texts": [
+        "再问能否转账",
+        "Could you send it by bank transfer?",
+        "能通过银行转账退给我吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n再问能否转账\nCould you send it by bank transfer?\n能通过银行转账退给我吗？\nNew scene: An empty apartment during move-out. A black stick hero tenant, one white outline older woman landlord with a neat bun and glasses, a cardboard moving box, an open front door. No signs, no letters or digits on props. The hero shows the landlord a phone displaying a simple bank building pictogram, requesting an electronic transfer. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "交钥匙时这样问",
+      "kind": "dialogue",
+      "texts": [
+        "交钥匙时这样问",
+        "A: When will I get my deposit back?",
+        "B: By Friday.",
+        "A: Will I get it all back?",
+        "B: Yes, the full amount.",
+        "A: Can you do a bank transfer?",
+        "B: Sure. Is it the same account?",
+        "问日期 → 对金额 → 确认转账"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n交钥匙时这样问\nA: When will I get my deposit back?\nB: By Friday.\nA: Will I get it all back?\nB: Yes, the full amount.\nA: Can you do a bank transfer?\nB: Sure. Is it the same account?\n问日期 → 对金额 → 确认转账\nNew scene: An empty apartment during move-out. A black stick hero tenant, one white outline older woman landlord with a neat bun and glasses, a cardboard moving box, an open front door. No signs, no letters or digits on props. The landlord taps her phone as the hero checks his phone and smiles, a few orange notification strokes. A taped moving box by their feet. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Copy all six speaker labels and lines, including punctuation, numbers and dollar signs if present. No additions."
+    }
+  ]
+}

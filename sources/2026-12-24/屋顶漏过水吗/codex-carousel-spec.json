@@ -1,0 +1,87 @@
+{
+  "title": "屋顶漏过水吗，英文怎么说？",
+  "focus": "屋顶漏过水吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 9,
+    "attraction": {
+      "frequency": 10,
+      "stakes": 20,
+      "audience": 10,
+      "need_to_speak": 20,
+      "hook": 20
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "看到天花板旧水渍后核实屋顶维修记录，区别于第 56 篇询问价格。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "屋顶漏过水吗",
+      "kind": "cover",
+      "texts": [
+        "屋顶漏过水吗",
+        "英文怎么说？",
+        "看房发现旧水渍"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n屋顶漏过水吗\n英文怎么说？\n看房发现旧水渍\nNew scene: At a home viewing in an empty top-floor room with a sloping ceiling, a tiny window, and a small irregular double outline of an OLD DRY water stain on the ceiling. The black stick hero is the buyer. A simple white outline real estate agent with a bob haircut and blazer holds a clipboard. Absolutely no falling water or active leak. The buyer points up in surprise at a clearly visible ring-like dry stain on the ceiling, and the agent looks up too. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问以前漏没漏",
+      "kind": "lesson",
+      "texts": [
+        "先问以前漏没漏",
+        "Has the roof ever leaked?",
+        "屋顶以前漏过水吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问以前漏没漏\nHas the roof ever leaked?\n屋顶以前漏过水吗？\nNew scene: At a home viewing in an empty top-floor room with a sloping ceiling, a tiny window, and a small irregular double outline of an OLD DRY water stain on the ceiling. The black stick hero is the buyer. A simple white outline real estate agent with a bob haircut and blazer holds a clipboard. Absolutely no falling water or active leak. The hero holds a flashlight aimed up at the same ring stain. The agent gestures toward the ceiling with an open hand. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "追问维修时间",
+      "kind": "lesson",
+      "texts": [
+        "追问维修时间",
+        "When was it fixed?",
+        "什么时候修好的？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n追问维修时间\nWhen was it fixed?\n什么时候修好的？\nNew scene: At a home viewing in an empty top-floor room with a sloping ceiling, a tiny window, and a small irregular double outline of an OLD DRY water stain on the ceiling. The black stick hero is the buyer. A simple white outline real estate agent with a bob haircut and blazer holds a clipboard. Absolutely no falling water or active leak. The buyer asks the agent about the repair date, pointing at an empty-grid calendar she holds. Small autumn leaf beside the calendar. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "再看维修发票",
+      "kind": "lesson",
+      "texts": [
+        "再看维修发票",
+        "Could I see the repair invoice?",
+        "能给我看看维修发票吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n再看维修发票\nCould I see the repair invoice?\n能给我看看维修发票吗？\nNew scene: At a home viewing in an empty top-floor room with a sloping ceiling, a tiny window, and a small irregular double outline of an OLD DRY water stain on the ceiling. The black stick hero is the buyer. A simple white outline real estate agent with a bob haircut and blazer holds a clipboard. Absolutely no falling water or active leak. Hero holds out an open palm asking for a document and points at a tiny thought bubble above him showing a simple sheet of paper with a wrench icon. Agent searches a folder. No lettering. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "看房时这样问",
+      "kind": "dialogue",
+      "texts": [
+        "看房时这样问",
+        "A: Has the roof ever leaked?",
+        "B: Yes, above this room.",
+        "A: When was it fixed?",
+        "B: Last fall.",
+        "A: Could I see the repair invoice?",
+        "B: I’ll ask the seller for it.",
+        "问漏水 → 查时间 → 要单据"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n看房时这样问\nA: Has the roof ever leaked?\nB: Yes, above this room.\nA: When was it fixed?\nB: Last fall.\nA: Could I see the repair invoice?\nB: I’ll ask the seller for it.\n问漏水 → 查时间 → 要单据\nNew scene: At a home viewing in an empty top-floor room with a sloping ceiling, a tiny window, and a small irregular double outline of an OLD DRY water stain on the ceiling. The black stick hero is the buyer. A simple white outline real estate agent with a bob haircut and blazer holds a clipboard. Absolutely no falling water or active leak. The agent is calling the seller on her phone, while the hero points to the stain above. A simple house outline is visible through the window. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Copy all six speaker labels and lines, including punctuation, numbers and dollar signs if present. No additions."
+    }
+  ]
+}

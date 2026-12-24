@@ -1,0 +1,12 @@
+Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:
+我在马路对面
+英文怎么说？
+跟司机对上位置
+New scene: Daytime pickup outside a pharmacy. The black stick hero is a traveler with a small rolling suitcase and phone. A parked compact car with one white outline driver is across a quiet street. A pharmacy has a tiny capsule pill pictogram only. Minimal black line art with no letters, no signage text. Hero waves across a little zebra crossing to the parked car, speaking on the phone. Show the two distinct curbs. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible.
+
+Revision:
+Output an exact 3:4 portrait page, 1086 pixels wide and 1448 pixels high. Match the canvas and look of the FIRST reference, but use ONLY the content of the SECOND reference. Keep the SECOND reference cover exactly the same including the red, black and blue lettering, except remove the entire pharmacy shop and pill icon from behind the car. On the far side show ONLY the parked car, driver and a small tree. The passenger is on the near side holding a phone and suitcase, waving to the driver across the street, with the zebra crossing clearly between them. No buildings, shops or pills in this drawing. Do not include any indoor props from the FIRST reference. All text to appear verbatim from top to bottom:
+我在马路对面
+英文怎么说？
+跟司机对上位置
+No other lettering or decoration. Preserve the red, black, blue text and manga-style black stick figure on a pure white background. Center artwork with generous margins.

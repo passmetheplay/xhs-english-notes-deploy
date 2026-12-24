@@ -1,0 +1,87 @@
+{
+  "title": "我在马路对面，英文怎么说？",
+  "focus": "我在马路对面",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 20
+    },
+    "attraction_total": 90,
+    "grade": "A",
+    "dedup": "细化叫车候选 111，聚焦隔街确认位置和碰头方式，区别于第 25 篇指定下车地点。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "我在马路对面",
+      "kind": "cover",
+      "texts": [
+        "我在马路对面",
+        "英文怎么说？",
+        "跟司机对上位置"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n我在马路对面\n英文怎么说？\n跟司机对上位置\nNew scene: Daytime pickup outside a pharmacy. The black stick hero is a traveler with a small rolling suitcase and phone. A parked compact car with one white outline driver is across a quiet street. A pharmacy has a tiny capsule pill pictogram only. Minimal black line art with no letters, no signage text. Hero waves across a little zebra crossing to the parked car, speaking on the phone. Show the two distinct curbs. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible.\n\nRevision:\nOutput an exact 3:4 portrait page, 1086 pixels wide and 1448 pixels high. Match the canvas and look of the FIRST reference, but use ONLY the content of the SECOND reference. Keep the SECOND reference cover exactly the same including the red, black and blue lettering, except remove the entire pharmacy shop and pill icon from behind the car. On the far side show ONLY the parked car, driver and a small tree. The passenger is on the near side holding a phone and suitcase, waving to the driver across the street, with the zebra crossing clearly between them. No buildings, shops or pills in this drawing. Do not include any indoor props from the FIRST reference. All text to appear verbatim from top to bottom:\n我在马路对面\n英文怎么说？\n跟司机对上位置\nNo other lettering or decoration. Preserve the red, black, blue text and manga-style black stick figure on a pure white background. Center artwork with generous margins."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说隔着马路",
+      "kind": "lesson",
+      "texts": [
+        "先说隔着马路",
+        "I’m across the street.",
+        "我在马路对面。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先说隔着马路\nI’m across the street.\n我在马路对面。\nNew scene: Daytime rideshare pickup. The black stick hero is a traveler with a small rolling suitcase and phone. A parked compact car with one white outline driver is across a quiet street. No shop or pharmacy on this page. Minimal black line art with no letters, no signage text. View across the road. Hero holds phone to ear and points to the parked car on opposite curb. A suitcase at the hero’s feet. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "报个显眼的地标",
+      "kind": "lesson",
+      "texts": [
+        "报个显眼的地标",
+        "I’m outside the pharmacy.",
+        "我在药店门口。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n报个显眼的地标\nI’m outside the pharmacy.\n我在药店门口。\nNew scene: Daytime rideshare pickup. The black stick hero is a traveler with a small rolling suitcase and phone. Tight view of the traveler standing immediately outside a pharmacy with a pill pictogram over the entrance. The driver and his car are out of frame. Minimal black line art with no letters, no signage text. Show the hero beside the door of a small shop, pointing up to a pill icon on its projecting sign with his free hand. His suitcase is next to him. No car needed. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "说好谁过马路",
+      "kind": "lesson",
+      "texts": [
+        "说好谁过马路",
+        "I’ll cross at the light.",
+        "我到红绿灯那儿过马路。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n说好谁过马路\nI’ll cross at the light.\n我到红绿灯那儿过马路。\nNew scene: Daytime rideshare pickup. The black stick hero is a traveler with a small rolling suitcase and phone. A parked compact car with one white outline driver is across a quiet street. No shop or pharmacy on this page. Minimal black line art with no letters, no signage text. Focus on the hero on the sidewalk pulling his suitcase up to the edge of a zebra crossing, pointing to a traffic light with three unfilled circles. No cars moving. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible.\n\nRevision:\nOutput an exact 3:4 portrait page, 1086 pixels wide and 1448 pixels high. Match the canvas and look of the FIRST reference, but use ONLY the content of the SECOND reference. Edit the SECOND image. Keep the exact same headings, text, crossing, traffic light and parked car. The traveler has EXACTLY TWO ARMS AND TWO HANDS: one hand is pulling his rolling suitcase, one hand points at the traffic light. Completely REMOVE the mobile phone and remove the extra hand by his face. The left edge of his head is just a clean black circle with no objects or hands nearby. NO PHONE in this scene. Use only black outlines for the objects. All text to appear verbatim from top to bottom:\n说好谁过马路\nI’ll cross at the light.\n我到红绿灯那儿过马路。\nNo other lettering or decoration. Preserve the red, black, blue text and manga-style black stick figure on a pure white background. Center artwork with generous margins."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "跟司机这样说",
+      "kind": "dialogue",
+      "texts": [
+        "跟司机这样说",
+        "A: Where are you?",
+        "B: I’m across the street.",
+        "A: By the pharmacy?",
+        "B: Yes, I see your car.",
+        "A: Should I come around?",
+        "B: No, I’ll cross at the light.",
+        "说位置 → 对地标 → 约好碰头"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n跟司机这样说\nA: Where are you?\nB: I’m across the street.\nA: By the pharmacy?\nB: Yes, I see your car.\nA: Should I come around?\nB: No, I’ll cross at the light.\n说位置 → 对地标 → 约好碰头\nNew scene: Daytime rideshare pickup. The black stick hero is a traveler with a small rolling suitcase and phone. A parked compact car with one white outline driver. No shop or pharmacy on this page. Minimal black line art with no letters, no signage text. The hero has safely reached the car and is putting the phone away, waving to the smiling driver in the parked car. A crosswalk behind. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Copy all six speaker labels and lines, including punctuation, numbers and dollar signs if present. No additions."
+    }
+  ]
+}

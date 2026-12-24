@@ -2,16 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "e9e71fc5c81126913286db1268fa1fb9614a80c5265d494374972c0a91e46068",
-    "publish-history.jsonl": "a0d1d7ec1092a613615d3d86bc5ab96592c0dfef91ea64b873576594dbe5c91e",
-    "publish-report.md": "5abc4b298dbaa49ed3088ad691e1676050dc4df022af382dd4e2553a536f3fa7"
+    "index.html": "3acf8f31268083b669f5e87abb22569ec9354a7e54752e191a33d93b696b1092",
+    "publish-history.jsonl": "b9d4756ae257bce37e29cb915c35b8fcd51b2e3e3aea920a513a46c001153464",
+    "publish-report.md": "95ee6da5020503a99b32ea25e5785d784576a37a8f28fbe7eaa245bcdeca3c53"
   },
   "changes": {
     "added": [
-      "54-我坐过站了",
-      "55-续租能不涨价吗",
-      "56-房价能谈吗",
-      "57-能小点声吗"
+      "58-我在马路对面",
+      "59-押金什么时候退",
+      "60-屋顶漏过水吗",
+      "61-电费怎么分"
     ],
     "changed": [],
     "removed": [],
@@ -68,10 +68,14 @@
       "50-饺子什么馅",
       "51-换成燕麦奶",
       "52-我拉肚子了",
-      "53-洗手间密码"
+      "53-洗手间密码",
+      "54-我坐过站了",
+      "55-续租能不涨价吗",
+      "56-房价能谈吗",
+      "57-能小点声吗"
     ]
   },
-  "generated_at": "2026-12-24T11:12:15Z",
+  "generated_at": "2026-12-24T11:30:38Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -646,6 +650,46 @@
     "notes/57-能小点声吗/web/3_page2.webp",
     "notes/57-能小点声吗/web/4_page3.webp",
     "notes/57-能小点声吗/web/5_page4.webp",
+    "notes/58-我在马路对面/original/1_cover.png",
+    "notes/58-我在马路对面/original/2_page1.png",
+    "notes/58-我在马路对面/original/3_page2.png",
+    "notes/58-我在马路对面/original/4_page3.png",
+    "notes/58-我在马路对面/original/5_page4.png",
+    "notes/58-我在马路对面/web/1_cover.webp",
+    "notes/58-我在马路对面/web/2_page1.webp",
+    "notes/58-我在马路对面/web/3_page2.webp",
+    "notes/58-我在马路对面/web/4_page3.webp",
+    "notes/58-我在马路对面/web/5_page4.webp",
+    "notes/59-押金什么时候退/original/1_cover.png",
+    "notes/59-押金什么时候退/original/2_page1.png",
+    "notes/59-押金什么时候退/original/3_page2.png",
+    "notes/59-押金什么时候退/original/4_page3.png",
+    "notes/59-押金什么时候退/original/5_page4.png",
+    "notes/59-押金什么时候退/web/1_cover.webp",
+    "notes/59-押金什么时候退/web/2_page1.webp",
+    "notes/59-押金什么时候退/web/3_page2.webp",
+    "notes/59-押金什么时候退/web/4_page3.webp",
+    "notes/59-押金什么时候退/web/5_page4.webp",
+    "notes/60-屋顶漏过水吗/original/1_cover.png",
+    "notes/60-屋顶漏过水吗/original/2_page1.png",
+    "notes/60-屋顶漏过水吗/original/3_page2.png",
+    "notes/60-屋顶漏过水吗/original/4_page3.png",
+    "notes/60-屋顶漏过水吗/original/5_page4.png",
+    "notes/60-屋顶漏过水吗/web/1_cover.webp",
+    "notes/60-屋顶漏过水吗/web/2_page1.webp",
+    "notes/60-屋顶漏过水吗/web/3_page2.webp",
+    "notes/60-屋顶漏过水吗/web/4_page3.webp",
+    "notes/60-屋顶漏过水吗/web/5_page4.webp",
+    "notes/61-电费怎么分/original/1_cover.png",
+    "notes/61-电费怎么分/original/2_page1.png",
+    "notes/61-电费怎么分/original/3_page2.png",
+    "notes/61-电费怎么分/original/4_page3.png",
+    "notes/61-电费怎么分/original/5_page4.png",
+    "notes/61-电费怎么分/web/1_cover.webp",
+    "notes/61-电费怎么分/web/2_page1.webp",
+    "notes/61-电费怎么分/web/3_page2.webp",
+    "notes/61-电费怎么分/web/4_page3.webp",
+    "notes/61-电费怎么分/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -7093,9 +7137,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "能小点声吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "dce5d2eb5ea8fedd1985908dfa7b1740274267b94a82a1434943faf55e077818",
+      "id": "58-我在马路对面",
+      "images": [
+        {
+          "alt": "我在马路对面",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/58-我在马路对面/original/1_cover.png",
+            "sha256": "06b1442350b5812d1403593cde9d31cf7224964360a96c5ad371d65100360f46",
+            "size": 1078466
+          },
+          "source": "sources/2026-12-24/我在马路对面/1_cover.png",
+          "source_sha256": "06b1442350b5812d1403593cde9d31cf7224964360a96c5ad371d65100360f46",
+          "web": {
+            "format": "webp",
+            "path": "notes/58-我在马路对面/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "066ab65b7c7a125373480e8f3cd93307ecceff31d541b4851fc3d5c9651d6f7e",
+            "size": 85466
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说隔着马路",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/58-我在马路对面/original/2_page1.png",
+            "sha256": "976590bce617d5e75ef099bc781b4b02425622e7a3ea8b080f850f2007ac305a",
+            "size": 1090007
+          },
+          "source": "sources/2026-12-24/我在马路对面/2_page1.png",
+          "source_sha256": "976590bce617d5e75ef099bc781b4b02425622e7a3ea8b080f850f2007ac305a",
+          "web": {
+            "format": "webp",
+            "path": "notes/58-我在马路对面/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "ba7bbd34d01f71e1b9df5846bf3f85605d5258b3a40e2b082d01770edb054b82",
+            "size": 89836
+          },
+          "width": 1086
+        },
+        {
+          "alt": "报个显眼的地标",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/58-我在马路对面/original/3_page2.png",
+            "sha256": "322ddfd03de4a07318b725ced31b281ce74166aad506080b17db2165d977386b",
+            "size": 1134167
+          },
+          "source": "sources/2026-12-24/我在马路对面/3_page2.png",
+          "source_sha256": "322ddfd03de4a07318b725ced31b281ce74166aad506080b17db2165d977386b",
+          "web": {
+            "format": "webp",
+            "path": "notes/58-我在马路对面/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "ff2e4b94336510ca770f49b15b31d3f639c0b9551f1d6ab11589e9c7a7fd2cae",
+            "size": 86262
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说好谁过马路",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/58-我在马路对面/original/4_page3.png",
+            "sha256": "d935152413983feb57cdfe706cd812bce4a8d5e9a201b535a45e678742abe65b",
+            "size": 1389378
+          },
+          "source": "sources/2026-12-24/我在马路对面/4_page3.png",
+          "source_sha256": "d935152413983feb57cdfe706cd812bce4a8d5e9a201b535a45e678742abe65b",
+          "web": {
+            "format": "webp",
+            "path": "notes/58-我在马路对面/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "e66685d5977a2be2b006680946cfd240ec0548d7281004f9e81bde208524c496",
+            "size": 102468
+          },
+          "width": 1086
+        },
+        {
+          "alt": "跟司机这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/58-我在马路对面/original/5_page4.png",
+            "sha256": "6f9a92bcf6a0c5fddb9616f6a33c264d21a1583d614ef1a4954f09257a267ece",
+            "size": 1534416
+          },
+          "source": "sources/2026-12-24/我在马路对面/5_page4.png",
+          "source_sha256": "6f9a92bcf6a0c5fddb9616f6a33c264d21a1583d614ef1a4954f09257a267ece",
+          "web": {
+            "format": "webp",
+            "path": "notes/58-我在马路对面/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "974304daad66c10a71abb14ef3024d937d388b830a3bca37b213c7814e5c6bc3",
+            "size": 117200
+          },
+          "width": 1086
+        }
+      ],
+      "order": 58,
+      "source_note": "sources/2026-12-24/我在马路对面/我在马路对面_xhs.md",
+      "source_note_sha256": "c37ddbc157729aa0af45fdb71fcd83307cb38bf474c406db92c8e3333980fc49",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "我在马路对面，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "de9664ebcc3ccbb16a13136cd802bd51b52e1270ebee7f84a2f73a59eca43749",
+      "id": "59-押金什么时候退",
+      "images": [
+        {
+          "alt": "押金什么时候退",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/59-押金什么时候退/original/1_cover.png",
+            "sha256": "33a3264b717c4cf5a2a4bc75eed85fdff3595f60015aaa02ac52796b8ee2d554",
+            "size": 1191177
+          },
+          "source": "sources/2026-12-24/押金什么时候退/1_cover.png",
+          "source_sha256": "33a3264b717c4cf5a2a4bc75eed85fdff3595f60015aaa02ac52796b8ee2d554",
+          "web": {
+            "format": "webp",
+            "path": "notes/59-押金什么时候退/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "78828fa08d3219f0931f997eef8cc0bddb41bd56e0852eac91742975a6d8fb7b",
+            "size": 99296
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问退款时间",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/59-押金什么时候退/original/2_page1.png",
+            "sha256": "5eaad7b9ca34b7b1ef46d20ab4907b808d298468e080a4c999631b986ba0df9b",
+            "size": 1458439
+          },
+          "source": "sources/2026-12-24/押金什么时候退/2_page1.png",
+          "source_sha256": "5eaad7b9ca34b7b1ef46d20ab4907b808d298468e080a4c999631b986ba0df9b",
+          "web": {
+            "format": "webp",
+            "path": "notes/59-押金什么时候退/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "3ff318d19d7994048d899f037901007ecedf5b9241db0f62435ed66729f222ee",
+            "size": 107218
+          },
+          "width": 1086
+        },
+        {
+          "alt": "确认能否全退",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/59-押金什么时候退/original/3_page2.png",
+            "sha256": "b8a305bbbc584873517848a40c6f74b94517be1bfa6ab571219b4149cb96ab48",
+            "size": 1202482
+          },
+          "source": "sources/2026-12-24/押金什么时候退/3_page2.png",
+          "source_sha256": "b8a305bbbc584873517848a40c6f74b94517be1bfa6ab571219b4149cb96ab48",
+          "web": {
+            "format": "webp",
+            "path": "notes/59-押金什么时候退/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "5f1461bcb1bdcf2b9d3257b062f2cf10850f1c66133abb6357ec5ddbe4a334cd",
+            "size": 101204
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再问能否转账",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/59-押金什么时候退/original/4_page3.png",
+            "sha256": "821d91bd5b69d82c8d622d695a59d71e577e549a89309bd021eb8281415a2d56",
+            "size": 1478792
+          },
+          "source": "sources/2026-12-24/押金什么时候退/4_page3.png",
+          "source_sha256": "821d91bd5b69d82c8d622d695a59d71e577e549a89309bd021eb8281415a2d56",
+          "web": {
+            "format": "webp",
+            "path": "notes/59-押金什么时候退/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "1256c836a3dfd29f51820f73af277564176307d32548d139106d9dc7da30c24d",
+            "size": 111298
+          },
+          "width": 1086
+        },
+        {
+          "alt": "交钥匙时这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/59-押金什么时候退/original/5_page4.png",
+            "sha256": "a09ced36a10e59650931bfd7464603e9338b8fde0a856cbc7c1584d80797eb9e",
+            "size": 1488751
+          },
+          "source": "sources/2026-12-24/押金什么时候退/5_page4.png",
+          "source_sha256": "a09ced36a10e59650931bfd7464603e9338b8fde0a856cbc7c1584d80797eb9e",
+          "web": {
+            "format": "webp",
+            "path": "notes/59-押金什么时候退/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "5bf3fca2de6b5ee63372d7b86908e3f1ee4548b2a0e5124dd1e50b2b953e3933",
+            "size": 112744
+          },
+          "width": 1086
+        }
+      ],
+      "order": 59,
+      "source_note": "sources/2026-12-24/押金什么时候退/押金什么时候退_xhs.md",
+      "source_note_sha256": "139d3df48bf757edf9ec25f039c7016705e8b1aa4a335d3560fceb523de3f28d",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "押金什么时候退，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "58bd8d801d669cfaab1687ff8179ff8d5f2af10ea15cff029dda2b99109f50ac",
+      "id": "60-屋顶漏过水吗",
+      "images": [
+        {
+          "alt": "屋顶漏过水吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/60-屋顶漏过水吗/original/1_cover.png",
+            "sha256": "e490ed794142eea32ae2252a9ffdc2b05ef1bf62706699d7a775edd28e3b98a4",
+            "size": 1172864
+          },
+          "source": "sources/2026-12-24/屋顶漏过水吗/1_cover.png",
+          "source_sha256": "e490ed794142eea32ae2252a9ffdc2b05ef1bf62706699d7a775edd28e3b98a4",
+          "web": {
+            "format": "webp",
+            "path": "notes/60-屋顶漏过水吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "bba4de24ea7983315b72b887192da834fb4e25640e8fecf9b8b506178dd03a86",
+            "size": 99864
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问以前漏没漏",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/60-屋顶漏过水吗/original/2_page1.png",
+            "sha256": "8a125ae04f7747dca46cda4bbeefd1d981ee428b1ca4e789a8865b5b041a50f4",
+            "size": 1491214
+          },
+          "source": "sources/2026-12-24/屋顶漏过水吗/2_page1.png",
+          "source_sha256": "8a125ae04f7747dca46cda4bbeefd1d981ee428b1ca4e789a8865b5b041a50f4",
+          "web": {
+            "format": "webp",
+            "path": "notes/60-屋顶漏过水吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "1b914e945c4003777d970abcd081cc125215084c8d111cde6f8f0f4b20657ae1",
+            "size": 109686
+          },
+          "width": 1086
+        },
+        {
+          "alt": "追问维修时间",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/60-屋顶漏过水吗/original/3_page2.png",
+            "sha256": "57343fc3602c73ef3b434cca743fb7d95f54e386105664e3471372eca727392a",
+            "size": 1487476
+          },
+          "source": "sources/2026-12-24/屋顶漏过水吗/3_page2.png",
+          "source_sha256": "57343fc3602c73ef3b434cca743fb7d95f54e386105664e3471372eca727392a",
+          "web": {
+            "format": "webp",
+            "path": "notes/60-屋顶漏过水吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "eee8276520c13267c876d6bd0991073ebc925a886d243e113a6f3a46b453466f",
+            "size": 108458
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再看维修发票",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/60-屋顶漏过水吗/original/4_page3.png",
+            "sha256": "6b335b41b91c2ce55a746c9140865f1a2684dfa8e3579f724e48462ef90db5a4",
+            "size": 1544812
+          },
+          "source": "sources/2026-12-24/屋顶漏过水吗/4_page3.png",
+          "source_sha256": "6b335b41b91c2ce55a746c9140865f1a2684dfa8e3579f724e48462ef90db5a4",
+          "web": {
+            "format": "webp",
+            "path": "notes/60-屋顶漏过水吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "0e6cb6a172694e8bcc0ed1525330091f542f6602adbf2e2c232e0d1b480a0296",
+            "size": 122756
+          },
+          "width": 1086
+        },
+        {
+          "alt": "看房时这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/60-屋顶漏过水吗/original/5_page4.png",
+            "sha256": "0a83b8d384721c3f9c750ff1216c4e99ce0fd49370b1ae642eba5a31a7a32bdf",
+            "size": 1558493
+          },
+          "source": "sources/2026-12-24/屋顶漏过水吗/5_page4.png",
+          "source_sha256": "0a83b8d384721c3f9c750ff1216c4e99ce0fd49370b1ae642eba5a31a7a32bdf",
+          "web": {
+            "format": "webp",
+            "path": "notes/60-屋顶漏过水吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "7489d741063d20374ce5b83e67998996317c81787517e887a84a5c84a44376d7",
+            "size": 117864
+          },
+          "width": 1086
+        }
+      ],
+      "order": 60,
+      "source_note": "sources/2026-12-24/屋顶漏过水吗/屋顶漏过水吗_xhs.md",
+      "source_note_sha256": "c8b1e8c8e06b35baba26a148c21d5d83f079be77a224e55e180eb0d9ee63c8d2",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "屋顶漏过水吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "edd6ff3e5df29af82ea4e2cb956596412b9dd60ee9dc12538accab008d7e09dc",
+      "id": "61-电费怎么分",
+      "images": [
+        {
+          "alt": "电费怎么分",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/61-电费怎么分/original/1_cover.png",
+            "sha256": "85b74b0126412068b50aa335a55782e67b41af5c6a728d2e90df69335b89fa02",
+            "size": 1184819
+          },
+          "source": "sources/2026-12-24/电费怎么分/1_cover.png",
+          "source_sha256": "85b74b0126412068b50aa335a55782e67b41af5c6a728d2e90df69335b89fa02",
+          "web": {
+            "format": "webp",
+            "path": "notes/61-电费怎么分/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "95e6ce0876a55abcf2eeb2241a45208b7af52671ffead7fb453f7579e4b31d10",
+            "size": 105112
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问电费总额",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/61-电费怎么分/original/2_page1.png",
+            "sha256": "ecbca364ae5ba6be11ce8ecd4e30cb34ea2d5fbb7c2d46766c1fea9075d714ae",
+            "size": 1507186
+          },
+          "source": "sources/2026-12-24/电费怎么分/2_page1.png",
+          "source_sha256": "ecbca364ae5ba6be11ce8ecd4e30cb34ea2d5fbb7c2d46766c1fea9075d714ae",
+          "web": {
+            "format": "webp",
+            "path": "notes/61-电费怎么分/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "700fcadf31bf5b6b6a8934d583e29e2cb363d3504733ead6c47a104dfb2c95b3",
+            "size": 113220
+          },
+          "width": 1086
+        },
+        {
+          "alt": "提议两人平摊",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/61-电费怎么分/original/3_page2.png",
+            "sha256": "a3065762b65db3911f48ba6b6489a784ec461c6fa95cab64e609f4e12e999d26",
+            "size": 1175594
+          },
+          "source": "sources/2026-12-24/电费怎么分/3_page2.png",
+          "source_sha256": "a3065762b65db3911f48ba6b6489a784ec461c6fa95cab64e609f4e12e999d26",
+          "web": {
+            "format": "webp",
+            "path": "notes/61-电费怎么分/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "f0ca19d88b04af5433335479a6758f1fcffa1579614f731839e19600ed27532e",
+            "size": 99544
+          },
+          "width": 1086
+        },
+        {
+          "alt": "告诉对方转好了",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/61-电费怎么分/original/4_page3.png",
+            "sha256": "a332e7f8c23e5d4aa54e97b5495166bf46f5f8882d152a514d4b588f44f19736",
+            "size": 1222369
+          },
+          "source": "sources/2026-12-24/电费怎么分/4_page3.png",
+          "source_sha256": "a332e7f8c23e5d4aa54e97b5495166bf46f5f8882d152a514d4b588f44f19736",
+          "web": {
+            "format": "webp",
+            "path": "notes/61-电费怎么分/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "e8486159ecbed8ee28bccec4881454d2402e084edc09740612c1f870fea08f4f",
+            "size": 108970
+          },
+          "width": 1086
+        },
+        {
+          "alt": "跟室友这样算",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/61-电费怎么分/original/5_page4.png",
+            "sha256": "8c6c72e6161f5df8d20f6e4e7c06c0c9f9c2295ab5dd87f6c6fc39ffc9045493",
+            "size": 1555748
+          },
+          "source": "sources/2026-12-24/电费怎么分/5_page4.png",
+          "source_sha256": "8c6c72e6161f5df8d20f6e4e7c06c0c9f9c2295ab5dd87f6c6fc39ffc9045493",
+          "web": {
+            "format": "webp",
+            "path": "notes/61-电费怎么分/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "2b80bc24122644518f73a1de1604a50ab1b88b1476d5b5469d33f1e2b826927b",
+            "size": 124588
+          },
+          "width": 1086
+        }
+      ],
+      "order": 61,
+      "source_note": "sources/2026-12-24/电费怎么分/电费怎么分_xhs.md",
+      "source_note_sha256": "26f99d348975e4452c002d8c3a240a4f3370df9d5a91a6de20eb68511a1acf0d",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "电费怎么分，英文怎么说？"
     }
   ],
-  "output_digest": "a6606dec00cce000a2370e8bb8a6c9fa48b3637669091242b715a9d300cbaec0",
+  "output_digest": "c4024ab8d98cdda1f6e85290382b94d5605d6a5dfd06bbeaf1e730690cbbb5a4",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -7106,14 +7602,14 @@
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
     "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-24",
-    "title": "小红书英语口语｜57篇"
+    "title": "小红书英语口语｜61篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 285,
-    "notes": 57,
-    "original_bytes": 359359234,
-    "savings_percent": 93.31248463202145,
-    "webp_bytes": 24032204
+    "images": 305,
+    "notes": 61,
+    "original_bytes": 386305884,
+    "savings_percent": 93.22939176354869,
+    "webp_bytes": 26155258
   }
 }

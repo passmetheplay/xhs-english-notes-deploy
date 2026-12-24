@@ -1,0 +1,87 @@
+{
+  "title": "电费怎么分，英文怎么说？",
+  "focus": "电费怎么分",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 15,
+      "audience": 15,
+      "need_to_speak": 20,
+      "hook": 20
+    },
+    "attraction_total": 85,
+    "grade": "A",
+    "dedup": "共同账单已由一方垫付，核对各自金额和转账状态，区别于询问房租包不包水电及第 57 篇噪音沟通。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "电费怎么分",
+      "kind": "cover",
+      "texts": [
+        "电费怎么分",
+        "英文怎么说？",
+        "跟室友算清这笔账"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n电费怎么分\n英文怎么说？\n跟室友算清这笔账\nNew scene: Two roommates at a small kitchen table under a single simple pendant light. The black stick hero and one white outline roommate with short curly hair and a plain T-shirt. An electricity bill has only a lightning bolt pictogram and short straight lines. No numerals, letters or captions on objects. The hero holds up the electric bill with its bolt symbol between the two roommates and points to two matching piles of coins on the table. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问电费总额",
+      "kind": "lesson",
+      "texts": [
+        "先问电费总额",
+        "How much was the electric bill?",
+        "这次电费一共多少？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问电费总额\nHow much was the electric bill?\n这次电费一共多少？\nNew scene: Two roommates at a small kitchen table under a single simple pendant light. The black stick hero and one white outline roommate with short curly hair and a plain T-shirt. An electricity bill has only a lightning bolt pictogram and short straight lines. No numerals, letters or captions on objects. The roommate shows the bill with its lightning bolt. The hero points to the bottom line of the bill with a questioning expression, beside a calculator. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "提议两人平摊",
+      "kind": "lesson",
+      "texts": [
+        "提议两人平摊",
+        "Want to split it fifty-fifty?",
+        "咱俩一人一半吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n提议两人平摊\nWant to split it fifty-fifty?\n咱俩一人一半吗？\nNew scene: Two roommates at a small kitchen table under a single simple pendant light. The black stick hero and one white outline roommate with short curly hair and a plain T-shirt. An electricity bill has only a lightning bolt pictogram and short straight lines. No numerals, letters or captions on objects. The hero uses both hands to divide six coins into two identical stacks of three, one per person. Bill lies on the table. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "告诉对方转好了",
+      "kind": "lesson",
+      "texts": [
+        "告诉对方转好了",
+        "I just sent you my half.",
+        "我刚把我那一半转给你了。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n告诉对方转好了\nI just sent you my half.\n我刚把我那一半转给你了。\nNew scene: Two roommates at a small kitchen table under a single simple pendant light. The black stick hero and one white outline roommate with short curly hair and a plain T-shirt. An electricity bill has only a lightning bolt pictogram and short straight lines. No numerals, letters or captions on objects. The hero taps a large unlabelled transfer arrow on the phone screen, the roommate holds his phone on the other side of the table. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "跟室友这样算",
+      "kind": "dialogue",
+      "texts": [
+        "跟室友这样算",
+        "A: How much was the electric bill?",
+        "B: It was $86. I paid it.",
+        "A: Want to split it fifty-fifty?",
+        "B: Sure. That’s $43 each.",
+        "A: I just sent you my half.",
+        "B: Got it. Thanks!",
+        "问总额 → 算一半 → 确认收到"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n跟室友这样算\nA: How much was the electric bill?\nB: It was $86. I paid it.\nA: Want to split it fifty-fifty?\nB: Sure. That’s $43 each.\nA: I just sent you my half.\nB: Got it. Thanks!\n问总额 → 算一半 → 确认收到\nNew scene: Two roommates at a small kitchen table under a single simple pendant light. The black stick hero and one white outline roommate with short curly hair and a plain T-shirt. An electricity bill has only a lightning bolt pictogram and short straight lines. No numerals, letters or captions on objects. The roommate checks his phone, gives the hero a thumbs up. Short orange notification lines near the phone. Hero has a satisfied smile, the bill is laid flat on the table. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Copy all six speaker labels and lines, including punctuation, numbers and dollar signs if present. No additions."
+    }
+  ]
+}

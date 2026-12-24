@@ -1,0 +1,12 @@
+Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:
+说好谁过马路
+I’ll cross at the light.
+我到红绿灯那儿过马路。
+New scene: Daytime rideshare pickup. The black stick hero is a traveler with a small rolling suitcase and phone. A parked compact car with one white outline driver is across a quiet street. No shop or pharmacy on this page. Minimal black line art with no letters, no signage text. Focus on the hero on the sidewalk pulling his suitcase up to the edge of a zebra crossing, pointing to a traffic light with three unfilled circles. No cars moving. Use only the new setting and characters. Omit all old props. Preserve safe white margins, no cropping. Match exactly the first reference's 3:4 dimensions. Use a second line when necessary. Keep letters legible.
+
+Revision:
+Output an exact 3:4 portrait page, 1086 pixels wide and 1448 pixels high. Match the canvas and look of the FIRST reference, but use ONLY the content of the SECOND reference. Edit the SECOND image. Keep the exact same headings, text, crossing, traffic light and parked car. The traveler has EXACTLY TWO ARMS AND TWO HANDS: one hand is pulling his rolling suitcase, one hand points at the traffic light. Completely REMOVE the mobile phone and remove the extra hand by his face. The left edge of his head is just a clean black circle with no objects or hands nearby. NO PHONE in this scene. Use only black outlines for the objects. All text to appear verbatim from top to bottom:
+说好谁过马路
+I’ll cross at the light.
+我到红绿灯那儿过马路。
+No other lettering or decoration. Preserve the red, black, blue text and manga-style black stick figure on a pure white background. Center artwork with generous margins.
