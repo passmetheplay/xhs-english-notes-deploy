@@ -2,16 +2,16 @@
   "artifacts": {
     "assets/site.css": "7bb404db1c1a501b62ec5fae0eca1bd38091f0314a5a12f57b61f0b2dd0a3f25",
     "assets/site.js": "9921c6e062e9dfae952b62a678aff499880a4a0a9c26644e7c223068b3a554c3",
-    "index.html": "e8328bce027888a677dec6bfcca7c41232c685d86ca1be2a4114edacde477975",
-    "publish-history.jsonl": "b8c96ab4f2b1ec358565326df75a88263b8954be11a8ddbbb9b0980ed2381eb2",
-    "publish-report.md": "219cfc19a7d9c5e34b59783336548d571259de180613d1b82b2513d021571c0f"
+    "index.html": "e9e71fc5c81126913286db1268fa1fb9614a80c5265d494374972c0a91e46068",
+    "publish-history.jsonl": "a0d1d7ec1092a613615d3d86bc5ab96592c0dfef91ea64b873576594dbe5c91e",
+    "publish-report.md": "5abc4b298dbaa49ed3088ad691e1676050dc4df022af382dd4e2553a536f3fa7"
   },
   "changes": {
     "added": [
-      "50-饺子什么馅",
-      "51-换成燕麦奶",
-      "52-我拉肚子了",
-      "53-洗手间密码"
+      "54-我坐过站了",
+      "55-续租能不涨价吗",
+      "56-房价能谈吗",
+      "57-能小点声吗"
     ],
     "changed": [],
     "removed": [],
@@ -64,10 +64,14 @@
       "46-酱汁分开放",
       "47-换根粗吸管",
       "48-你在排队吗",
-      "49-洗手液没了"
+      "49-洗手液没了",
+      "50-饺子什么馅",
+      "51-换成燕麦奶",
+      "52-我拉肚子了",
+      "53-洗手间密码"
     ]
   },
-  "generated_at": "2026-12-24T00:03:50Z",
+  "generated_at": "2026-12-24T11:12:15Z",
   "generated_files": [
     "assets/site.css",
     "assets/site.js",
@@ -602,6 +606,46 @@
     "notes/53-洗手间密码/web/3_page2.webp",
     "notes/53-洗手间密码/web/4_page3.webp",
     "notes/53-洗手间密码/web/5_page4.webp",
+    "notes/54-我坐过站了/original/1_cover.png",
+    "notes/54-我坐过站了/original/2_page1.png",
+    "notes/54-我坐过站了/original/3_page2.png",
+    "notes/54-我坐过站了/original/4_page3.png",
+    "notes/54-我坐过站了/original/5_page4.png",
+    "notes/54-我坐过站了/web/1_cover.webp",
+    "notes/54-我坐过站了/web/2_page1.webp",
+    "notes/54-我坐过站了/web/3_page2.webp",
+    "notes/54-我坐过站了/web/4_page3.webp",
+    "notes/54-我坐过站了/web/5_page4.webp",
+    "notes/55-续租能不涨价吗/original/1_cover.png",
+    "notes/55-续租能不涨价吗/original/2_page1.png",
+    "notes/55-续租能不涨价吗/original/3_page2.png",
+    "notes/55-续租能不涨价吗/original/4_page3.png",
+    "notes/55-续租能不涨价吗/original/5_page4.png",
+    "notes/55-续租能不涨价吗/web/1_cover.webp",
+    "notes/55-续租能不涨价吗/web/2_page1.webp",
+    "notes/55-续租能不涨价吗/web/3_page2.webp",
+    "notes/55-续租能不涨价吗/web/4_page3.webp",
+    "notes/55-续租能不涨价吗/web/5_page4.webp",
+    "notes/56-房价能谈吗/original/1_cover.png",
+    "notes/56-房价能谈吗/original/2_page1.png",
+    "notes/56-房价能谈吗/original/3_page2.png",
+    "notes/56-房价能谈吗/original/4_page3.png",
+    "notes/56-房价能谈吗/original/5_page4.png",
+    "notes/56-房价能谈吗/web/1_cover.webp",
+    "notes/56-房价能谈吗/web/2_page1.webp",
+    "notes/56-房价能谈吗/web/3_page2.webp",
+    "notes/56-房价能谈吗/web/4_page3.webp",
+    "notes/56-房价能谈吗/web/5_page4.webp",
+    "notes/57-能小点声吗/original/1_cover.png",
+    "notes/57-能小点声吗/original/2_page1.png",
+    "notes/57-能小点声吗/original/3_page2.png",
+    "notes/57-能小点声吗/original/4_page3.png",
+    "notes/57-能小点声吗/original/5_page4.png",
+    "notes/57-能小点声吗/web/1_cover.webp",
+    "notes/57-能小点声吗/web/2_page1.webp",
+    "notes/57-能小点声吗/web/3_page2.webp",
+    "notes/57-能小点声吗/web/4_page3.webp",
+    "notes/57-能小点声吗/web/5_page4.webp",
     "publish-history.jsonl",
     "publish-manifest.json",
     "publish-report.md"
@@ -6597,9 +6641,461 @@
       "status": "未发布",
       "style": "白底小黑手绘，红黑蓝橙。",
       "title": "洗手间密码，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "573bbf6ec340bf1519734e5e5e9a7b7869485fb880c068bd1af6af48cc80bb0d",
+      "id": "54-我坐过站了",
+      "images": [
+        {
+          "alt": "我坐过站了",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/54-我坐过站了/original/1_cover.png",
+            "sha256": "7281254d7613c88ebd4b30cd6cfab7c40c49f049a1efa70182111c6e5ded0fc4",
+            "size": 1381883
+          },
+          "source": "sources/2026-12-24/我坐过站了/1_cover.png",
+          "source_sha256": "7281254d7613c88ebd4b30cd6cfab7c40c49f049a1efa70182111c6e5ded0fc4",
+          "web": {
+            "format": "webp",
+            "path": "notes/54-我坐过站了/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "db3369f56f3ecfde6728ffe932ddff7b7f5408f3e25ff8b82530994931bbfbee",
+            "size": 96720
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说坐过站了",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/54-我坐过站了/original/2_page1.png",
+            "sha256": "b204f68bd941a1cd6a21156685dda0b247894d3d2094c808dfc245e50c11b3ce",
+            "size": 1141668
+          },
+          "source": "sources/2026-12-24/我坐过站了/2_page1.png",
+          "source_sha256": "b204f68bd941a1cd6a21156685dda0b247894d3d2094c808dfc245e50c11b3ce",
+          "web": {
+            "format": "webp",
+            "path": "notes/54-我坐过站了/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "b6572b1bf2b850f83f78b25ecd7e48771885ba891765342ff6e2ecd022f1aa06",
+            "size": 86974
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再问怎么回去",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/54-我坐过站了/original/3_page2.png",
+            "sha256": "c5506b8d28c2262ac8fd2f53efc2f079ae14ad6629c9c4df5e07dca6c6511ca1",
+            "size": 1393662
+          },
+          "source": "sources/2026-12-24/我坐过站了/3_page2.png",
+          "source_sha256": "c5506b8d28c2262ac8fd2f53efc2f079ae14ad6629c9c4df5e07dca6c6511ca1",
+          "web": {
+            "format": "webp",
+            "path": "notes/54-我坐过站了/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "b5b4bf88d6fc559243dcd61cd57390116072a765695ec2f53548c860c01b43da",
+            "size": 100336
+          },
+          "width": 1086
+        },
+        {
+          "alt": "确认要不要换站台",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/54-我坐过站了/original/4_page3.png",
+            "sha256": "d3388fc89564fafd808c462204b5a7c6c11ac57c170c0d30653027481f107046",
+            "size": 1449009
+          },
+          "source": "sources/2026-12-24/我坐过站了/4_page3.png",
+          "source_sha256": "d3388fc89564fafd808c462204b5a7c6c11ac57c170c0d30653027481f107046",
+          "web": {
+            "format": "webp",
+            "path": "notes/54-我坐过站了/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "035d5adc6e9a327e0ecd18474d7fed7c8ce533d5b62355866688e22eab900a82",
+            "size": 103098
+          },
+          "width": 1086
+        },
+        {
+          "alt": "地铁上这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/54-我坐过站了/original/5_page4.png",
+            "sha256": "3ae0bf95bb115bfcac87c64fc54703c183eb27a5fee0cf94a632f4a48654b42b",
+            "size": 1510621
+          },
+          "source": "sources/2026-12-24/我坐过站了/5_page4.png",
+          "source_sha256": "3ae0bf95bb115bfcac87c64fc54703c183eb27a5fee0cf94a632f4a48654b42b",
+          "web": {
+            "format": "webp",
+            "path": "notes/54-我坐过站了/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "ce63e2199c4300041d760ff256565d0af647058bf43e1d3ff0525c51db0544c3",
+            "size": 116386
+          },
+          "width": 1086
+        }
+      ],
+      "order": 54,
+      "source_note": "sources/2026-12-24/我坐过站了/我坐过站了_xhs.md",
+      "source_note_sha256": "58a0e2272b9613de1f0f98c01ceb3ff5027ad4394cc9afe44fab4cd0a3e1d14a",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "我坐过站了，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "5c7e79757c658b3dc8b8cd691fbb48e93f3375e9f1738aeb31b55ff54ed8241a",
+      "id": "55-续租能不涨价吗",
+      "images": [
+        {
+          "alt": "续租能不涨价吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/55-续租能不涨价吗/original/1_cover.png",
+            "sha256": "e4c107b0d0ef920427f52079e6488c97c95908dd67cb2a5e3d8eb968ac25a60b",
+            "size": 1493860
+          },
+          "source": "sources/2026-12-24/续租能不涨价吗/1_cover.png",
+          "source_sha256": "e4c107b0d0ef920427f52079e6488c97c95908dd67cb2a5e3d8eb968ac25a60b",
+          "web": {
+            "format": "webp",
+            "path": "notes/55-续租能不涨价吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "f25e44d66420289c81c72e0cea461317ac14b95d164006238a0f285194653c82",
+            "size": 115208
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先说想续租",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/55-续租能不涨价吗/original/2_page1.png",
+            "sha256": "5ad07b9da82f359d33bff8a67f3f29675b7a2056a0d9ee62311e9a2d9ca6e42b",
+            "size": 1476783
+          },
+          "source": "sources/2026-12-24/续租能不涨价吗/2_page1.png",
+          "source_sha256": "5ad07b9da82f359d33bff8a67f3f29675b7a2056a0d9ee62311e9a2d9ca6e42b",
+          "web": {
+            "format": "webp",
+            "path": "notes/55-续租能不涨价吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "1c88aa08bc53384132dd7ee0af655c23862605726695078cac5e13a5eefb487f",
+            "size": 107788
+          },
+          "width": 1086
+        },
+        {
+          "alt": "问能否维持原价",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/55-续租能不涨价吗/original/3_page2.png",
+            "sha256": "6799a7bfb17584262b267c1787e7ee11beb23b86a008859bb5367c1ec2f036e2",
+            "size": 1500098
+          },
+          "source": "sources/2026-12-24/续租能不涨价吗/3_page2.png",
+          "source_sha256": "6799a7bfb17584262b267c1787e7ee11beb23b86a008859bb5367c1ec2f036e2",
+          "web": {
+            "format": "webp",
+            "path": "notes/55-续租能不涨价吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "edfb89ac6a003fb0eb82c5f57c634085e5ee81503562d0cbd39909bcfc852807",
+            "size": 115542
+          },
+          "width": 1086
+        },
+        {
+          "alt": "提出再签一年",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/55-续租能不涨价吗/original/4_page3.png",
+            "sha256": "c6b68f2334071546994485b66467c5d8c748cdc5cb33a0471c7062076e47e000",
+            "size": 1459358
+          },
+          "source": "sources/2026-12-24/续租能不涨价吗/4_page3.png",
+          "source_sha256": "c6b68f2334071546994485b66467c5d8c748cdc5cb33a0471c7062076e47e000",
+          "web": {
+            "format": "webp",
+            "path": "notes/55-续租能不涨价吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "86a754cdaa3e65f8bb592322c1460420079fff93ee9dfa2d92c6e1f9c6794c9c",
+            "size": 106206
+          },
+          "width": 1086
+        },
+        {
+          "alt": "涨租时这样谈",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/55-续租能不涨价吗/original/5_page4.png",
+            "sha256": "c74d5199377a5053106b43ebbfb6ebdbe5b06ea54808f59ff794c76d1efd2cf8",
+            "size": 1629536
+          },
+          "source": "sources/2026-12-24/续租能不涨价吗/5_page4.png",
+          "source_sha256": "c74d5199377a5053106b43ebbfb6ebdbe5b06ea54808f59ff794c76d1efd2cf8",
+          "web": {
+            "format": "webp",
+            "path": "notes/55-续租能不涨价吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "300336d002bccb29975431edb6ffae08bb09dca3e405cb8ab41504c332241fb5",
+            "size": 139408
+          },
+          "width": 1086
+        }
+      ],
+      "order": 55,
+      "source_note": "sources/2026-12-24/续租能不涨价吗/续租能不涨价吗_xhs.md",
+      "source_note_sha256": "86ea12bc4b6ecdd72b44a7bb31efca848b5648adb6a08f1c768ff529537b9a19",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "续租能不涨价吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "05f07f1be1d19359a86a16774805049a8c5ca28b64fbda612465246faeeac386",
+      "id": "56-房价能谈吗",
+      "images": [
+        {
+          "alt": "房价能谈吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/56-房价能谈吗/original/1_cover.png",
+            "sha256": "63e3824af6bce0947424585725c012c2a08970ecd3d7e4894be9c07387e9ad61",
+            "size": 1451161
+          },
+          "source": "sources/2026-12-24/房价能谈吗/1_cover.png",
+          "source_sha256": "63e3824af6bce0947424585725c012c2a08970ecd3d7e4894be9c07387e9ad61",
+          "web": {
+            "format": "webp",
+            "path": "notes/56-房价能谈吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "cfa3eeeebbfaadbeac29ac39f4e2611e6cefcf2cc3d2efbb728769b80e96ed48",
+            "size": 99034
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先问能不能谈",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/56-房价能谈吗/original/2_page1.png",
+            "sha256": "a1eefe34cf7f5ef3a980b2ffc2cf9f1a7f987b113a16a0cd8f642ec49f1e5eb4",
+            "size": 1458042
+          },
+          "source": "sources/2026-12-24/房价能谈吗/2_page1.png",
+          "source_sha256": "a1eefe34cf7f5ef3a980b2ffc2cf9f1a7f987b113a16a0cd8f642ec49f1e5eb4",
+          "web": {
+            "format": "webp",
+            "path": "notes/56-房价能谈吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "f4f0bfa655ea3cef9085c7539d7659948a5a1407a1549bdd3d89b581de486eed",
+            "size": 103466
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说明超出预算",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/56-房价能谈吗/original/3_page2.png",
+            "sha256": "e479bd305f45a85c3260a1f7dad90cee5938275468303a0ce98c01f68d49c5df",
+            "size": 1195124
+          },
+          "source": "sources/2026-12-24/房价能谈吗/3_page2.png",
+          "source_sha256": "e479bd305f45a85c3260a1f7dad90cee5938275468303a0ce98c01f68d49c5df",
+          "web": {
+            "format": "webp",
+            "path": "notes/56-房价能谈吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "7d0e15ede19ad308aaaa3161799551138f23d41cee79b5907bcb05eafa4651a7",
+            "size": 101076
+          },
+          "width": 1086
+        },
+        {
+          "alt": "试探卖家意愿",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/56-房价能谈吗/original/4_page3.png",
+            "sha256": "31e5de229af025eff35462bdd12a7493657e07bb9f779e0501d5b6dc1c2c07b5",
+            "size": 1497179
+          },
+          "source": "sources/2026-12-24/房价能谈吗/4_page3.png",
+          "source_sha256": "31e5de229af025eff35462bdd12a7493657e07bb9f779e0501d5b6dc1c2c07b5",
+          "web": {
+            "format": "webp",
+            "path": "notes/56-房价能谈吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "4d1f960feefbfa60d64b288fe624426df78723f6bb451411ee208f5aa354dbd7",
+            "size": 113006
+          },
+          "width": 1086
+        },
+        {
+          "alt": "看完房这样问",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/56-房价能谈吗/original/5_page4.png",
+            "sha256": "7289e333aa08ab7a4b52dd9489dfe624c1284d5d0fe7f90fd76e4daf901ccb94",
+            "size": 1606124
+          },
+          "source": "sources/2026-12-24/房价能谈吗/5_page4.png",
+          "source_sha256": "7289e333aa08ab7a4b52dd9489dfe624c1284d5d0fe7f90fd76e4daf901ccb94",
+          "web": {
+            "format": "webp",
+            "path": "notes/56-房价能谈吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "7386c5f0fbd05cb4f32f5dd5b3a1e1e2ba5f1257cfd2fa881694524d662c93e3",
+            "size": 128258
+          },
+          "width": 1086
+        }
+      ],
+      "order": 56,
+      "source_note": "sources/2026-12-24/房价能谈吗/房价能谈吗_xhs.md",
+      "source_note_sha256": "59a2dd1ae1180fb4034833af9219ecfae6c4980ede4e8cd287e4206df1c96242",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "房价能谈吗，英文怎么说？"
+    },
+    {
+      "account": "小妙英语",
+      "fingerprint": "56a7a0bf193fbe7671874f2d58935b9db9e6b14d32da2e25ae8c558895581c68",
+      "id": "57-能小点声吗",
+      "images": [
+        {
+          "alt": "能小点声吗",
+          "filename": "1_cover.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/57-能小点声吗/original/1_cover.png",
+            "sha256": "a7174a0b9bc728e5bcf86d053a6353260ab7a32f0450959661ceff540ac1d902",
+            "size": 1149034
+          },
+          "source": "sources/2026-12-24/能小点声吗/1_cover.png",
+          "source_sha256": "a7174a0b9bc728e5bcf86d053a6353260ab7a32f0450959661ceff540ac1d902",
+          "web": {
+            "format": "webp",
+            "path": "notes/57-能小点声吗/web/1_cover.webp",
+            "quality": 82,
+            "sha256": "8f4c9902b41c415a60afb3dc843f4e8a3c5d4ec689a520ec4edaf83ad78db107",
+            "size": 95696
+          },
+          "width": 1086
+        },
+        {
+          "alt": "先请室友调小声",
+          "filename": "2_page1.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/57-能小点声吗/original/2_page1.png",
+            "sha256": "7b4ac70c2fe0ae1ac165aeb642725d7125dbfbe405f328ebd55f753439fd57f5",
+            "size": 1176273
+          },
+          "source": "sources/2026-12-24/能小点声吗/2_page1.png",
+          "source_sha256": "7b4ac70c2fe0ae1ac165aeb642725d7125dbfbe405f328ebd55f753439fd57f5",
+          "web": {
+            "format": "webp",
+            "path": "notes/57-能小点声吗/web/2_page1.webp",
+            "quality": 82,
+            "sha256": "1cec07c5c8241870809a77f833a7444e9e04cfe60081ed90375195152d3a5671",
+            "size": 98578
+          },
+          "width": 1086
+        },
+        {
+          "alt": "说明明早要早起",
+          "filename": "3_page2.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/57-能小点声吗/original/3_page2.png",
+            "sha256": "1ddedb84ae2e487d4e0a296039584d32063b82eddf643e8dcc947e9b20716760",
+            "size": 1439007
+          },
+          "source": "sources/2026-12-24/能小点声吗/3_page2.png",
+          "source_sha256": "1ddedb84ae2e487d4e0a296039584d32063b82eddf643e8dcc947e9b20716760",
+          "web": {
+            "format": "webp",
+            "path": "notes/57-能小点声吗/web/3_page2.webp",
+            "quality": 82,
+            "sha256": "83f1abb2b0672626e295b01236aa98a6aa56fad001f1a87e043e6b7adfa84356",
+            "size": 103328
+          },
+          "width": 1086
+        },
+        {
+          "alt": "再问能否戴耳机",
+          "filename": "4_page3.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/57-能小点声吗/original/4_page3.png",
+            "sha256": "bcbb2b86457dfcff99fdb4adb9a559254ff4f4a962ccfd6a0aa75ee76fb86cbf",
+            "size": 1453886
+          },
+          "source": "sources/2026-12-24/能小点声吗/4_page3.png",
+          "source_sha256": "bcbb2b86457dfcff99fdb4adb9a559254ff4f4a962ccfd6a0aa75ee76fb86cbf",
+          "web": {
+            "format": "webp",
+            "path": "notes/57-能小点声吗/web/4_page3.webp",
+            "quality": 82,
+            "sha256": "8beeaad12486bd1ba1954566fddfe5011e2411ad3e17b59cffb207cc9be8a920",
+            "size": 107272
+          },
+          "width": 1086
+        },
+        {
+          "alt": "跟室友这样说",
+          "filename": "5_page4.png",
+          "height": 1448,
+          "original": {
+            "path": "notes/57-能小点声吗/original/5_page4.png",
+            "sha256": "53b4afdaec0215688cbd73bfb5bf9e7b0c87d96ae61c9bb91d409d2cbc9cfc46",
+            "size": 1519620
+          },
+          "source": "sources/2026-12-24/能小点声吗/5_page4.png",
+          "source_sha256": "53b4afdaec0215688cbd73bfb5bf9e7b0c87d96ae61c9bb91d409d2cbc9cfc46",
+          "web": {
+            "format": "webp",
+            "path": "notes/57-能小点声吗/web/5_page4.webp",
+            "quality": 82,
+            "sha256": "b58678dbaf4852eeab181fedb78c3fb9ce2ddf9bb814684abd62a0e1699e6421",
+            "size": 116966
+          },
+          "width": 1086
+        }
+      ],
+      "order": 57,
+      "source_note": "sources/2026-12-24/能小点声吗/能小点声吗_xhs.md",
+      "source_note_sha256": "37f6c733a1a704a1fce421836d8943618a5042da59b1f2dca68c13f461599e15",
+      "status": "未发布",
+      "style": "白底小黑手绘，红黑蓝橙。",
+      "title": "能小点声吗，英文怎么说？"
     }
   ],
-  "output_digest": "a4679ef14c0b06e1b6a1c7b1664f17cb744eebed6f16aa1f9ea52256def592c1",
+  "output_digest": "a6606dec00cce000a2370e8bb8a6c9fa48b3637669091242b715a9d300cbaec0",
   "schema_version": 1,
   "site": {
     "accent": "#c44536",
@@ -6610,14 +7106,14 @@
     "pages_url": "https://passmetheplay.github.io/xhs-english-notes-deploy/",
     "repository_url": "https://github.com/passmetheplay/xhs-english-notes-deploy",
     "subtitle": "小黑人场景英语 · 新增4篇 · 2026-12-24",
-    "title": "小红书英语口语｜53篇"
+    "title": "小红书英语口语｜57篇"
   },
   "source_root_hint": "sources",
   "totals": {
-    "images": 265,
-    "notes": 53,
-    "original_bytes": 330977306,
-    "savings_percent": 93.38992202685945,
-    "webp_bytes": 21877858
+    "images": 285,
+    "notes": 57,
+    "original_bytes": 359359234,
+    "savings_percent": 93.31248463202145,
+    "webp_bytes": 24032204
   }
 }

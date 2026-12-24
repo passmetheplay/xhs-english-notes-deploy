@@ -1,0 +1,87 @@
+{
+  "title": "续租能不涨价吗，英文怎么说？",
+  "focus": "续租能不涨价吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 15,
+      "stakes": 20,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 90,
+    "grade": "S",
+    "dedup": "从续租涨价候选延伸到按月核实涨幅，与租金缴纳时间、房屋报修区分。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "续租能不涨价吗",
+      "kind": "cover",
+      "texts": [
+        "续租能不涨价吗",
+        "英文怎么说？",
+        "跟房东谈租金"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n续租能不涨价吗\n英文怎么说？\n跟房东谈租金\nNew scene: Two people seated across a small table inside a rented apartment, with a modest window and a small plant. A friendly white-outline landlord wearing round glasses. The solid black-headed stick hero is the tenant. A lease sheet with a few short horizontal ink lines, a pen and one simple key on the table. No readable words, numbers, symbols on the drawing. No bathroom or cafe. Tenant points to the current lease on the table with a questioning open palm. Landlord holds a new sheet and gestures upward. A small rising orange arrow above the new sheet indicates an increase. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先说想续租",
+      "kind": "lesson",
+      "texts": [
+        "先说想续租",
+        "I'd like to renew my lease.",
+        "我想续租。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先说想续租\nI'd like to renew my lease.\n我想续租。\nNew scene: Two people seated across a small table inside a rented apartment, with a modest window and a small plant. A friendly white-outline landlord wearing round glasses. The solid black-headed stick hero is the tenant. A lease sheet with a few short horizontal ink lines, a pen and one simple key on the table. No readable words, numbers, symbols on the drawing. No bathroom or cafe. Tenant holds up a familiar house key and points to the lease, leaning forward to ask the bespectacled landlord about renewing. The landlord listens. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "问能否维持原价",
+      "kind": "lesson",
+      "texts": [
+        "问能否维持原价",
+        "Could we keep the rent the same?",
+        "房租能保持不变吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n问能否维持原价\nCould we keep the rent the same?\n房租能保持不变吗？\nNew scene: Two people seated across a small table inside a rented apartment, with a modest window and a small plant. A friendly white-outline landlord wearing round glasses. The solid black-headed stick hero is the tenant. A lease sheet with a few short horizontal ink lines, a pen and one simple key on the table. No readable words, numbers, symbols on the drawing. No bathroom or cafe. Tenant holds his palm perfectly flat horizontally above the table, indicating keep the rent steady. The landlord looks at him, listening. Tiny orange horizontal ticks by the flat hand. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "提出再签一年",
+      "kind": "lesson",
+      "texts": [
+        "提出再签一年",
+        "I can sign for another year.",
+        "我可以再签一年。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n提出再签一年\nI can sign for another year.\n我可以再签一年。\nNew scene: Two people seated across a small table inside a rented apartment, with a modest window and a small plant. A friendly white-outline landlord wearing round glasses. The solid black-headed stick hero is the tenant. A lease sheet with a few short horizontal ink lines, a pen and one simple key on the table. No readable words, numbers, symbols on the drawing. No bathroom or cafe. Tenant shows the landlord a small calendar with twelve tiny blank squares laid out in three rows of four and points to the lease with a pen, offering one more year. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "涨租时这样谈",
+      "kind": "dialogue",
+      "texts": [
+        "涨租时这样谈",
+        "A: I'd like to renew my lease.",
+        "B: Rent's going up by $100.",
+        "A: Could we keep it the same?",
+        "B: Just $50 more if you sign for a year.",
+        "A: So, $50 more a month?",
+        "B: Yes, for the next year.",
+        "说想续租 → 谈涨幅 → 核对金额"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n涨租时这样谈\nA: I'd like to renew my lease.\nB: Rent's going up by $100.\nA: Could we keep it the same?\nB: Just $50 more if you sign for a year.\nA: So, $50 more a month?\nB: Yes, for the next year.\n说想续租 → 谈涨幅 → 核对金额\nNew scene: Two people seated across a small table inside a rented apartment, with a modest window and a small plant. A friendly white-outline landlord wearing round glasses. The solid black-headed stick hero is the tenant. A lease sheet with a few short horizontal ink lines, a pen and one simple key on the table. No readable words, numbers, symbols on the drawing. No bathroom or cafe. The two are reviewing the new rent together. The landlord points to one line on the lease. The tenant double-checks a small calculator with blank buttons, looking up for confirmation. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping. Copy all letters, speaker labels, currency symbols and numbers exactly as supplied."
+    }
+  ]
+}

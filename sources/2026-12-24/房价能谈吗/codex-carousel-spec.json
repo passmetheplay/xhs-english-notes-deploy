@@ -1,0 +1,87 @@
+{
+  "title": "房价能谈吗，英文怎么说？",
+  "focus": "房价能谈吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 10,
+      "stakes": 20,
+      "audience": 15,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 80,
+    "grade": "A",
+    "dedup": "二手房看房后询问议价空间和卖家反馈，区别于预约看房和续租调整。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "房价能谈吗",
+      "kind": "cover",
+      "texts": [
+        "房价能谈吗",
+        "英文怎么说？",
+        "买房先问中介"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n房价能谈吗\n英文怎么说？\n买房先问中介\nNew scene: Outside a small detached house with a pitched roof, door and simple windows. The solid black round-headed stick hero is a buyer. A white-outline real estate agent with a short bob haircut, neat blazer and a clipboard holding a simple drawing of this house. No legible text, letters, numbers or words on objects. No office counter or apartment table. Buyer points at a large outlined blank price tag hanging from the house-shaped listing on agent's clipboard. A short downward orange arrow suggests a lower price. Seller is not present. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先问能不能谈",
+      "kind": "lesson",
+      "texts": [
+        "先问能不能谈",
+        "Is the price negotiable?",
+        "房价能谈吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先问能不能谈\nIs the price negotiable?\n房价能谈吗？\nNew scene: Outside a small detached house with a pitched roof, door and simple windows. The solid black round-headed stick hero is a buyer. A white-outline real estate agent with a short bob haircut, neat blazer and a clipboard holding a simple drawing of this house. No legible text, letters, numbers or words on objects. No office counter or apartment table. The interested buyer gestures inquisitively at the house listing in the real estate agent's hands. Agent turns the page toward the buyer. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "说明超出预算",
+      "kind": "lesson",
+      "texts": [
+        "说明超出预算",
+        "It's a bit over my budget.",
+        "这有点超出我的预算了。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n说明超出预算\nIt's a bit over my budget.\n这有点超出我的预算了。\nNew scene: Outside a small detached house with a pitched roof, door and simple windows. The solid black round-headed stick hero is a buyer. A white-outline real estate agent with a short bob haircut, neat blazer and a clipboard holding a simple drawing of this house. No legible text, letters, numbers or words on objects. No office counter or apartment table. Buyer looks inside a small open wallet, then up at the house with concerned eyebrows. Agent listens. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "试探卖家意愿",
+      "kind": "lesson",
+      "texts": [
+        "试探卖家意愿",
+        "Would the seller take less?",
+        "卖家愿意降点价吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n试探卖家意愿\nWould the seller take less?\n卖家愿意降点价吗？\nNew scene: Outside a small detached house with a pitched roof, door and simple windows. The solid black round-headed stick hero is a buyer. A white-outline real estate agent with a short bob haircut, neat blazer and a clipboard holding a simple drawing of this house. No legible text, letters, numbers or words on objects. No office counter or apartment table. Buyer lowers an open flat hand beside a large plain hanging price tag as if proposing a lower price. Agent considers it. Orange ticks at lowered hand. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "看完房这样问",
+      "kind": "dialogue",
+      "texts": [
+        "看完房这样问",
+        "A: Is the price negotiable?",
+        "B: What did you have in mind?",
+        "A: Would they take $10,000 less?",
+        "B: I can ask the seller.",
+        "A: Could you let me know today?",
+        "B: Sure. I'll call you tonight.",
+        "问能否议价 → 报差额 → 约回复"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n看完房这样问\nA: Is the price negotiable?\nB: What did you have in mind?\nA: Would they take $10,000 less?\nB: I can ask the seller.\nA: Could you let me know today?\nB: Sure. I'll call you tonight.\n问能否议价 → 报差额 → 约回复\nNew scene: Outside a small detached house with a pitched roof, door and simple windows. The solid black round-headed stick hero is a buyer. A white-outline real estate agent with a short bob haircut, neat blazer and a clipboard holding a simple drawing of this house. No legible text, letters, numbers or words on objects. No office counter or apartment table. Agent holding a phone to her ear by the front walk of the house, nodding to the buyer who points at a wristwatch to confirm the time for a call. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping. Copy all letters, speaker labels, currency symbols and numbers exactly as supplied."
+    }
+  ]
+}

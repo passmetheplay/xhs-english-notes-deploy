@@ -1,0 +1,87 @@
+{
+  "title": "能小点声吗，英文怎么说？",
+  "focus": "能小点声吗",
+  "account": "小妙英语",
+  "visual_style": "xiaohei",
+  "canvas": [
+    1086,
+    1448
+  ],
+  "source": "原创情景英语",
+  "topic_audit": {
+    "mode": "问题场景",
+    "admission_total": 10,
+    "attraction": {
+      "frequency": 20,
+      "stakes": 15,
+      "audience": 20,
+      "need_to_speak": 20,
+      "hook": 15
+    },
+    "attraction_total": 90,
+    "grade": "S",
+    "dedup": "合租夜间外放，在第一次调小声音后继续协商耳机，区别于普通提醒。"
+  },
+  "pages": [
+    {
+      "filename": "1_cover.png",
+      "page_title": "能小点声吗",
+      "kind": "cover",
+      "texts": [
+        "能小点声吗",
+        "英文怎么说？",
+        "室友半夜还在外放"
+      ],
+      "prompt": "Use reference page for lettering, composition and character only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it a large black question and a shorter blue Chinese hint. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n能小点声吗\n英文怎么说？\n室友半夜还在外放\nNew scene: A shared living room late at night. One white outline roommate in a T-shirt sits on a small sofa watching a tablet with a triangle play icon. The black round-headed stick hero is sleepy, standing by a bedroom doorway. A small window with a crescent moon indicates nighttime. Black and white, no dark background, no words on props, no music notes, no cafe or public toilet. The hero hugs a pillow against one side while gesturing gently downwards to the roommate. Three small orange sound strokes from the tablet make the problem clear. A pair of over-ear headphones lies unused on the sofa. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "2_page1.png",
+      "page_title": "先请室友调小声",
+      "kind": "lesson",
+      "texts": [
+        "先请室友调小声",
+        "Could you turn it down a bit?",
+        "能把音量调小一点吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n先请室友调小声\nCould you turn it down a bit?\n能把音量调小一点吗？\nNew scene: A shared living room late at night. One white outline roommate in a T-shirt sits on a small sofa watching a tablet with a triangle play icon. The black round-headed stick hero is sleepy, standing by a bedroom doorway. A small window with a crescent moon indicates nighttime. Black and white, no dark background, no words on props, no music notes, no cafe or public toilet. Sleepy hero holds his palm down asking for lower volume, as roommate reaches for the edge of the tablet to turn it down. Two tiny orange sound strokes. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "3_page2.png",
+      "page_title": "说明明早要早起",
+      "kind": "lesson",
+      "texts": [
+        "说明明早要早起",
+        "I have to get up early tomorrow.",
+        "我明天得早起。"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n说明明早要早起\nI have to get up early tomorrow.\n我明天得早起。\nNew scene: A shared living room late at night. One white outline roommate in a T-shirt sits on a small sofa watching a tablet with a triangle play icon. The black round-headed stick hero is sleepy, standing by a bedroom doorway. A small window with a crescent moon indicates nighttime. Black and white, no dark background, no words on props, no music notes, no cafe or public toilet. Sleepy hero holds up a round alarm clock showing six o'clock, minute hand straight up and hour hand straight down, with simple ticks but no numerals. The roommate looks up sympathetically. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "4_page3.png",
+      "page_title": "再问能否戴耳机",
+      "kind": "lesson",
+      "texts": [
+        "再问能否戴耳机",
+        "Could you use headphones?",
+        "你能戴耳机吗？"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n再问能否戴耳机\nCould you use headphones?\n你能戴耳机吗？\nNew scene: A shared living room late at night. One white outline roommate in a T-shirt sits on a small sofa watching a tablet with a triangle play icon. The black round-headed stick hero is sleepy, standing by a bedroom doorway. A small window with a crescent moon indicates nighttime. Black and white, no dark background, no words on props, no music notes, no cafe or public toilet. Hero offers a pair of large over-ear headphones with a curved headband and two earmuffs to the roommate on the sofa. Orange ticks draw attention to headphones. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping."
+    },
+    {
+      "filename": "5_page4.png",
+      "page_title": "跟室友这样说",
+      "kind": "dialogue",
+      "texts": [
+        "跟室友这样说",
+        "A: Could you turn it down a bit?",
+        "B: Sure. Is that better?",
+        "A: I can still hear it.",
+        "B: Want me to use headphones?",
+        "A: Please. I get up at six.",
+        "B: No problem.",
+        "调小音量 → 还听得见 → 戴耳机"
+      ],
+      "prompt": "Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below, exactly six black dialogue lines, left aligned with speaker labels and punctuation preserved. Then one blue centered takeaway line with arrow(s). Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:\n跟室友这样说\nA: Could you turn it down a bit?\nB: Sure. Is that better?\nA: I can still hear it.\nB: Want me to use headphones?\nA: Please. I get up at six.\nB: No problem.\n调小音量 → 还听得见 → 戴耳机\nNew scene: A shared living room late at night. One white outline roommate in a T-shirt sits on a small sofa watching a tablet with a triangle play icon. The black round-headed stick hero is sleepy, standing by a bedroom doorway. A small window with a crescent moon indicates nighttime. Black and white, no dark background, no words on props, no music notes, no cafe or public toilet. The roommate now wears the headphones over both ears while watching the tablet on the sofa. No sound lines. Hero holds a pillow and waves his thanks in the bedroom doorway. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping. Copy all letters, speaker labels, currency symbols and numbers exactly as supplied."
+    }
+  ]
+}

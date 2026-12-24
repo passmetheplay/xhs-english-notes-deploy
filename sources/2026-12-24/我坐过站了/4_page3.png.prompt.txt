@@ -1,0 +1,12 @@
+Use reference 1 for layout and lettering, reference 2 for continuity of the hero, scene and props only. Create one finished independent 1086×1448 PNG, 3:4 portrait Chinese English-learning carousel. Pure white background. Bold rounded handwritten lettering exactly like the template. Single black-headed hero with a solid round black head, two white oval eyes with pupils, two curved brows, thin stick body and limbs, oval feet. Keep generous margins and no frames, badges, watermark, page numbers, or extra text. Replace ALL previous words and drawing. Simplified Chinese. Big red centered heading on top. Below it large bold black English (two balanced lines if necessary), then a vivid blue Chinese translation. Preserve apostrophes and punctuation. Simple bold black line drawing in the lower area with tiny orange gesture marks only. No text on objects. Print ONLY the following words, verbatim:
+确认要不要换站台
+Do I need to switch platforms?
+我需要换站台吗？
+New scene: Inside a subway train. A passenger drawn in simple black outlines with a white round head and a small backpack talks with the black stick hero. A pair of sliding subway doors with windows and overhead hand straps. Keep all surroundings spare and minimal. No signage, no text or numerals on any props. No shop or restroom elements. A new view on a subway platform. Between the two people show a simple tiny outline sketch of two opposing platforms connected by stairs over the tracks. The hero points to the other platform. No words or arrows on drawing. Use only the new setting and characters, no visual details from the previous topic. Keep all words entirely inside the page with white margins, no cropping.
+
+Revision:
+Output an exact 3:4 portrait page, 1086 pixels wide and 1448 pixels high. Match the canvas and look of the FIRST reference, but use ONLY the content of the SECOND reference. Recompose the SECOND page slightly wider, keep the same two passengers talking about switching platforms, both safely on the same platform, with a simple small illustration of two platforms connected by a pedestrian footbridge behind them. Match the FIRST reference 3:4 propor­tions precisely. All text to appear verbatim from top to bottom:
+确认要不要换站台
+Do I need to switch platforms?
+我需要换站台吗？
+No other lettering or decoration. Preserve the red, black, blue text and manga-style black stick figure on a pure white background. Center artwork with generous margins.
